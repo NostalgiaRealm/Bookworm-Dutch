@@ -10,6 +10,7 @@ Thumbs.db
 # Local native-analysis sessions, original runtime image and workstation captures.
 /docs/*.dll
 /docs/*.rea.json
+/docs/animation-tables.json
 /docs/evidence/
 /docs/**/*.png
 /docs/asset-previews/
