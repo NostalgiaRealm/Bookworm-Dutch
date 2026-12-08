@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "name": "Boekverbrander",
+    "url": "assets/ranks/0.png"
+  },
+  {
+    "index": 1,
+    "name": "Encyclopedie Verkoper",
+    "url": "assets/ranks/1.png"
+  },
+  {
+    "index": 2,
+    "name": "Leerling",
+    "url": "assets/ranks/2.png"
+  },
+  {
+    "index": 3,
+    "name": "Klerk",
+    "url": "assets/ranks/3.png"
+  },
+  {
+    "index": 4,
+    "name": "Overschrijver",
+    "url": "assets/ranks/4.png"
+  },
+  {
+    "index": 5,
+    "name": "Boeken Verzamelaar",
+    "url": "assets/ranks/5.png"
+  },
+  {
+    "index": 6,
+    "name": "Boeken Inbinder",
+    "url": "assets/ranks/6.png"
+  },
+  {
+    "index": 7,
+    "name": "Script Lezer",
+    "url": "assets/ranks/7.png"
+  },
+  {
+    "index": 8,
+    "name": "Assistent Bibliothecaris",
+    "url": "assets/ranks/8.png"
+  },
+  {
+    "index": 9,
+    "name": "Bibliothecaris",
+    "url": "assets/ranks/9.png"
+  },
+  {
+    "index": 10,
+    "name": "Senior Bibliothecaris",
+    "url": "assets/ranks/10.png"
+  },
+  {
+    "index": 11,
+    "name": "Archivist",
+    "url": "assets/ranks/11.png"
+  },
+  {
+    "index": 12,
+    "name": "Senior Archivist",
+    "url": "assets/ranks/12.png"
+  },
+  {
+    "index": 13,
+    "name": "Editor",
+    "url": "assets/ranks/13.png"
+  },
+  {
+    "index": 14,
+    "name": "Hoofd Editor",
+    "url": "assets/ranks/14.png"
+  },
+  {
+    "index": 15,
+    "name": "Uitgever",
+    "url": "assets/ranks/15.png"
+  },
+  {
+    "index": 16,
+    "name": "Uitgever Emeritus",
+    "url": "assets/ranks/16.png"
+  },
+  {
+    "index": 17,
+    "name": "Glossograaf",
+    "url": "assets/ranks/17.png"
+  },
+  {
+    "index": 18,
+    "name": "Woord Stalker",
+    "url": "assets/ranks/18.png"
+  },
+  {
+    "index": 19,
+    "name": "Woordenverzamelaar",
+    "url": "assets/ranks/19.png"
+  },
+  {
+    "index": 20,
+    "name": "Woordmeester",
+    "url": "assets/ranks/20.png"
+  },
+  {
+    "index": 21,
+    "name": "Vocabulist",
+    "url": "assets/ranks/21.png"
+  },
+  {
+    "index": 22,
+    "name": "Thesaurus",
+    "url": "assets/ranks/22.png"
+  },
+  {
+    "index": 23,
+    "name": "Thesaurus Rex",
+    "url": "assets/ranks/23.png"
+  },
+  {
+    "index": 24,
+    "name": "Lexograaf",
+    "url": "assets/ranks/24.png"
+  },
+  {
+    "index": 25,
+    "name": "Lexograaf 1e Klas",
+    "url": "assets/ranks/25.png"
+  },
+  {
+    "index": 26,
+    "name": "Lexicon Auteur",
+    "url": "assets/ranks/26.png"
+  },
+  {
+    "index": 27,
+    "name": "Super Lexicon Auteur",
+    "url": "assets/ranks/27.png"
+  },
+  {
+    "index": 28,
+    "name": "Boekenworm",
+    "url": "assets/ranks/28.png"
+  },
+  {
+    "index": 29,
+    "name": "Mega Boekenworm",
+    "url": "assets/ranks/29.png"
+  },
+  {
+    "index": 30,
+    "name": "Ultra Boekenworm",
+    "url": "assets/ranks/30.png"
+  },
+  {
+    "index": 31,
+    "name": "Super Boekenworm",
+    "url": "assets/ranks/31.png"
+  }
+]

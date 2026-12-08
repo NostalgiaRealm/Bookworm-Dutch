@@ -1,0 +1,12 @@
+{
+  "name": "bookworm-dutch",
+  "productName": "Bookworm Dutch",
+  "desktopName": "bookworm-dutch.desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-platform Dutch Bookworm Deluxe port",
+  "author": "Bookworm Dutch port contributors",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "electron/main.cjs"
+}
