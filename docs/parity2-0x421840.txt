@@ -1,0 +1,20 @@
+Evidence ev_eb9658456f49f65244c00e698c67876a627f6a3101e66a06d12b02c3f610ffde
+
+    ecx[0x430] = 0x0;
+    ecx[0x63] = 0x0;
+    ecx[0x60] = (*0x4e0270)(esi);
+    eax = sub_421030();
+    return eax;
+
+
+ASSEMBLY
+0x421840: push esi
+0x421841: mov esi, ecx
+0x421843: xor eax, eax
+0x421845: mov byte [esi+0x430], al
+0x42184b: mov dword [esi+0x18c], eax
+0x421851: call dword [dword_4e0268+8]
+0x421857: mov dword [esi+0x180], eax
+0x42185d: mov ecx, esi
+0x42185f: pop esi
+0x421860: jmp sub_421030

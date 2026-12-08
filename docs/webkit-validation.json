@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "createdAtUtc": "2026-10-14T12:52:24.846191+00:00",
+  "platform": "WebKitGTK Linux",
+  "engineVersion": "2.54.1",
+  "ephemeralBrowserData": true,
+  "trustedStartClick": true,
+  "tutorial": {
+    "shownAutomatically": true,
+    "hiddenByDefault": false
+  },
+  "gameplay": {
+    "mode": "classic",
+    "gameId": "mv840rv4-g81w4k",
+    "score": 150,
+    "letters": "WJPKNMPMLNUIEZRNGNFOTFCIPIRSEHDWEDARMIDRAFXFHSLPEUFA",
+    "word": "REI",
+    "dictionarySize": 176221,
+    "profileSaved": true,
+    "imageWidth": 640,
+    "soundSeconds": 0.7996371882086167,
+    "musicSeconds": 7.960022675736962
+  },
+  "layout": {
+    "width": 390,
+    "height": 844,
+    "tileCount": 52,
+    "minWidth": 53.55242919921875,
+    "minHeight": 53.55242919921875,
+    "inside": true,
+    "gameId": "mv840rv4-g81w4k",
+    "score": 150,
+    "letters": "WJPKNMPMLNUIEZRNGNFOTFCIPIRSEHDWEDARMIDRAFXFHSLPEUFA"
+  },
+  "scriptSources": [
+    "http://127.0.0.1:4175/assets/index-c-cNHAbN.js"
+  ],
+  "landscape": {
+    "width": 844,
+    "height": 390,
+    "tileCount": 52,
+    "minWidth": 46.3125,
+    "minHeight": 46.3125,
+    "inside": true,
+    "gameId": "mv840rv4-g81w4k",
+    "score": 150,
+    "letters": "WJPKNMPMLNUIEZRNGNFOTFCIPIRSEHDWEDARMIDRAFXFHSLPEUFA"
+  },
+  "reload": {
+    "resumed": true,
+    "gameId": "mv840rv4-g81w4k",
+    "score": 150
+  },
+  "audioFormats": {
+    "ogg": 0.7996371882086167,
+    "mp3": 0.8359183673469388
+  }
+}

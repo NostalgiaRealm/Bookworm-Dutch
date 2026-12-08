@@ -1,0 +1,32 @@
+Evidence ev_72875dd11d167b8a353ddf10dbc25957e391f31d6616081b3c31e356a16b2f9b
+
+    esi = ecx;
+    sub_42ada0();
+    sub_41fc60();
+    ecx = esi[0xfc];
+    esi[0x65] = 0x0;
+    (*(*ecx + 0x18))(0x5071f8, 0x2);
+    *(int8_t *)(esi[0xfc] + 0x1f) = 0x0;
+    eax = (*(*esi + 0xac))();
+    return eax;
+
+
+ASSEMBLY
+0x4211d0: push esi
+0x4211d1: mov esi, ecx
+0x4211d3: lea ecx, dword [esi+0x198]
+0x4211d9: call sub_42ada0
+0x4211de: lea ecx, dword [esi+0x1d8]
+0x4211e4: call sub_41fc60
+0x4211e9: mov ecx, dword [esi+0x3f0]
+0x4211ef: push 0x2
+0x4211f1: mov dword [esi+0x194], 0x0
+0x4211fb: mov eax, dword [ecx]
+0x4211fd: push 0x5071f8
+0x421202: call dword [eax+0x18]
+0x421205: mov ecx, dword [esi+0x3f0]
+0x42120b: mov byte [ecx+0x1f], 0x0
+0x42120f: mov edx, dword [esi]
+0x421211: mov ecx, esi
+0x421213: pop esi
+0x421214: jmp dword [edx+0xac]

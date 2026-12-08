@@ -1,0 +1,47 @@
+Evidence ev_8342b72ff1c82a28b4500bac813bdf7ae44211f5cea6f2c0d13cf89bf61968ea
+
+    esp = esp - 0x10;
+    var_8 = 0x0;
+    eax = sub_484dd0(&var_4, &var_8, var_8, var_4);
+    if (*eax != *dword_50eee4) {
+            esp = esp - 0x4;
+            var_8 = 0x0;
+            eax = sub_440730(&var_8, var_8);
+            if (*(int8_t *)eax == 0x1) {
+                    eax = 0x1;
+            }
+            else {
+                    eax = 0x0;
+            }
+    }
+    else {
+            eax = 0x0;
+    }
+    return eax;
+
+
+ASSEMBLY
+0x4407e0: sub esp, 0x8
+0x4407e3: lea eax, dword [esp+0x8+var_8]
+0x4407e6: push eax
+0x4407e7: lea ecx, dword [esp+0xc+var_4]
+0x4407eb: push ecx
+0x4407ec: mov ecx, 0x50eee0
+0x4407f1: mov dword [esp+0x10+var_8], 0x0
+0x4407f9: call sub_484dd0
+0x4407fe: mov edx, dword [eax]
+0x440800: cmp edx, dword [dword_50eee4]
+0x440806: je loc_44082c
+0x440808: lea eax, dword [esp+0x8+var_8]
+0x44080b: push eax
+0x44080c: mov ecx, 0x50eee0
+0x440811: mov dword [esp+0xc+var_8], 0x0
+0x440819: call sub_440730
+0x44081e: cmp byte [eax], 0x1
+0x440821: jne loc_44082c
+0x440823: mov eax, 0x1
+0x440828: add esp, 0x8
+0x44082b: ret
+0x44082c: xor eax, eax
+0x44082e: add esp, 0x8
+0x440831: ret

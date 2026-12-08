@@ -1,0 +1,1837 @@
+Evidence ev_53dae88c8929f632b272f61a4163fd071cafece20d56f7d9aaa559f728493e9c
+
+    decomp_var_94 = ebx;
+    decomp_var_98 = ebp;
+    decomp_var_9c = esi;
+    esi = arg_4;
+    edx = sign_extend_32(esi[0xa4]);
+    ebx = ecx;
+    eax = ebx[0x1b1];
+    esp = esp - 0xa0;
+    decomp_var_a0 = edi;
+    edi = ebx[0x17];
+    ebp = edi[0x45a];
+    if (eax != 0x0) {
+            ebp = edi[0x462];
+            asm { fld        qword [esi+0x10] };
+            var_84 = (edx - 0x41) * 0x39;
+            decomp_var_a4 = &var_84;
+            esp = esp - 0x8;
+            decomp_var_a8 = sub_4c1828();
+            asm { fld        qword [esi+8] };
+            decomp_var_ac = sub_4c1828();
+            esp = esp - 0x8;
+            decomp_var_b0 = ebp;
+            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+    }
+    else {
+            eax = ebx[0xfa];
+            ecx = esi[0xd8];
+            bool_1 = edx != eax;
+            eax = 0x0;
+            if (!bool_1) {
+                    if (ebx[0x64] == 0x7) {
+                            if (esi[0x3a] != 0x3) {
+                                    if (ecx != 0x0) {
+                                            edx = esi[0xc];
+                                            asm { fld        qword [esi+0xe0] };
+                                            eax = esi[0xd];
+                                            asm { fmul       qword [qword_4e0900] };
+                                            asm { fild       dword [esp+0xa0+var_8C] };
+                                            asm { fmul       qword [qword_4e08f8] };
+                                            asm { fsubp      st1 };
+                                            asm { fmul       qword [qword_4e08f0] };
+                                            eax = sub_4c1828();
+                                            if (eax >= 0x8 && esi[0x3a] == 0x3) {
+                                                    ebp = edi[0x460];
+                                            }
+                                            if (eax <= 0x0) {
+                                                    ecx = esi[0xa4];
+                                            }
+                                            else {
+                                                    ecx = esi[0xa5];
+                                            }
+                                    }
+                                    else {
+                                            if (ebx[0x64] == 0x7) {
+                                                    if (esi[0x3a] != 0x3) {
+                                                            eax = esi[0xc];
+                                                            asm { fld        qword [ebx+0x1c0] };
+                                                            ecx = esi[0xd];
+                                                            asm { fmul       qword [qword_4e0900] };
+                                                            asm { fild       dword [esp+0xa0+var_8C] };
+                                                            asm { fmul       qword [qword_4e08f8] };
+                                                            asm { fsubp      st1 };
+                                                            asm { fmul       qword [qword_4e08f0] };
+                                                            eax = sub_4c1828();
+                                                            if (eax <= 0x0) {
+                                                                    ecx = esi[0xa4];
+                                                            }
+                                                            else {
+                                                                    ecx = esi[0xa5];
+                                                            }
+                                                    }
+                                                    else {
+                                                            ecx = esi[0xa4];
+                                                    }
+                                            }
+                                            else {
+                                                    ecx = esi[0xa4];
+                                            }
+                                    }
+                                    var_64 = sign_extend_32(ecx);
+                                    if (eax > 0x0) {
+                                            if (eax < 0x8) {
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_74 = 0x0;
+                                                    decomp_var_94 = &var_74;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_98 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_9c = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a0 = *(edi[0x444] + 0x144);
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            }
+                                            else {
+                                                    edx = var_64;
+                                                    if (esi[0xd8] == 0x0) {
+                                                            eax = esi[0x3a];
+                                                            switch (*(eax * 0x4 + switch_table)) {
+                                                                case 0:
+                                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                            ebp = edi[0x45a];
+                                                                    }
+                                                                    else {
+                                                                            ebp = edi[0x45b];
+                                                                    }
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_84 = (edx - 0x41) * 0x39;
+                                                                    decomp_var_a4 = &var_84;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_a8 = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    decomp_var_ac = sub_4c1828();
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_b0 = ebp;
+                                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                                    break;
+                                                                case 1:
+                                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                            ebp = edi[0x45c];
+                                                                    }
+                                                                    else {
+                                                                            ebp = edi[0x45d];
+                                                                    }
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_84 = (edx - 0x41) * 0x39;
+                                                                    decomp_var_a4 = &var_84;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_a8 = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    decomp_var_ac = sub_4c1828();
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_b0 = ebp;
+                                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                                    break;
+                                                                case 2:
+                                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                            ebp = edi[0x45e];
+                                                                    }
+                                                                    else {
+                                                                            ebp = edi[0x45f];
+                                                                    }
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_84 = (edx - 0x41) * 0x39;
+                                                                    decomp_var_a4 = &var_84;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_a8 = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    decomp_var_ac = sub_4c1828();
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_b0 = ebp;
+                                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                                    break;
+                                                                case 3:
+                                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                            ebp = edi[0x460];
+                                                                    }
+                                                                    else {
+                                                                            ebp = edi[0x461];
+                                                                    }
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_84 = (edx - 0x41) * 0x39;
+                                                                    decomp_var_a4 = &var_84;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_a8 = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    decomp_var_ac = sub_4c1828();
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_b0 = ebp;
+                                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                                    break;
+                                                                case 4:
+                                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                            ebp = *(edi[0x444] + 0x12c);
+                                                                    }
+                                                                    else {
+                                                                            ebp = *(edi[0x444] + 0x130);
+                                                                    }
+                                                                    esp = esp - 0x14;
+                                                                    sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461280(ebp, sub_4c1828(), eax);
+                                                                    eax = *(ebx[0x17] + 0x1110);
+                                                                    var_74 = eax[0x53];
+                                                                    var_70 = eax[0x54];
+                                                                    edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                                    sub_45c190();
+                                                                    var_6C = 0x0;
+                                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                                    esp = esp - 0x24;
+                                                                    sub_45c280(0x1);
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    esp = esp - 0x4;
+                                                                    var_8C = &var_6C;
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                                    sub_45c280(0x0);
+                                                                    var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                                    edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                                    ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                                    sub_45c190();
+                                                                    var_6C = 0x0;
+                                                                    esp = esp - 0x24;
+                                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_8C = &var_6C;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                                    eax = sub_45c190();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                                    sub_45c270(0x1);
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                                    eax = sub_45c270(0x0);
+                                                                    break;
+                                                                default:
+                                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                            ebp = *(edi[0x444] + 0x134);
+                                                                    }
+                                                                    else {
+                                                                            ebp = *(edi[0x444] + 0x138);
+                                                                    }
+                                                                    esp = esp - 0x14;
+                                                                    sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461280(ebp, sub_4c1828(), eax);
+                                                                    eax = ebx[0x17];
+                                                                    eax = eax[0x444];
+                                                                    var_74 = eax[0x53];
+                                                                    var_70 = eax[0x54];
+                                                                    edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                                    sub_45c190();
+                                                                    var_6C = 0x0;
+                                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                                    esp = esp - 0x24;
+                                                                    sub_45c280(0x1);
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    esp = esp - 0x4;
+                                                                    var_8C = &var_6C;
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                                    sub_45c280(0x0);
+                                                                    var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                                    edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                                    ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                                    sub_45c190();
+                                                                    var_6C = 0x0;
+                                                                    esp = esp - 0x24;
+                                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_8C = &var_6C;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                                    eax = sub_45c190();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                                    sub_45c270(0x1);
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                                    eax = sub_45c270(0x0);
+                                                                    break;
+                                                                default:
+                                                                    asm { fld        qword [esi+0x10] };
+                                                                    var_84 = (edx - 0x41) * 0x39;
+                                                                    decomp_var_a4 = &var_84;
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_a8 = sub_4c1828();
+                                                                    asm { fld        qword [esi+8] };
+                                                                    decomp_var_ac = sub_4c1828();
+                                                                    esp = esp - 0x8;
+                                                                    decomp_var_b0 = ebp;
+                                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                            }
+                                                    }
+                                                    else {
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_84 = (edx - 0x41) * 0x39;
+                                                            decomp_var_a4 = &var_84;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_a8 = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            decomp_var_ac = sub_4c1828();
+                                                            esp = esp - 0x8;
+                                                            decomp_var_b0 = ebp;
+                                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    }
+                                            }
+                                    }
+                                    else {
+                                            edx = var_64;
+                                            if (esi[0xd8] == 0x0) {
+                                                    eax = esi[0x3a];
+                                                    switch (*(eax * 0x4 + switch_table)) {
+                                                        case 0:
+                                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                    ebp = edi[0x45a];
+                                                            }
+                                                            else {
+                                                                    ebp = edi[0x45b];
+                                                            }
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_84 = (edx - 0x41) * 0x39;
+                                                            decomp_var_a4 = &var_84;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_a8 = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            decomp_var_ac = sub_4c1828();
+                                                            esp = esp - 0x8;
+                                                            decomp_var_b0 = ebp;
+                                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                            break;
+                                                        case 1:
+                                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                    ebp = edi[0x45c];
+                                                            }
+                                                            else {
+                                                                    ebp = edi[0x45d];
+                                                            }
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_84 = (edx - 0x41) * 0x39;
+                                                            decomp_var_a4 = &var_84;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_a8 = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            decomp_var_ac = sub_4c1828();
+                                                            esp = esp - 0x8;
+                                                            decomp_var_b0 = ebp;
+                                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                            break;
+                                                        case 2:
+                                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                    ebp = edi[0x45e];
+                                                            }
+                                                            else {
+                                                                    ebp = edi[0x45f];
+                                                            }
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_84 = (edx - 0x41) * 0x39;
+                                                            decomp_var_a4 = &var_84;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_a8 = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            decomp_var_ac = sub_4c1828();
+                                                            esp = esp - 0x8;
+                                                            decomp_var_b0 = ebp;
+                                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                            break;
+                                                        case 3:
+                                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                    ebp = edi[0x460];
+                                                            }
+                                                            else {
+                                                                    ebp = edi[0x461];
+                                                            }
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_84 = (edx - 0x41) * 0x39;
+                                                            decomp_var_a4 = &var_84;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_a8 = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            decomp_var_ac = sub_4c1828();
+                                                            esp = esp - 0x8;
+                                                            decomp_var_b0 = ebp;
+                                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                            break;
+                                                        case 4:
+                                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                    ebp = *(edi[0x444] + 0x12c);
+                                                            }
+                                                            else {
+                                                                    ebp = *(edi[0x444] + 0x130);
+                                                            }
+                                                            esp = esp - 0x14;
+                                                            sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                            asm { fld        qword [esi+0x10] };
+                                                            eax = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461280(ebp, sub_4c1828(), eax);
+                                                            eax = *(ebx[0x17] + 0x1110);
+                                                            var_74 = eax[0x53];
+                                                            var_70 = eax[0x54];
+                                                            edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                            sub_45c190();
+                                                            var_6C = 0x0;
+                                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                            esp = esp - 0x24;
+                                                            sub_45c280(0x1);
+                                                            asm { fld        qword [esi+0x10] };
+                                                            esp = esp - 0x4;
+                                                            var_8C = &var_6C;
+                                                            eax = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                            sub_45c280(0x0);
+                                                            var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                            edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                            ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                            sub_45c190();
+                                                            var_6C = 0x0;
+                                                            esp = esp - 0x24;
+                                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_8C = &var_6C;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                            eax = sub_45c190();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                            sub_45c270(0x1);
+                                                            asm { fld        qword [esi+0x10] };
+                                                            eax = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                            eax = sub_45c270(0x0);
+                                                            break;
+                                                        default:
+                                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                                    ebp = *(edi[0x444] + 0x134);
+                                                            }
+                                                            else {
+                                                                    ebp = *(edi[0x444] + 0x138);
+                                                            }
+                                                            esp = esp - 0x14;
+                                                            sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                            asm { fld        qword [esi+0x10] };
+                                                            eax = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461280(ebp, sub_4c1828(), eax);
+                                                            eax = ebx[0x17];
+                                                            eax = eax[0x444];
+                                                            var_74 = eax[0x53];
+                                                            var_70 = eax[0x54];
+                                                            edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                            sub_45c190();
+                                                            var_6C = 0x0;
+                                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                            esp = esp - 0x24;
+                                                            sub_45c280(0x1);
+                                                            asm { fld        qword [esi+0x10] };
+                                                            esp = esp - 0x4;
+                                                            var_8C = &var_6C;
+                                                            eax = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                            sub_45c280(0x0);
+                                                            var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                            edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                            ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                            sub_45c190();
+                                                            var_6C = 0x0;
+                                                            esp = esp - 0x24;
+                                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_8C = &var_6C;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                            eax = sub_45c190();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                            sub_45c270(0x1);
+                                                            asm { fld        qword [esi+0x10] };
+                                                            eax = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                            eax = sub_45c270(0x0);
+                                                            break;
+                                                        default:
+                                                            asm { fld        qword [esi+0x10] };
+                                                            var_84 = (edx - 0x41) * 0x39;
+                                                            decomp_var_a4 = &var_84;
+                                                            esp = esp - 0x8;
+                                                            decomp_var_a8 = sub_4c1828();
+                                                            asm { fld        qword [esi+8] };
+                                                            decomp_var_ac = sub_4c1828();
+                                                            esp = esp - 0x8;
+                                                            decomp_var_b0 = ebp;
+                                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    }
+                                            }
+                                            else {
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            }
+                                    }
+                            }
+                            else {
+                                    if (esi[0xd8] == 0x0) {
+                                            eax = esi[0x3a];
+                                            switch (*(eax * 0x4 + switch_table)) {
+                                                case 0:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x45a];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x45b];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 1:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x45c];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x45d];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 2:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x45e];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x45f];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 3:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x460];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x461];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 4:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = *(edi[0x444] + 0x12c);
+                                                    }
+                                                    else {
+                                                            ebp = *(edi[0x444] + 0x130);
+                                                    }
+                                                    esp = esp - 0x14;
+                                                    sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(ebp, sub_4c1828(), eax);
+                                                    eax = *(ebx[0x17] + 0x1110);
+                                                    var_74 = eax[0x53];
+                                                    var_70 = eax[0x54];
+                                                    edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    esp = esp - 0x24;
+                                                    sub_45c280(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    esp = esp - 0x4;
+                                                    var_8C = &var_6C;
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                    sub_45c280(0x0);
+                                                    var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                    edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                    ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    esp = esp - 0x24;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_8C = &var_6C;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                    eax = sub_45c190();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                    sub_45c270(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                    eax = sub_45c270(0x0);
+                                                    break;
+                                                default:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = *(edi[0x444] + 0x134);
+                                                    }
+                                                    else {
+                                                            ebp = *(edi[0x444] + 0x138);
+                                                    }
+                                                    esp = esp - 0x14;
+                                                    sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(ebp, sub_4c1828(), eax);
+                                                    eax = ebx[0x17];
+                                                    eax = eax[0x444];
+                                                    var_74 = eax[0x53];
+                                                    var_70 = eax[0x54];
+                                                    edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    esp = esp - 0x24;
+                                                    sub_45c280(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    esp = esp - 0x4;
+                                                    var_8C = &var_6C;
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                    sub_45c280(0x0);
+                                                    var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                    edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                    ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    esp = esp - 0x24;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_8C = &var_6C;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                    eax = sub_45c190();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                    sub_45c270(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                    eax = sub_45c270(0x0);
+                                                    break;
+                                                default:
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            }
+                                    }
+                                    else {
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                    }
+                            }
+                    }
+                    else {
+                            if (esi[0xd8] == 0x0) {
+                                    eax = esi[0x3a];
+                                    switch (*(eax * 0x4 + switch_table)) {
+                                        case 0:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x45a];
+                                            }
+                                            else {
+                                                    ebp = edi[0x45b];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 1:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x45c];
+                                            }
+                                            else {
+                                                    ebp = edi[0x45d];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 2:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x45e];
+                                            }
+                                            else {
+                                                    ebp = edi[0x45f];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 3:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x460];
+                                            }
+                                            else {
+                                                    ebp = edi[0x461];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 4:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = *(edi[0x444] + 0x12c);
+                                            }
+                                            else {
+                                                    ebp = *(edi[0x444] + 0x130);
+                                            }
+                                            esp = esp - 0x14;
+                                            sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(ebp, sub_4c1828(), eax);
+                                            eax = *(ebx[0x17] + 0x1110);
+                                            var_74 = eax[0x53];
+                                            var_70 = eax[0x54];
+                                            edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            esp = esp - 0x24;
+                                            sub_45c280(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            esp = esp - 0x4;
+                                            var_8C = &var_6C;
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                            sub_45c280(0x0);
+                                            var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                            edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                            ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            esp = esp - 0x24;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            asm { fld        qword [esi+0x10] };
+                                            var_8C = &var_6C;
+                                            esp = esp - 0x8;
+                                            decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                            eax = sub_45c190();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                            sub_45c270(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                            eax = sub_45c270(0x0);
+                                            break;
+                                        default:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = *(edi[0x444] + 0x134);
+                                            }
+                                            else {
+                                                    ebp = *(edi[0x444] + 0x138);
+                                            }
+                                            esp = esp - 0x14;
+                                            sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(ebp, sub_4c1828(), eax);
+                                            eax = ebx[0x17];
+                                            eax = eax[0x444];
+                                            var_74 = eax[0x53];
+                                            var_70 = eax[0x54];
+                                            edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            esp = esp - 0x24;
+                                            sub_45c280(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            esp = esp - 0x4;
+                                            var_8C = &var_6C;
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                            sub_45c280(0x0);
+                                            var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                            edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                            ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            esp = esp - 0x24;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            asm { fld        qword [esi+0x10] };
+                                            var_8C = &var_6C;
+                                            esp = esp - 0x8;
+                                            decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                            eax = sub_45c190();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                            sub_45c270(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                            eax = sub_45c270(0x0);
+                                            break;
+                                        default:
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                    }
+                            }
+                            else {
+                                    asm { fld        qword [esi+0x10] };
+                                    var_84 = (edx - 0x41) * 0x39;
+                                    decomp_var_a4 = &var_84;
+                                    esp = esp - 0x8;
+                                    decomp_var_a8 = sub_4c1828();
+                                    asm { fld        qword [esi+8] };
+                                    decomp_var_ac = sub_4c1828();
+                                    esp = esp - 0x8;
+                                    decomp_var_b0 = ebp;
+                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                            }
+                    }
+            }
+            else {
+                    edx = esi[0xc];
+                    asm { fld        qword [esi+0xe0] };
+                    eax = esi[0xd];
+                    asm { fmul       qword [qword_4e0900] };
+                    asm { fild       dword [esp+0xa0+var_8C] };
+                    asm { fmul       qword [qword_4e08f8] };
+                    asm { fsubp      st1 };
+                    asm { fmul       qword [qword_4e08f0] };
+                    eax = sub_4c1828();
+                    if (eax >= 0x8 && esi[0x3a] == 0x3) {
+                            ebp = edi[0x460];
+                    }
+                    if (eax <= 0x0) {
+                            ecx = esi[0xa4];
+                    }
+                    else {
+                            ecx = esi[0xa5];
+                    }
+                    var_64 = sign_extend_32(ecx);
+                    if (eax > 0x0) {
+                            if (eax < 0x8) {
+                                    asm { fld        qword [esi+0x10] };
+                                    var_74 = 0x0;
+                                    decomp_var_94 = &var_74;
+                                    esp = esp - 0x8;
+                                    decomp_var_98 = sub_4c1828();
+                                    asm { fld        qword [esi+8] };
+                                    decomp_var_9c = sub_4c1828();
+                                    esp = esp - 0x8;
+                                    decomp_var_a0 = *(edi[0x444] + 0x144);
+                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                            }
+                            else {
+                                    edx = var_64;
+                                    if (esi[0xd8] == 0x0) {
+                                            eax = esi[0x3a];
+                                            switch (*(eax * 0x4 + switch_table)) {
+                                                case 0:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x45a];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x45b];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 1:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x45c];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x45d];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 2:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x45e];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x45f];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 3:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = edi[0x460];
+                                                    }
+                                                    else {
+                                                            ebp = edi[0x461];
+                                                    }
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                                    break;
+                                                case 4:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = *(edi[0x444] + 0x12c);
+                                                    }
+                                                    else {
+                                                            ebp = *(edi[0x444] + 0x130);
+                                                    }
+                                                    esp = esp - 0x14;
+                                                    sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(ebp, sub_4c1828(), eax);
+                                                    eax = *(ebx[0x17] + 0x1110);
+                                                    var_74 = eax[0x53];
+                                                    var_70 = eax[0x54];
+                                                    edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    esp = esp - 0x24;
+                                                    sub_45c280(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    esp = esp - 0x4;
+                                                    var_8C = &var_6C;
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                    sub_45c280(0x0);
+                                                    var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                    edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                    ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    esp = esp - 0x24;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_8C = &var_6C;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                    eax = sub_45c190();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                    sub_45c270(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                    eax = sub_45c270(0x0);
+                                                    break;
+                                                default:
+                                                    if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                            ebp = *(edi[0x444] + 0x134);
+                                                    }
+                                                    else {
+                                                            ebp = *(edi[0x444] + 0x138);
+                                                    }
+                                                    esp = esp - 0x14;
+                                                    sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(ebp, sub_4c1828(), eax);
+                                                    eax = ebx[0x17];
+                                                    eax = eax[0x444];
+                                                    var_74 = eax[0x53];
+                                                    var_70 = eax[0x54];
+                                                    edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    esp = esp - 0x24;
+                                                    sub_45c280(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    esp = esp - 0x4;
+                                                    var_8C = &var_6C;
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                                    sub_45c280(0x0);
+                                                    var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                                    edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                                    ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                                    sub_45c190();
+                                                    var_6C = 0x0;
+                                                    esp = esp - 0x24;
+                                                    sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_8C = &var_6C;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                                    eax = sub_45c190();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                                    sub_45c270(0x1);
+                                                    asm { fld        qword [esi+0x10] };
+                                                    eax = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                                    eax = sub_45c270(0x0);
+                                                    break;
+                                                default:
+                                                    asm { fld        qword [esi+0x10] };
+                                                    var_84 = (edx - 0x41) * 0x39;
+                                                    decomp_var_a4 = &var_84;
+                                                    esp = esp - 0x8;
+                                                    decomp_var_a8 = sub_4c1828();
+                                                    asm { fld        qword [esi+8] };
+                                                    decomp_var_ac = sub_4c1828();
+                                                    esp = esp - 0x8;
+                                                    decomp_var_b0 = ebp;
+                                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            }
+                                    }
+                                    else {
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                    }
+                            }
+                    }
+                    else {
+                            edx = var_64;
+                            if (esi[0xd8] == 0x0) {
+                                    eax = esi[0x3a];
+                                    switch (*(eax * 0x4 + switch_table)) {
+                                        case 0:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x45a];
+                                            }
+                                            else {
+                                                    ebp = edi[0x45b];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 1:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x45c];
+                                            }
+                                            else {
+                                                    ebp = edi[0x45d];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 2:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x45e];
+                                            }
+                                            else {
+                                                    ebp = edi[0x45f];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 3:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = edi[0x460];
+                                            }
+                                            else {
+                                                    ebp = edi[0x461];
+                                            }
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                            break;
+                                        case 4:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = *(edi[0x444] + 0x12c);
+                                            }
+                                            else {
+                                                    ebp = *(edi[0x444] + 0x130);
+                                            }
+                                            esp = esp - 0x14;
+                                            sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(ebp, sub_4c1828(), eax);
+                                            eax = *(ebx[0x17] + 0x1110);
+                                            var_74 = eax[0x53];
+                                            var_70 = eax[0x54];
+                                            edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            esp = esp - 0x24;
+                                            sub_45c280(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            esp = esp - 0x4;
+                                            var_8C = &var_6C;
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                            sub_45c280(0x0);
+                                            var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                            edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                            ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            esp = esp - 0x24;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            asm { fld        qword [esi+0x10] };
+                                            var_8C = &var_6C;
+                                            esp = esp - 0x8;
+                                            decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                            eax = sub_45c190();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                            sub_45c270(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                            eax = sub_45c270(0x0);
+                                            break;
+                                        default:
+                                            if (esi[0xa6] == 0x0 && var_7D == 0x0) {
+                                                    ebp = *(edi[0x444] + 0x134);
+                                            }
+                                            else {
+                                                    ebp = *(edi[0x444] + 0x138);
+                                            }
+                                            esp = esp - 0x14;
+                                            sub_45c240(sub_455130(0xff, 0xff, 0xff, 0xb0));
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(ebp, sub_4c1828(), eax);
+                                            eax = ebx[0x17];
+                                            eax = eax[0x444];
+                                            var_74 = eax[0x53];
+                                            var_70 = eax[0x54];
+                                            edx = HIDWORD(0x4ec4ec4f * sub_45c1a0());
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            esp = esp - 0x24;
+                                            sub_45c280(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            esp = esp - 0x4;
+                                            var_8C = &var_6C;
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_74, sub_4c1828(), eax, var_8C);
+                                            sub_45c280(0x0);
+                                            var_74 = *(ebx[0x17] + var_5C * 0x4 + 0x11f0);
+                                            edx = HIDWORD(0x66666667 * sub_45c1a0());
+                                            ebp = (SAR(edx, 0x2) >> 0x1f) + (SAR(edx, 0x2));
+                                            sub_45c190();
+                                            var_6C = 0x0;
+                                            esp = esp - 0x24;
+                                            sub_45c240(sub_455130(0x0, 0x0, 0x0, 0xff));
+                                            asm { fld        qword [esi+0x10] };
+                                            var_8C = &var_6C;
+                                            esp = esp - 0x8;
+                                            decomp_var_90 = (sub_4c1828() - ebp) + 0x35;
+                                            eax = sub_45c190();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461330(var_70, (sub_4c1828() - eax) + 0x36, decomp_var_90, var_8C);
+                                            sub_45c270(0x1);
+                                            asm { fld        qword [esi+0x10] };
+                                            eax = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            sub_461280(*(*(ebx[0x17] + 0x1110) + 0x140), sub_4c1828(), eax);
+                                            eax = sub_45c270(0x0);
+                                            break;
+                                        default:
+                                            asm { fld        qword [esi+0x10] };
+                                            var_84 = (edx - 0x41) * 0x39;
+                                            decomp_var_a4 = &var_84;
+                                            esp = esp - 0x8;
+                                            decomp_var_a8 = sub_4c1828();
+                                            asm { fld        qword [esi+8] };
+                                            decomp_var_ac = sub_4c1828();
+                                            esp = esp - 0x8;
+                                            decomp_var_b0 = ebp;
+                                            eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                                    }
+                            }
+                            else {
+                                    asm { fld        qword [esi+0x10] };
+                                    var_84 = (edx - 0x41) * 0x39;
+                                    decomp_var_a4 = &var_84;
+                                    esp = esp - 0x8;
+                                    decomp_var_a8 = sub_4c1828();
+                                    asm { fld        qword [esi+8] };
+                                    decomp_var_ac = sub_4c1828();
+                                    esp = esp - 0x8;
+                                    decomp_var_b0 = ebp;
+                                    eax = sub_461330(decomp_var_b0, decomp_var_ac, decomp_var_a8, decomp_var_a4);
+                            }
+                    }
+            }
+    }
+    return eax;
+
+
+ASSEMBLY
+0x41d8f0: sub esp, 0x90
+0x41d8f6: push ebx
+0x41d8f7: push ebp
+0x41d8f8: push esi
+0x41d8f9: mov esi, dword [esp+0x9c+arg_4]
+0x41d900: movsx edx, byte [esi+0xa4]
+0x41d907: mov ebx, ecx
+0x41d909: mov al, byte [ebx+0x1b1]
+0x41d90f: test al, al
+0x41d911: push edi
+0x41d912: mov edi, dword [ebx+0x5c]
+0x41d915: mov ebp, dword [edi+0x1168]
+0x41d91b: mov dword [esp+0xa0+var_74], edx
+0x41d91f: je loc_41d977
+0x41d921: mov ebp, dword [edi+0x1188]
+0x41d977: mov eax, dword [ebx+0x3e8]
+0x41d97d: mov cl, byte [esi+0xd8]
+0x41d983: cmp edx, eax
+0x41d985: sete byte [esp+0xa0+var_8D]
+0x41d98a: xor eax, eax
+0x41d98c: test cl, cl
+0x41d98e: jne loc_41d9ae
+0x41d990: cmp dword [ebx+0x190], 0x7
+0x41d997: jne loc_41daa1
+0x41d99d: cmp dword [esi+0xe8], 0x3
+0x41d9a4: je loc_41daa1
+0x41d9aa: test cl, cl
+0x41d9ac: je loc_41d9f3
+0x41d9ae: mov edx, dword [esi+0x30]
+0x41d9b1: fld qword [esi+0xe0]
+0x41d9b7: mov eax, dword [esi+0x34]
+0x41d9ba: fmul qword [qword_4e0900]
+0x41d9c0: add eax, edx
+0x41d9c2: mov dword [esp+0xa0+var_8C], eax
+0x41d9c6: fild dword [esp+0xa0+var_8C]
+0x41d9ca: fmul qword [qword_4e08f8]
+0x41d9d0: fsubp st1
+0x41d9d2: fmul qword [qword_4e08f0]
+0x41d9d8: call sub_4c1828
+0x41d9dd: cmp eax, 0x8
+0x41d9e0: jl loc_41da34
+0x41d9e2: cmp dword [esi+0xe8], 0x3
+0x41d9e9: jne loc_41da34
+0x41d9eb: mov ebp, dword [edi+0x1180]
+0x41d9f1: jmp loc_41da34
+0x41da34: test eax, eax
+0x41da36: jg loc_41da40
+0x41da38: mov cl, byte [esi+0xa4]
+0x41da3e: jmp loc_41da46
+0x41da46: test eax, eax
+0x41da48: movsx edx, cl
+0x41da4b: mov dword [esp+0x90+var_64], edx
+0x41da4f: jle loc_41da9d
+0x41da51: cmp eax, 0x8
+0x41da54: jge loc_41da9d
+0x41da56: fld qword [esi+0x10]
+0x41da59: imul eax, eax, 0x39
+0x41da5c: mov ecx, 0x39
+0x41da61: sub eax, ecx
+0x41da63: mov dword [esp+0x90+var_70], eax
+0x41da67: lea eax, dword [esp+0x90+var_74]
+0x41da6b: mov dword [esp+0x90+var_74], 0x0
+0x41da73: mov dword [esp+0x90+var_6C], ecx
+0x41da77: mov dword [esp+0x90+var_68], ecx
+0x41da7b: push eax
+0x41da7c: call sub_4c1828
+0x41da81: push eax
+0x41da82: fld qword [esi+8]
+0x41da85: call sub_4c1828
+0x41da8a: mov ecx, dword [edi+0x1110]
+0x41da90: mov edx, dword [ecx+0x144]
+0x41da96: push eax
+0x41da97: push edx
+0x41da98: jmp loc_41d95e
+0x41d95e: mov ecx, dword [esp+0xb0+arg_0]
+0x41d965: call sub_461330
+0x41d96a: pop edi
+0x41d96b: pop esi
+0x41d96c: pop ebp
+0x41d96d: pop ebx
+0x41d96e: add esp, 0x90
+0x41d974: ret 0x8
+0x41da9d: mov edx, dword [esp+0x90+var_64]
+0x41d927: fld qword [esi+0x10]
+0x41d92a: add edx, 0xffffffbf
+0x41d92d: imul edx, edx, 0x39
+0x41d930: mov ecx, 0x39
+0x41d935: mov dword [esp+0xa0+var_7C], ecx
+0x41d939: mov dword [esp+0xa0+var_78], ecx
+0x41d93d: lea ecx, dword [esp+0xa0+var_84]
+0x41d941: mov dword [esp+0xa0+var_84], edx
+0x41d945: mov dword [esp+0xa0+var_80], 0x0
+0x41d94d: push ecx
+0x41d94e: call sub_4c1828
+0x41d953: push eax
+0x41d954: fld qword [esi+8]
+0x41d957: call sub_4c1828
+0x41d95c: push eax
+0x41d95d: push ebp
+0x41daaf: mov eax, dword [esi+0xe8]
+0x41dab5: cmp eax, 0x5
+0x41dab8: ja loc_41d927
+0x41dabe: jmp dword [switch_table_41df98+eax*4]
+0x41dd7c: mov al, byte [esi+0xa6]
+0x41dd82: test al, al
+0x41dd84: jne loc_41dd9c
+0x41dd86: mov al, byte [esp+0x90+var_7D]
+0x41dd8a: test al, al
+0x41dd8c: jne loc_41dd9c
+0x41dd8e: mov ecx, dword [edi+0x1110]
+0x41dd94: mov ebp, dword [ecx+0x134]
+0x41dd9a: jmp loc_41dda8
+0x41dda8: push 0xb0
+0x41ddad: push 0xff
+0x41ddb2: push 0xff
+0x41ddb7: push 0xff
+0x41ddbc: lea ecx, dword [esp+0x98+var_38]
+0x41ddc0: call sub_455130
+0x41ddc5: mov edi, dword [esp+0x88+arg_18]
+0x41ddcc: push eax
+0x41ddcd: mov ecx, edi
+0x41ddcf: call sub_45c240
+0x41ddd4: fld qword [esi+0x10]
+0x41ddd7: call sub_4c1828
+0x41dddc: fld qword [esi+8]
+0x41dddf: push eax
+0x41dde0: call sub_4c1828
+0x41dde5: push eax
+0x41dde6: push ebp
+0x41dde7: mov ecx, edi
+0x41dde9: call sub_461280
+0x41ddee: mov eax, dword [ebx+0x5c]
+0x41ddf1: mov eax, dword [eax+0x1110]
+0x41ddf7: mov ecx, dword [eax+0x14c]
+0x41ddfd: mov edx, dword [eax+0x150]
+0x41de03: mov dword [esp+0x88+var_74], ecx
+0x41de07: mov dword [esp+0x88+var_70], edx
+0x41de0b: call sub_45c1a0
+0x41de10: mov ecx, eax
+0x41de12: mov eax, 0x4ec4ec4f
+0x41de17: imul ecx
+0x41de19: mov ecx, dword [esp+0x88+var_74]
+0x41de1d: sar edx, 0x3
+0x41de20: mov ebp, edx
+0x41de22: shr ebp, 0x1f
+0x41de25: add ebp, edx
+0x41de27: call sub_45c190
+0x41de2c: mov ecx, dword [esp+0x88+var_5C]
+0x41de30: add ecx, 0xffffffbf
+0x41de33: imul ecx, ebp
+0x41de36: push 0xff
+0x41de3b: push 0x0
+0x41de3d: push 0x0
+0x41de3f: mov dword [esp+0x94+var_68], ecx
+0x41de43: push 0x0
+0x41de45: lea ecx, dword [esp+0x98+var_18]
+0x41de4c: mov dword [esp+0x98+var_6C], 0x0
+0x41de54: mov dword [esp+0x98+var_64], eax
+0x41de58: mov dword [esp+0x98+var_60], ebp
+0x41de5c: call sub_455130
+0x41de61: push eax
+0x41de62: mov ecx, edi
+0x41de64: call sub_45c240
+0x41de69: push 0x1
+0x41de6b: mov ecx, edi
+0x41de6d: call sub_45c280
+0x41de72: fld qword [esi+0x10]
+0x41de75: lea edx, dword [esp+0x88+var_6C]
+0x41de79: push edx
+0x41de7a: call sub_4c1828
+0x41de7f: fld qword [esi+8]
+0x41de82: push eax
+0x41de83: call sub_4c1828
+0x41de88: push eax
+0x41de89: mov eax, dword [esp+0x94+var_74]
+0x41de8d: push eax
+0x41de8e: mov ecx, edi
+0x41de90: call sub_461330
+0x41de95: push 0x0
+0x41de97: mov ecx, edi
+0x41de99: call sub_45c280
+0x41de9e: mov ecx, dword [ebx+0x5c]
+0x41dea1: mov edx, dword [esp+0x88+var_5C]
+0x41dea5: mov eax, dword [ecx+edx*4+0x11f0]
+0x41deac: mov ecx, dword [esp+0x88+var_70]
+0x41deb0: mov dword [esp+0x88+var_74], eax
+0x41deb4: call sub_45c1a0
+0x41deb9: mov ecx, eax
+0x41debb: mov eax, 0x66666667
+0x41dec0: imul ecx
+0x41dec2: sar edx, 0x2
+0x41dec5: mov ebp, edx
+0x41dec7: shr ebp, 0x1f
+0x41deca: mov eax, dword [esp+0x88+var_74]
+0x41dece: mov ecx, dword [esp+0x88+var_70]
+0x41ded2: add ebp, edx
+0x41ded4: dec eax
+0x41ded5: imul eax, ebp
+0x41ded8: mov dword [esp+0x88+var_54], eax
+0x41dedc: call sub_45c190
+0x41dee1: xor ecx, ecx
+0x41dee3: push 0xff
+0x41dee8: mov dword [esp+0x8c+var_6C], ecx
+0x41deec: mov ecx, dword [esp+0x8c+var_54]
+0x41def0: push 0x0
+0x41def2: push 0x0
+0x41def4: mov dword [esp+0x94+var_68], ecx
+0x41def8: push 0x0
+0x41defa: lea ecx, dword [esp+0x98+arg_4]
+0x41df01: mov dword [esp+0x98+var_64], eax
+0x41df05: mov dword [esp+0x98+var_60], ebp
+0x41df09: call sub_455130
+0x41df0e: push eax
+0x41df0f: mov ecx, edi
+0x41df11: call sub_45c240
+0x41df16: fld qword [esi+0x10]
+0x41df19: lea edx, dword [esp+0x88+var_6C]
+0x41df1d: push edx
+0x41df1e: call sub_4c1828
+0x41df23: mov ecx, dword [esp+0x8c+var_70]
+0x41df27: sub eax, ebp
+0x41df29: add eax, 0x35
+0x41df2c: push eax
+0x41df2d: call sub_45c190
+0x41df32: fld qword [esi+8]
+0x41df35: mov ebp, eax
+0x41df37: call sub_4c1828
+0x41df3c: sub eax, ebp
+0x41df3e: add eax, 0x36
+0x41df41: push eax
+0x41df42: mov eax, dword [esp+0x94+var_70]
+0x41df46: push eax
+0x41df47: mov ecx, edi
+0x41df49: call sub_461330
+0x41df4e: push 0x1
+0x41df50: mov ecx, edi
+0x41df52: call sub_45c270
+0x41df57: fld qword [esi+0x10]
+0x41df5a: call sub_4c1828
+0x41df5f: fld qword [esi+8]
+0x41df62: push eax
+0x41df63: call sub_4c1828
+0x41df68: mov ecx, dword [ebx+0x5c]
+0x41df6b: mov edx, dword [ecx+0x1110]
+0x41df71: push eax
+0x41df72: mov eax, dword [edx+0x140]
+0x41df78: push eax
+0x41df79: mov ecx, edi
+0x41df7b: call sub_461280
+0x41df80: push 0x0
+0x41df82: mov ecx, edi
+0x41df84: call sub_45c270
+0x41df89: pop edi
+0x41df8a: pop esi
+0x41df8b: pop ebp
+0x41df8c: pop ebx
+0x41df8d: add esp, 0x90
+0x41df93: ret 0x8
+0x41dd9c: mov edx, dword [edi+0x1110]
+0x41dda2: mov ebp, dword [edx+0x138]
+0x41db65: mov al, byte [esi+0xa6]
+0x41db6b: test al, al
+0x41db6d: jne loc_41db85
+0x41db6f: mov al, byte [esp+0x90+var_7D]
+0x41db73: test al, al
+0x41db75: jne loc_41db85
+0x41db77: mov eax, dword [edi+0x1110]
+0x41db7d: mov ebp, dword [eax+0x12c]
+0x41db83: jmp loc_41db91
+0x41db91: push 0xb0
+0x41db96: push 0xff
+0x41db9b: push 0xff
+0x41dba0: push 0xff
+0x41dba5: lea ecx, dword [esp+0x98+var_8]
+0x41dbac: call sub_455130
+0x41dbb1: mov edi, dword [esp+0x88+arg_18]
+0x41dbb8: push eax
+0x41dbb9: mov ecx, edi
+0x41dbbb: call sub_45c240
+0x41dbc0: fld qword [esi+0x10]
+0x41dbc3: call sub_4c1828
+0x41dbc8: fld qword [esi+8]
+0x41dbcb: push eax
+0x41dbcc: call sub_4c1828
+0x41dbd1: push eax
+0x41dbd2: push ebp
+0x41dbd3: mov ecx, edi
+0x41dbd5: call sub_461280
+0x41dbda: mov edx, dword [ebx+0x5c]
+0x41dbdd: mov eax, dword [edx+0x1110]
+0x41dbe3: mov ecx, dword [eax+0x14c]
+0x41dbe9: mov eax, dword [eax+0x150]
+0x41dbef: mov dword [esp+0x88+var_74], ecx
+0x41dbf3: mov dword [esp+0x88+var_70], eax
+0x41dbf7: call sub_45c1a0
+0x41dbfc: mov ecx, eax
+0x41dbfe: mov eax, 0x4ec4ec4f
+0x41dc03: imul ecx
+0x41dc05: mov ecx, dword [esp+0x88+var_74]
+0x41dc09: sar edx, 0x3
+0x41dc0c: mov ebp, edx
+0x41dc0e: shr ebp, 0x1f
+0x41dc11: add ebp, edx
+0x41dc13: call sub_45c190
+0x41dc18: mov ecx, dword [esp+0x88+var_5C]
+0x41dc1c: add ecx, 0xffffffbf
+0x41dc1f: imul ecx, ebp
+0x41dc22: push 0xff
+0x41dc27: push 0x0
+0x41dc29: push 0x0
+0x41dc2b: mov dword [esp+0x94+var_68], ecx
+0x41dc2f: push 0x0
+0x41dc31: lea ecx, dword [esp+0x98+var_28]
+0x41dc35: mov dword [esp+0x98+var_6C], 0x0
+0x41dc3d: mov dword [esp+0x98+var_64], eax
+0x41dc41: mov dword [esp+0x98+var_60], ebp
+0x41dc45: call sub_455130
+0x41dc4a: push eax
+0x41dc4b: mov ecx, edi
+0x41dc4d: call sub_45c240
+0x41dc52: push 0x1
+0x41dc54: mov ecx, edi
+0x41dc56: call sub_45c280
+0x41dc5b: fld qword [esi+0x10]
+0x41dc5e: lea edx, dword [esp+0x88+var_6C]
+0x41dc62: push edx
+0x41dc63: call sub_4c1828
+0x41dc68: fld qword [esi+8]
+0x41dc6b: push eax
+0x41dc6c: call sub_4c1828
+0x41dc71: push eax
+0x41dc72: mov eax, dword [esp+0x94+var_74]
+0x41dc76: push eax
+0x41dc77: mov ecx, edi
+0x41dc79: call sub_461330
+0x41dc7e: push 0x0
+0x41dc80: mov ecx, edi
+0x41dc82: call sub_45c280
+0x41dc87: mov ecx, dword [ebx+0x5c]
+0x41dc8a: mov edx, dword [esp+0x88+var_5C]
+0x41dc8e: mov eax, dword [ecx+edx*4+0x11f0]
+0x41dc95: mov ecx, dword [esp+0x88+var_70]
+0x41dc99: mov dword [esp+0x88+var_74], eax
+0x41dc9d: call sub_45c1a0
+0x41dca2: mov ecx, eax
+0x41dca4: mov eax, 0x66666667
+0x41dca9: imul ecx
+0x41dcab: sar edx, 0x2
+0x41dcae: mov ebp, edx
+0x41dcb0: shr ebp, 0x1f
+0x41dcb3: mov eax, dword [esp+0x88+var_74]
+0x41dcb7: mov ecx, dword [esp+0x88+var_70]
+0x41dcbb: add ebp, edx
+0x41dcbd: dec eax
+0x41dcbe: imul eax, ebp
+0x41dcc1: mov dword [esp+0x88+var_54], eax
+0x41dcc5: call sub_45c190
+0x41dcca: xor ecx, ecx
+0x41dccc: push 0xff
+0x41dcd1: mov dword [esp+0x8c+var_6C], ecx
+0x41dcd5: mov ecx, dword [esp+0x8c+var_54]
+0x41dcd9: push 0x0
+0x41dcdb: push 0x0
+0x41dcdd: mov dword [esp+0x94+var_68], ecx
+0x41dce1: push 0x0
+0x41dce3: lea ecx, dword [esp+0x98+var_48]
+0x41dce7: mov dword [esp+0x98+var_64], eax
+0x41dceb: mov dword [esp+0x98+var_60], ebp
+0x41dcef: call sub_455130
+0x41dcf4: push eax
+0x41dcf5: mov ecx, edi
+0x41dcf7: call sub_45c240
+0x41dcfc: fld qword [esi+0x10]
+0x41dcff: lea edx, dword [esp+0x88+var_6C]
+0x41dd03: push edx
+0x41dd04: call sub_4c1828
+0x41dd09: mov ecx, dword [esp+0x8c+var_70]
+0x41dd0d: sub eax, ebp
+0x41dd0f: add eax, 0x35
+0x41dd12: push eax
+0x41dd13: call sub_45c190
+0x41dd18: fld qword [esi+8]
+0x41dd1b: mov ebp, eax
+0x41dd1d: call sub_4c1828
+0x41dd22: sub eax, ebp
+0x41dd24: add eax, 0x36
+0x41dd27: push eax
+0x41dd28: mov eax, dword [esp+0x94+var_70]
+0x41dd2c: push eax
+0x41dd2d: mov ecx, edi
+0x41dd2f: call sub_461330
+0x41dd34: push 0x1
+0x41dd36: mov ecx, edi
+0x41dd38: call sub_45c270
+0x41dd3d: fld qword [esi+0x10]
+0x41dd40: call sub_4c1828
+0x41dd45: fld qword [esi+8]
+0x41dd48: push eax
+0x41dd49: call sub_4c1828
+0x41dd4e: mov ecx, dword [ebx+0x5c]
+0x41dd51: mov edx, dword [ecx+0x1110]
+0x41dd57: push eax
+0x41dd58: mov eax, dword [edx+0x140]
+0x41dd5e: push eax
+0x41dd5f: mov ecx, edi
+0x41dd61: call sub_461280
+0x41dd66: push 0x0
+0x41dd68: mov ecx, edi
+0x41dd6a: call sub_45c270
+0x41dd6f: pop edi
+0x41dd70: pop esi
+0x41dd71: pop ebp
+0x41dd72: pop ebx
+0x41dd73: add esp, 0x90
+0x41dd79: ret 0x8
+0x41db85: mov ecx, dword [edi+0x1110]
+0x41db8b: mov ebp, dword [ecx+0x130]
+0x41db3d: mov al, byte [esi+0xa6]
+0x41db43: test al, al
+0x41db45: jne loc_41db5a
+0x41db47: mov al, byte [esp+0x90+var_7D]
+0x41db4b: test al, al
+0x41db4d: jne loc_41db5a
+0x41db4f: mov ebp, dword [edi+0x1180]
+0x41db55: jmp loc_41d927
+0x41db5a: mov ebp, dword [edi+0x1184]
+0x41db60: jmp loc_41d927
+0x41db15: mov al, byte [esi+0xa6]
+0x41db1b: test al, al
+0x41db1d: jne loc_41db32
+0x41db1f: mov al, byte [esp+0x90+var_7D]
+0x41db23: test al, al
+0x41db25: jne loc_41db32
+0x41db27: mov ebp, dword [edi+0x1178]
+0x41db2d: jmp loc_41d927
+0x41db32: mov ebp, dword [edi+0x117c]
+0x41db38: jmp loc_41d927
+0x41daed: mov al, byte [esi+0xa6]
+0x41daf3: test al, al
+0x41daf5: jne loc_41db0a
+0x41daf7: mov al, byte [esp+0x90+var_7D]
+0x41dafb: test al, al
+0x41dafd: jne loc_41db0a
+0x41daff: mov ebp, dword [edi+0x1170]
+0x41db05: jmp loc_41d927
+0x41db0a: mov ebp, dword [edi+0x1174]
+0x41db10: jmp loc_41d927
+0x41dac5: mov al, byte [esi+0xa6]
+0x41dacb: test al, al
+0x41dacd: jne loc_41dae2
+0x41dacf: mov al, byte [esp+0x90+var_7D]
+0x41dad3: test al, al
+0x41dad5: jne loc_41dae2
+0x41dad7: mov ebp, dword [edi+0x1168]
+0x41dadd: jmp loc_41d927
+0x41dae2: mov ebp, dword [edi+0x116c]
+0x41dae8: jmp loc_41d927
+0x41da40: mov cl, byte [esi+0xa5]
+0x41d9f3: cmp dword [ebx+0x190], 0x7
+0x41d9fa: jne loc_41da38
+0x41d9fc: cmp dword [esi+0xe8], 0x3
+0x41da03: je loc_41da38
+0x41da05: mov eax, dword [esi+0x30]
+0x41da08: fld qword [ebx+0x1c0]
+0x41da0e: mov ecx, dword [esi+0x34]
+0x41da11: fmul qword [qword_4e0900]
+0x41da17: add ecx, eax
+0x41da19: mov dword [esp+0xa0+var_8C], ecx
+0x41da1d: fild dword [esp+0xa0+var_8C]
+0x41da21: fmul qword [qword_4e08f8]
+0x41da27: fsubp st1
+0x41da29: fmul qword [qword_4e08f0]
+0x41da2f: call sub_4c1828
+0x41daa1: mov al, byte [esi+0xd8]
+0x41daa7: test al, al
+0x41daa9: jne loc_41d927

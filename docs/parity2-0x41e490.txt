@@ -1,0 +1,58 @@
+Evidence ev_c6a16b673eee85270b7f19907e2ccbf95c1d3cffe1281fb67e93d524323350a6
+
+    esi = arg_0;
+    edi = ecx;
+    var_4 = edi[0x15];
+    sub_4c16a7();
+    esp = (esp - 0x24) + 0x10;
+    if (edi[0x16] >= 0x10) {
+            eax = edi[0x11];
+    }
+    else {
+            eax = edi + 0x44;
+    }
+    sub_4c16a7();
+    sub_4c16a7();
+    eax = sub_41e4f0();
+    return eax;
+
+
+ASSEMBLY
+0x41e490: push ecx
+0x41e491: push ebx
+0x41e492: push ebp
+0x41e493: push esi
+0x41e494: mov esi, dword [esp+0x10+arg_0]
+0x41e498: push edi
+0x41e499: push esi
+0x41e49a: mov edi, ecx
+0x41e49c: mov eax, dword [edi+0x54]
+0x41e49f: push 0x4
+0x41e4a1: lea ecx, dword [esp+0x1c+var_4]
+0x41e4a5: push 0x1
+0x41e4a7: push ecx
+0x41e4a8: mov dword [esp+0x24+var_4], eax
+0x41e4ac: call sub_4c16a7
+0x41e4b1: mov eax, dword [edi+0x58]
+0x41e4b4: add esp, 0x10
+0x41e4b7: cmp eax, 0x10
+0x41e4ba: jb loc_41e4c1
+0x41e4bc: mov eax, dword [edi+0x44]
+0x41e4bf: jmp loc_41e4c4
+0x41e4c4: mov edx, dword [esp+0x14+var_4]
+0x41e4c8: push esi
+0x41e4c9: push edx
+0x41e4ca: push 0x1
+0x41e4cc: push eax
+0x41e4cd: call sub_4c16a7
+0x41e4d2: push esi
+0x41e4d3: push 0x1
+0x41e4d5: lea eax, dword [edi+0x5c]
+0x41e4d8: push 0x1
+0x41e4da: push eax
+0x41e4db: call sub_4c16a7
+0x41e4e0: add esp, 0x20
+0x41e4e3: lea ebx, dword [edi+0x60]
+0x41e4e6: mov ebp, 0x6
+0x41e4eb: jmp sub_41e4f0
+0x41e4c1: lea eax, dword [edi+0x44]

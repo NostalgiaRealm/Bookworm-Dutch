@@ -1,0 +1,86 @@
+Evidence: ev_f77792f101a0ae82c1212b03b1a8bc1bbeb58db09817ca058bf0cc04baf7219c
+    var_4 = ecx;
+    decomp_var_8 = ebx;
+    decomp_var_c = esi;
+    decomp_var_10 = edi;
+    edi = ecx;
+    esi = edi[0xc7];
+    esi[0x2] = 0x0;
+    esi[0x3] = 0x0;
+    esi[0x4] = 0x0;
+    esi[0x5] = 0x0;
+    esi[0x6] = 0x0;
+    esi[0x7] = 0x0;
+    esi[0x8] = 0x0;
+    esi[0xb] = 0x0;
+    esi[0xc] = 0x0;
+    esi[0xd] = 0x0;
+    sub_401512(0x4f7f5e, 0x0);
+    esp = esp - 0x20;
+    esi[0x15] = 0x0;
+    sub_401512(0x4f7f5e, 0x0);
+    esi[0x1d] = 0x0;
+    eax = edi[0x10d];
+    ecx = eax;
+    if (eax >= 0x29) {
+            ecx = 0x29;
+    }
+    ecx = *(ecx * 0x4 + 0x4e06b8);
+    if (eax >= 0x2a) {
+            ecx = ecx + (eax - 0x29) * 0x7a120;
+    }
+    *(edi[0xc7] + 0x8) = *(edi[0xc6] + 0x8) - ecx;
+    edi[0x10d] = edi[0x10d] + 0x1;
+    sub_47c6d0(0xe, 0x4, decomp_var_10, decomp_var_c, decomp_var_8, var_4);
+    esp = esp - 0xc;
+    sub_47c7b0(edi[0x21a]);
+    asm { fld        qword [qword_4f9e20] };
+    edx = edi[0x17];
+    asm { fstp       qword [edi+0x1c8] };
+    edi[0xea] = 0x3e8;
+    if (edx[0x471] == 0x1) {
+            eax = edi[0x10d];
+            if (eax >= 0x9) {
+                    eax = 0x9;
+            }
+            ecx = 0x1;
+            asm { fild       dword [aPlayers_4e06b0+360+eax*4] };
+            asm { fstp       qword [dword_5071e8+8] };
+            edi[0x3c4] = ecx;
+    }
+    ecx = edi[0x10d];
+    edi[0x64] = 0x0;
+    if (ecx == 0x0) {
+            edx = 0x0;
+    }
+    else {
+            eax = ecx - 0x1;
+            edx = eax;
+            if (eax >= 0x29) {
+                    edx = 0x29;
+            }
+            edx = *(edx * 0x4 + 0x4e06b8);
+            if (eax >= 0x2a) {
+                    edx = edx + (eax - 0x29) * 0x7a120;
+            }
+    }
+    eax = ecx;
+    if (ecx >= 0x29) {
+            eax = 0x29;
+    }
+    eax = *(eax * 0x4 + 0x4e06b8);
+    if (ecx >= 0x2a) {
+            eax = eax + (ecx - 0x29) * 0x7a120;
+    }
+    ebx = 0x0;
+    asm { fild       dword [ecx+8] };
+    eax = eax - edx;
+    asm { fild       dword [esp+0x10+var_4] };
+    edi[0x114] = ebx;
+    edi[0x116] = ebx;
+    asm { fdivp      st1 };
+    asm { fstp       qword [edi+0x1c8] };
+    asm { fld        qword [qword_4f9e20] };
+    asm { fstp       qword [edi+0x1d0] };
+    return eax;
+

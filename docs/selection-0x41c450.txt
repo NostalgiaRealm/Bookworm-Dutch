@@ -1,0 +1,148 @@
+Native selection audit — 0x41c450
+Evidence: ev_f11016f153190b2131e6d099d55c054c58554b48e21fd0de0efba521248d6c6c
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    edx = arg_4[0xd];
+    decomp_var_4 = esi;
+    esi = arg_0[0xc];
+    ecx = arg_0[0xd];
+    esp = esp - 0x8;
+    decomp_var_8 = edi;
+    edi = arg_4[0xc];
+    esi = esi - edi;
+    ecx = ecx - edx;
+    if ((esi ^ (esi & 0x80000000 ? 0xffffffff : 0x0)) - (esi & 0x80000000 ? 0xffffffff : 0x0) == 0x1) {
+            edi = edi & 0x80000001;
+            bool_5 = edi != 0x0;
+            if (edi < 0x0) {
+                    edi = (edi - 0x1 | 0xfffffffe) + 0x1;
+            }
+            if (!bool_5) {
+                    switch (ecx) {
+                        case 0:
+                            eax = 0x1;
+                            break;
+                        case -1:
+                            eax = 0x1;
+                            break;
+                        default:
+                            if (edi == 0x1) {
+                                    if (ecx != 0x0) {
+                                            if (ecx != edi) {
+                                                    if (esi == 0x0 && (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0) == 0x1) {
+                                                            eax = 0x1;
+                                                    }
+                                                    else {
+                                                            eax = 0x0;
+                                                    }
+                                            }
+                                            else {
+                                                    eax = 0x1;
+                                            }
+                                    }
+                                    else {
+                                            eax = 0x1;
+                                    }
+                            }
+                            else {
+                                    if (esi == 0x0 && (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0) == 0x1) {
+                                            eax = 0x1;
+                                    }
+                                    else {
+                                            eax = 0x0;
+                                    }
+                            }
+                            break;
+                    }
+            }
+            else {
+                    if (edi == 0x1) {
+                            if (ecx != 0x0) {
+                                    if (ecx != edi) {
+                                            if (esi == 0x0 && (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0) == 0x1) {
+                                                    eax = 0x1;
+                                            }
+                                            else {
+                                                    eax = 0x0;
+                                            }
+                                    }
+                                    else {
+                                            eax = 0x1;
+                                    }
+                            }
+                            else {
+                                    eax = 0x1;
+                            }
+                    }
+                    else {
+                            if (esi == 0x0 && (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0) == 0x1) {
+                                    eax = 0x1;
+                            }
+                            else {
+                                    eax = 0x0;
+                            }
+                    }
+            }
+    }
+    else {
+            if (esi == 0x0 && (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0) == 0x1) {
+                    eax = 0x1;
+            }
+            else {
+                    eax = 0x0;
+            }
+    }
+    return eax;
+
+ASSEMBLY
+0x41c450: mov eax, dword [esp+arg_4]
+0x41c454: mov ecx, dword [esp+arg_0]
+0x41c458: mov edx, dword [eax+0x34]
+0x41c45b: push esi
+0x41c45c: mov esi, dword [ecx+0x30]
+0x41c45f: mov ecx, dword [ecx+0x34]
+0x41c462: push edi
+0x41c463: mov edi, dword [eax+0x30]
+0x41c466: sub esi, edi
+0x41c468: sub ecx, edx
+0x41c46a: mov eax, esi
+0x41c46c: cdq
+0x41c46d: xor eax, edx
+0x41c46f: sub eax, edx
+0x41c471: cmp eax, 0x1
+0x41c474: jne loc_41c49b
+0x41c476: and edi, 0x80000001
+0x41c47c: jns loc_41c483
+0x41c47e: dec edi
+0x41c47f: or edi, 0xfffffffe
+0x41c482: inc edi
+0x41c485: test ecx, ecx
+0x41c487: je loc_41c4ab
+0x41c489: cmp ecx, 0xffffffff
+0x41c48c: je loc_41c4ab
+0x41c48e: cmp edi, 0x1
+0x41c491: jne loc_41c49b
+0x41c493: test ecx, ecx
+0x41c495: je loc_41c4ab
+0x41c497: cmp ecx, edi
+0x41c499: je loc_41c4ab
+0x41c49b: test esi, esi
+0x41c49d: jne loc_41c4b0
+0x41c49f: mov eax, ecx
+0x41c4a1: cdq
+0x41c4a2: xor eax, edx
+0x41c4a4: sub eax, edx
+0x41c4a6: cmp eax, 0x1
+0x41c4a9: jne loc_41c4b0
+0x41c4ab: pop edi
+0x41c4ac: mov al, 0x1
+0x41c4ae: pop esi
+0x41c4af: ret
+0x41c4b0: pop edi
+0x41c4b1: xor al, al
+0x41c4b3: pop esi
+0x41c4b4: ret
+0x41c483: jne loc_41c48e
+

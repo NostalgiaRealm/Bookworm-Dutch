@@ -1,0 +1,130 @@
+Native selection audit — 0x44f6a0
+Evidence: ev_66e1cde43d1b93d9e21c36e6a3598de237b466061a0c2344603c60ecb4c73dcd
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    decomp_var_c = esi;
+    esi = ecx;
+    eax = (*0x4e0270)(edi, decomp_var_c, ebp, ebx);
+    ebx = arg_14;
+    ebp = arg_10;
+    esp = esp - 0x18;
+    esi[0x59] = eax;
+    sub_44ea20(ebp, ebx, saved_fp);
+    ecx = esi[0x9];
+    if (ecx != 0x0) {
+            esp = esp - 0x8;
+            if ((*(*ecx + 0x98))(ebp, ebx) == 0x0) {
+                    eax = esi[0x9];
+                    if (eax != 0x0) {
+                            esp = esp - 0x4;
+                            sub_44f620(eax);
+                            esi[0x9] = 0x0;
+                    }
+            }
+    }
+    esp = esp - 0x8;
+    eax = sub_44e980(ebp, ebx);
+    ecx = esi[0x11];
+    edi = eax;
+    if (ecx != 0x0 && ecx != edi) {
+            esp = esp - 0xc;
+            (*(*ecx + 0x6c))(ebp - ecx[0x2], ebx - ecx[0x3], esi[0x5a]);
+    }
+    esi[0x11] = edi;
+    esi[0x5a] = (arg_18 >= 0x0 ? 0x1 : 0x0) + ((arg_18 >= 0x0 ? 0x1 : 0x0) - 0x1);
+    if (edi != 0x0) {
+            if ((*(*edi + 0x3c))() != 0x0) {
+                    esp = esp - 0x4;
+                    sub_44e3a0(edi);
+            }
+            esp = esp - 0xc;
+            (*(*edi + 0x68))(ebp - edi[0x2], ebx - edi[0x3], arg_18);
+    }
+    return 0x1;
+
+ASSEMBLY
+0x44f6a0: push ebx
+0x44f6a1: push ebp
+0x44f6a2: push esi
+0x44f6a3: push edi
+0x44f6a4: mov esi, ecx
+0x44f6a6: call dword [dword_4e0268+8]
+0x44f6ac: mov ebx, dword [esp+arg_14]
+0x44f6b0: mov ebp, dword [esp+arg_10]
+0x44f6b4: push ebx
+0x44f6b5: push ebp
+0x44f6b6: mov ecx, esi
+0x44f6b8: mov dword [esi+0x164], eax
+0x44f6be: call sub_44ea20
+0x44f6c3: mov ecx, dword [esi+0x24]
+0x44f6c6: test ecx, ecx
+0x44f6c8: je loc_44f6ee
+0x44f6ca: mov eax, dword [ecx]
+0x44f6cc: push ebx
+0x44f6cd: push ebp
+0x44f6ce: call dword [eax+0x98]
+0x44f6d4: test al, al
+0x44f6d6: jne loc_44f6ee
+0x44f6d8: mov eax, dword [esi+0x24]
+0x44f6db: test eax, eax
+0x44f6dd: je loc_44f6ee
+0x44f6df: push eax
+0x44f6e0: mov ecx, esi
+0x44f6e2: call sub_44f620
+0x44f6e7: mov dword [esi+0x24], 0x0
+0x44f700: cmp ecx, edi
+0x44f702: je loc_44f71c
+0x44f704: mov eax, dword [esi+0x168]
+0x44f70a: mov edx, dword [ecx]
+0x44f70c: push eax
+0x44f70d: mov eax, ebx
+0x44f70f: sub eax, dword [ecx+0xc]
+0x44f712: push eax
+0x44f713: mov eax, ebp
+0x44f715: sub eax, dword [ecx+8]
+0x44f718: push eax
+0x44f719: call dword [edx+0x6c]
+0x44f738: mov edx, dword [edi]
+0x44f73a: mov ecx, edi
+0x44f73c: call dword [edx+0x3c]
+0x44f73f: test al, al
+0x44f741: je loc_44f74b
+0x44f743: push edi
+0x44f744: mov ecx, esi
+0x44f746: call sub_44e3a0
+0x44f74b: mov ecx, dword [esp+arg_18]
+0x44f74f: mov edx, dword [edi+8]
+0x44f752: mov eax, dword [edi]
+0x44f754: push ecx
+0x44f755: sub ebx, dword [edi+0xc]
+0x44f758: push ebx
+0x44f759: sub ebp, edx
+0x44f75b: push ebp
+0x44f75c: mov ecx, edi
+0x44f75e: call dword [eax+0x68]
+0x44f761: pop edi
+0x44f762: pop esi
+0x44f763: pop ebp
+0x44f764: mov al, 0x1
+0x44f766: pop ebx
+0x44f767: ret 0xc
+0x44f71c: mov edx, dword [esp+arg_18]
+0x44f720: xor ecx, ecx
+0x44f722: test edx, edx
+0x44f724: setge cl
+0x44f727: test edi, edi
+0x44f729: mov dword [esi+0x44], edi
+0x44f72c: lea ecx, dword [ecx+ecx-1]
+0x44f730: mov dword [esi+0x168], ecx
+0x44f736: je loc_44f761
+0x44f6ee: push ebx
+0x44f6ef: push ebp
+0x44f6f0: mov ecx, esi
+0x44f6f2: call sub_44e980
+0x44f6f7: mov ecx, dword [esi+0x44]
+0x44f6fa: test ecx, ecx
+0x44f6fc: mov edi, eax
+0x44f6fe: je loc_44f71c
+

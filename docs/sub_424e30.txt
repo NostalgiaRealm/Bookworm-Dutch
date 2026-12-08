@@ -1,0 +1,524 @@
+Evidence: ev_e15e5ac210186383ddf2cad76df284152cd5fd0e11d9cf5e84560fe992bcf6c4
+    &saved_fp = &saved_fp & 0xfffffff8;
+    edx = *dword_507288;
+    decomp_var_24 = ebx;
+    decomp_var_28 = ebp;
+    decomp_var_2c = esi;
+    esp = esp - 0x30;
+    var_30 = edi;
+    edi = ecx;
+    eax = edi[0x10d];
+    ebx = eax > edx ? 0x1 : 0x0;
+    var_1D = 0x0;
+    *dword_507288 = eax;
+    var_1C = 0x0;
+    if (eax >= 0xc) {
+            eax = 0xc;
+    }
+    esi = *(eax * 0x4 + 0x4e0784);
+    eax = edi[0x17];
+    if (eax[0x471] != 0x1 && esi > 0x0) {
+            eax = sub_4745a0();
+            temp_1 = eax % 0x64;
+            eax = eax / 0x64;
+            if (temp_1 < esi) {
+                    eax = edi[0x1b0];
+                    if (eax != 0x0) {
+                            edi[0x1b0] = 0x0;
+                    }
+                    else {
+                            var_1C = 0x1;
+                    }
+            }
+    }
+    if (ebx == 0x0) {
+            asm { fld        qword [edi+0x1a8] };
+            asm { fcomp      qword [qword_4f9e20] };
+            asm { fnstsw     ax };
+            if (!PARITY(HIBYTE(eax) & 0x41) && *(edi[0x17] + 0x11c4) == 0x0) {
+                    eax = edi[0x10d];
+                    var_1C = var_1C + 0x1;
+                    if (eax >= 0xb) {
+                            eax = 0xb;
+                    }
+                    asm { fld        qword [aPlayers_4e06b0+264+eax*8] };
+                    asm { fadd       qword [edi+0x1a8] };
+                    asm { fstp       qword [edi+0x1a8] };
+            }
+    }
+    var_18 = 0x0;
+    var_4 = 0xe9;
+    var_14 = edi + 0x13c;
+    goto loc_424f20;
+
+loc_424f20:
+    esi = var_14;
+    ebx = 0x7;
+    ecx = 0x31;
+    goto loc_424f33;
+
+loc_424f33:
+    eax = *esi;
+    if (eax != 0x0) {
+            if (var_1D == 0x0 && eax[0xd] != ebx) {
+                    var_1D = 0x1;
+            }
+            edx = eax[0xc];
+            eax[0xd] = ebx;
+            ebx = ebx - 0x1;
+            *(edi + (edx + ecx) * 0x4 + 0x78) = eax;
+            ecx = ecx - 0x7;
+    }
+    esi = esi - 0x1c;
+    if (&var_4 != 0x0) {
+            continue;
+    }
+    break;
+    var_10 = 0xffffffc0 - (sub_4745a0() & 0x3f);
+    eax = var_18;
+    ebp = eax & 0x80000001;
+    var_C = ebx;
+    if (ebp < 0x0) {
+            ebp = &decomp_var_m1;
+    }
+    ebp = &decomp_var_m1;
+    if (ebx < ebp) goto loc_425125;
+    goto loc_424f9d;
+
+loc_425125:
+    esi = var_14;
+    edx = 0x7;
+    do {
+            ecx = *esi;
+            if (ecx == 0x0) {
+                    edx = edx - 0x1;
+                    esi = esi - 0x1c;
+                    if (edx >= 0x0) {
+                            continue;
+                    }
+                    break;
+            }
+            if (ecx[0x3a] != 0x3) {
+                    edx = edx - 0x1;
+                    esi = esi - 0x1c;
+                    if (edx >= 0x0) {
+                            continue;
+                    }
+                    break;
+            }
+            if (edx >= 0x7) {
+                    eax = edi[0x17];
+                    if (eax[0x125d] == 0x0) {
+                            edi[0xee] = 0x1e;
+                            edi[0xef] = 0xa;
+                            eax[0x125d] = 0x1;
+                    }
+                    edx = edx - 0x1;
+                    esi = esi - 0x1c;
+                    if (edx >= 0x0) {
+                            continue;
+                    }
+                    break;
+            }
+            eax = ecx[0xd];
+            if (eax < 0x7) {
+                    eax = eax * 0x7 + ecx[0xc];
+                    eax = *(edi + eax * 0x4 + 0x94);
+                    if (eax != 0x0 && eax[0x3b] <= 0x0) {
+                            ecx = eax[0x3a];
+                            eax[0x3b] = 0x0;
+                            if (ecx == 0x0) {
+                                    eax[0x3b] = 0x1;
+                            }
+                            else {
+                                    if (ecx == 0x1) {
+                                            eax[0x3b] = 0x2;
+                                    }
+                                    else {
+                                            if (ecx == 0x2) {
+                                                    eax[0x3b] = 0x3;
+                                            }
+                                            else {
+                                                    if (ecx == 0x4) {
+                                                            eax[0x3b] = ecx;
+                                                    }
+                                                    else {
+                                                            if (ecx == 0x5) {
+                                                                    eax[0x3b] = ecx;
+                                                            }
+                                                    }
+                                            }
+                                    }
+                            }
+                    }
+            }
+            edx = edx - 0x1;
+            esi = esi - 0x1c;
+    } while (edx >= 0x0);
+    bool_56 = var_4 < 0x23f;
+    var_18 = var_18 + 0x1;
+    var_14 = var_14 + 0x4;
+    var_4 = var_4 + 0x39;
+    if (bool_56) {
+            continue;
+    }
+    break;
+
+loc_424f9d:
+    var_8 = edi + (ebx * 0x7 + eax) * 0x4 + 0x78;
+    &var_30 = &var_30;
+    goto loc_424fb0;
+    eax = var_1D;
+    if (eax != 0x0) {
+            ecx = edi[0x67];
+            eax = *ecx;
+            ebx = *eax;
+            var_4 = ecx;
+            if (ebx != ecx) {
+                    while (true) {
+                            esi = eax[0x2];
+                            eax = ebx[0x2];
+                            var_8 = esi;
+                            if (eax[0xa6] == 0x0) {
+                                    temp_6 = 0x2;
+                                    break;
+                            }
+                            ebp = eax[0xc];
+                            edx = eax[0xd];
+                            ecx = esi;
+                            esi = ecx[0xc];
+                            ecx = ecx[0xd];
+                            esi = esi - ebp;
+                            ecx = ecx - edx;
+                            eax = (esi ^ (esi & 0x80000000 ? 0xffffffff : 0x0)) - (esi & 0x80000000 ? 0xffffffff : 0x0);
+                            if (eax == 0x1) {
+                                    ebp = ebp & 0x80000001;
+                                    bool_38 = ebp != 0x0;
+                                    if (ebp < 0x0) {
+                                            ebp = &decomp_var_m1;
+                                    }
+                                    if (!bool_38) {
+                                            if (ecx != 0x0) {
+                                                    if (ecx != 0xffffffff) {
+                                                            if (ebp == 0x1) {
+                                                                    if (ecx != 0x0) {
+                                                                            if (ecx != ebp) {
+                                                                                    if (esi == 0x0) {
+                                                                                            eax = (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0);
+                                                                                            if (eax == 0x1) {
+                                                                                                    ecx = edi[0x67];
+                                                                                                    eax = ebx;
+                                                                                                    ebx = *ebx;
+                                                                                                    if (ebx != ecx) {
+                                                                                                            ecx = var_4;
+                                                                                                            continue;
+                                                                                                    }
+                                                                                                    temp_6 = 0x0;
+                                                                                                    break;
+                                                                                            }
+                                                                                            else {
+                                                                                                    temp_6 = 0x1;
+                                                                                                    break;
+                                                                                            }
+                                                                                    }
+                                                                                    else {
+                                                                                            temp_6 = 0x1;
+                                                                                            break;
+                                                                                    }
+                                                                            }
+                                                                            else {
+                                                                                    ecx = edi[0x67];
+                                                                                    eax = ebx;
+                                                                                    ebx = *ebx;
+                                                                                    if (ebx != ecx) {
+                                                                                            ecx = var_4;
+                                                                                            continue;
+                                                                                    }
+                                                                                    temp_6 = 0x0;
+                                                                                    break;
+                                                                            }
+                                                                    }
+                                                                    else {
+                                                                            ecx = edi[0x67];
+                                                                            eax = ebx;
+                                                                            ebx = *ebx;
+                                                                            if (ebx != ecx) {
+                                                                                    ecx = var_4;
+                                                                                    continue;
+                                                                            }
+                                                                            temp_6 = 0x0;
+                                                                            break;
+                                                                    }
+                                                            }
+                                                            else {
+                                                                    if (esi == 0x0) {
+                                                                            eax = (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0);
+                                                                            if (eax == 0x1) {
+                                                                                    ecx = edi[0x67];
+                                                                                    eax = ebx;
+                                                                                    ebx = *ebx;
+                                                                                    if (ebx != ecx) {
+                                                                                            ecx = var_4;
+                                                                                            continue;
+                                                                                    }
+                                                                                    temp_6 = 0x0;
+                                                                                    break;
+                                                                            }
+                                                                            else {
+                                                                                    temp_6 = 0x1;
+                                                                                    break;
+                                                                            }
+                                                                    }
+                                                                    else {
+                                                                            temp_6 = 0x1;
+                                                                            break;
+                                                                    }
+                                                            }
+                                                    }
+                                                    else {
+                                                            ecx = edi[0x67];
+                                                            eax = ebx;
+                                                            ebx = *ebx;
+                                                            if (ebx != ecx) {
+                                                                    ecx = var_4;
+                                                                    continue;
+                                                            }
+                                                            temp_6 = 0x0;
+                                                            break;
+                                                    }
+                                            }
+                                            else {
+                                                    ecx = edi[0x67];
+                                                    eax = ebx;
+                                                    ebx = *ebx;
+                                                    if (ebx != ecx) {
+                                                            ecx = var_4;
+                                                            continue;
+                                                    }
+                                                    temp_6 = 0x0;
+                                                    break;
+                                            }
+                                    }
+                                    else {
+                                            if (ebp == 0x1) {
+                                                    if (ecx != 0x0) {
+                                                            if (ecx != ebp) {
+                                                                    if (esi == 0x0) {
+                                                                            eax = (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0);
+                                                                            if (eax == 0x1) {
+                                                                                    ecx = edi[0x67];
+                                                                                    eax = ebx;
+                                                                                    ebx = *ebx;
+                                                                                    if (ebx != ecx) {
+                                                                                            ecx = var_4;
+                                                                                            continue;
+                                                                                    }
+                                                                                    temp_6 = 0x0;
+                                                                                    break;
+                                                                            }
+                                                                            else {
+                                                                                    temp_6 = 0x1;
+                                                                                    break;
+                                                                            }
+                                                                    }
+                                                                    else {
+                                                                            temp_6 = 0x1;
+                                                                            break;
+                                                                    }
+                                                            }
+                                                            else {
+                                                                    ecx = edi[0x67];
+                                                                    eax = ebx;
+                                                                    ebx = *ebx;
+                                                                    if (ebx != ecx) {
+                                                                            ecx = var_4;
+                                                                            continue;
+                                                                    }
+                                                                    temp_6 = 0x0;
+                                                                    break;
+                                                            }
+                                                    }
+                                                    else {
+                                                            ecx = edi[0x67];
+                                                            eax = ebx;
+                                                            ebx = *ebx;
+                                                            if (ebx != ecx) {
+                                                                    ecx = var_4;
+                                                                    continue;
+                                                            }
+                                                            temp_6 = 0x0;
+                                                            break;
+                                                    }
+                                            }
+                                            else {
+                                                    if (esi == 0x0) {
+                                                            eax = (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0);
+                                                            if (eax == 0x1) {
+                                                                    ecx = edi[0x67];
+                                                                    eax = ebx;
+                                                                    ebx = *ebx;
+                                                                    if (ebx != ecx) {
+                                                                            ecx = var_4;
+                                                                            continue;
+                                                                    }
+                                                                    temp_6 = 0x0;
+                                                                    break;
+                                                            }
+                                                            else {
+                                                                    temp_6 = 0x1;
+                                                                    break;
+                                                            }
+                                                    }
+                                                    else {
+                                                            temp_6 = 0x1;
+                                                            break;
+                                                    }
+                                            }
+                                    }
+                            }
+                            else {
+                                    if (esi == 0x0) {
+                                            eax = (ecx ^ (ecx & 0x80000000 ? 0xffffffff : 0x0)) - (ecx & 0x80000000 ? 0xffffffff : 0x0);
+                                            if (eax == 0x1) {
+                                                    ecx = edi[0x67];
+                                                    eax = ebx;
+                                                    ebx = *ebx;
+                                                    if (ebx != ecx) {
+                                                            ecx = var_4;
+                                                            continue;
+                                                    }
+                                                    temp_6 = 0x0;
+                                                    break;
+                                            }
+                                            else {
+                                                    temp_6 = 0x1;
+                                                    break;
+                                            }
+                                    }
+                                    else {
+                                            temp_6 = 0x1;
+                                            break;
+                                    }
+                            }
+                    }
+                    if (temp_6 != 0x0) {
+                            if (temp_6 == 0x1) {
+                                    ecx = var_4;
+                                    esi = var_8;
+                            }
+                            eax = *ecx;
+                            if (eax != ecx) {
+                                    while (eax[0x2] != esi) {
+                                            eax = *eax;
+                                            if (eax == ecx) {
+                                                    break;
+                                            }
+                                    }
+                                    if (eax != ecx) {
+                                            edx = *eax;
+                                            eax = edx;
+                                            if (edx != ecx) {
+                                                    do {
+                                                            *(int8_t *)(eax[0x2] + 0xa6) = 0x0;
+                                                            eax = *eax;
+                                                    } while (eax != ecx);
+                                            }
+                                            esp = esp - 0xc;
+                                            sub_41ee00(&var_4, edx, edi[0x67]);
+                                    }
+                            }
+                            ecx = edi[0x67];
+                            eax = ecx[0x1];
+                            if (eax != ecx) {
+                                    *eax[0x1] = *eax;
+                                    *(*eax + 0x4) = eax[0x1];
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                                    edi[0x68] = edi[0x68] - 0x1;
+                            }
+                            eax = edi[0x68];
+                            if (eax > 0x0) {
+                                    eax = sub_4233b0(esi);
+                                    &decomp_var_20 = decomp_var_28;
+                            }
+                            else {
+                                    esi[0xa6] = 0x0;
+                                    &decomp_var_20 = decomp_var_28;
+                            }
+                    }
+                    else {
+                            &decomp_var_20 = decomp_var_28;
+                    }
+            }
+            else {
+                    &decomp_var_20 = decomp_var_28;
+            }
+    }
+    else {
+            &decomp_var_20 = decomp_var_28;
+    }
+    return eax;
+
+loc_424fb0:
+    eax = sub_4bfd25(0xf0);
+    esp = (esp - 0x4) + 0x4;
+    if (eax != 0x0) {
+            esi = sub_41d2e0();
+            if (esi != 0x0) {
+                    asm { fild       dword [esp+0x30+var_4] };
+                    edx = var_C;
+                    esi[0xc] = var_18;
+                    asm { fstp       qword [esi+8] };
+                    asm { fild       dword [esp+0x30+var_10] };
+                    esi[0xd] = edx;
+                    asm { fstp       qword [esi+0x10] };
+                    eax = sub_41d0f0();
+                    asm { fld        qword [qword_4f9e20] };
+                    esi[0xa4] = eax;
+                    eax = var_1C;
+                    asm { fstp       qword [esi+0x20] };
+                    if (eax > 0x0 && ebx == ebp) {
+                            esi[0x3a] = 0x3;
+                            esi[0x3b] = 0x0;
+                            ecx = edi[0xe9];
+                            eax = edi[0x1b4];
+                            edi[0xe9] = ecx + 0x1;
+                            if (eax == 0x0) {
+                                    ecx = edi[0x17];
+                                    edi[0x1b4] = 0x1;
+                                    esp = esp - 0x4;
+                                    (*(*ecx + 0x94))(0x13);
+                            }
+                            esi[0xa4] = sub_41d0f0();
+                            var_1C = var_1C - 0x1;
+                    }
+                    if (esi[0x3a] == 0x0) {
+                            edx = sub_4745a0() % 0x14;
+                            if (edx == 0x0) {
+                                    esi[0x3a] = 0x1;
+                                    esi[0x3b] = edx;
+                                    (*(*edi[0x17] + 0x94))(0x16);
+                                    esp = esp - 0xc;
+                                    sub_4428e0(0x1c, 0x0);
+                                    eax = edi[0x17];
+                                    if (eax[0x125e] == 0x0) {
+                                            if (edi[0xee] == 0x0) {
+                                                    eax[0x125e] = 0x1;
+                                                    edi[0xee] = 0x50;
+                                                    edi[0xef] = 0x2;
+                                            }
+                                    }
+                            }
+                    }
+                    *var_8 = esi;
+                    var_10 = var_10 + (0xffffffc7 - sub_4745a0() % 0x50);
+            }
+    }
+    eax = var_C - 0x1;
+    var_C = eax;
+    var_8 = var_8 - 0x1c;
+    if (eax >= ebp) {
+            continue;
+    }
+    break;
+

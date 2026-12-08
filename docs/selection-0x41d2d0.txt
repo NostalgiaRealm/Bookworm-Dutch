@@ -1,0 +1,15 @@
+Native selection audit — 0x41d2d0
+Evidence: ev_6cf5833ed835a96226a3e930492b444471dfd4c92ef0715861eb2878557b88dd
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    eax = arg_0;
+    eax[0xa6] = 0x0;
+    return eax;
+
+ASSEMBLY
+0x41d2d0: mov eax, dword [esp+arg_0]
+0x41d2d4: mov byte [eax+0xa6], 0x0
+0x41d2db: ret
+

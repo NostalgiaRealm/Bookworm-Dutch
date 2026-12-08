@@ -1,0 +1,68 @@
+Evidence ev_7b06a6a21d20d11832ff8494e8e15962e72c8f12af70a710b3ae1d5e38d8831f
+
+    decomp_var_14 = esi;
+    decomp_var_18 = edi;
+    edi = arg_0;
+    esp = esp - 0x1c;
+    esi = ecx;
+    sub_43a7c0();
+    ecx = esi[0x17];
+    eax = (SAR(HIDWORD(ecx * 0x99), 0x2) >> 0x1f) + (SAR(HIDWORD(ecx * 0x99), 0x2));
+    if (eax >= 0xff) {
+            eax = 0xff;
+    }
+    sub_45c240(sub_455130(0xff, 0xff, 0xff, eax));
+    sub_45c230(esi[0x1f]);
+    eax = sub_45c220();
+    eax = (*(*eax + 0x4))();
+    eax = sub_45c2a0(esi + 0x60, 0x0, eax);
+    return eax;
+
+
+ASSEMBLY
+0x4468e0: sub esp, 0x10
+0x4468e3: push esi
+0x4468e4: push edi
+0x4468e5: mov edi, dword [esp+0x18+arg_0]
+0x4468e9: push edi
+0x4468ea: mov esi, ecx
+0x4468ec: call sub_43a7c0
+0x4468f1: mov ecx, dword [esi+0x5c]
+0x4468f4: imul ecx, ecx, 0xff
+0x4468fa: mov eax, 0x66666667
+0x4468ff: imul ecx
+0x446901: sar edx, 0x2
+0x446904: mov eax, edx
+0x446906: shr eax, 0x1f
+0x446909: add eax, edx
+0x44690b: cmp eax, 0xff
+0x446910: jl loc_446917
+0x446912: mov eax, 0xff
+0x446917: push eax
+0x446918: push 0xff
+0x44691d: push 0xff
+0x446922: push 0xff
+0x446927: lea ecx, dword [esp+0x28+var_10]
+0x44692b: call sub_455130
+0x446930: push eax
+0x446931: mov ecx, edi
+0x446933: call sub_45c240
+0x446938: mov eax, dword [esi+0x7c]
+0x44693b: push eax
+0x44693c: mov ecx, edi
+0x44693e: call sub_45c230
+0x446943: mov ecx, edi
+0x446945: call sub_45c220
+0x44694a: mov edx, dword [eax]
+0x44694c: mov ecx, eax
+0x44694e: call dword [edx+4]
+0x446951: push eax
+0x446952: push 0x0
+0x446954: add esi, 0x60
+0x446957: push esi
+0x446958: mov ecx, edi
+0x44695a: call sub_45c2a0
+0x44695f: pop edi
+0x446960: pop esi
+0x446961: add esp, 0x10
+0x446964: ret 0x4

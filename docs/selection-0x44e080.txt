@@ -1,0 +1,140 @@
+Native selection audit — 0x44e080
+Evidence: ev_d0a50c1a2f013ecf531d4c3651628ee6c1d9736caa112058143c17e23779f12c
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    ebp = arg_4;
+    esi = ecx;
+    ecx = esi[0x12];
+    esp = esp - 0x10;
+    edi = arg_0;
+    esi[0x50] = 0x1;
+    esi[0x15] = edi;
+    esi[0x16] = ebp;
+    if (ecx != 0x0 && ecx != esi[0x11]) {
+            esi[0x12] = 0x0;
+            (*(*ecx + 0x60))();
+    }
+    ecx = esi[0x11];
+    if (ecx != 0x0) {
+            (*(*ecx + 0x74))(edi - ecx[0x2], ebp - ecx[0x3]);
+            esp = esp - 0x10;
+            if ((*(*esi[0x11] + 0x98))(edi, ebp) != 0x0) {
+                    if (esi[0x12] == 0x0) {
+                            ecx = esi[0x11];
+                            esi[0x12] = ecx;
+                            (*(*ecx + 0x5c))();
+                    }
+            }
+            else {
+                    ecx = esi[0x12];
+                    if (ecx != 0x0) {
+                            esi[0x12] = 0x0;
+                            (*(*ecx + 0x60))();
+                    }
+            }
+    }
+    if (esi[0x2c] != 0x0) {
+            ebx = 0x0;
+            eax = esi[0xa];
+            arg_8 = eax;
+            if (eax[0x16] == 0x0) {
+                    eax = 0x0;
+            }
+            else {
+                    eax = sub_45c1a0();
+                    ebx = SAR(eax - (eax & 0x80000000 ? 0xffffffff : 0x0), 0x1);
+                    eax = sub_45c190();
+                    eax = SAR(eax - (eax & 0x80000000 ? 0xffffffff : 0x0), 0x1);
+            }
+            esp = esp - 0x8;
+            (*(*esi[0xa] + 0x38))(edi - eax, ebp - ebx);
+    }
+    return 0x1;
+
+ASSEMBLY
+0x44e080: push ebx
+0x44e081: push ebp
+0x44e082: mov ebp, dword [esp+0x8+arg_4]
+0x44e086: push esi
+0x44e087: mov esi, ecx
+0x44e089: mov ecx, dword [esi+0x48]
+0x44e08c: push edi
+0x44e08d: mov edi, dword [esp+0x10+arg_0]
+0x44e091: xor ebx, ebx
+0x44e093: cmp ecx, ebx
+0x44e095: mov byte [esi+0x50], 0x1
+0x44e099: mov dword [esi+0x54], edi
+0x44e09c: mov dword [esi+0x58], ebp
+0x44e09f: je loc_44e0ae
+0x44e0a1: cmp ecx, dword [esi+0x44]
+0x44e0a4: je loc_44e0ae
+0x44e0a6: mov dword [esi+0x48], ebx
+0x44e0a9: mov eax, dword [ecx]
+0x44e0ab: call dword [eax+0x60]
+0x44e0b5: mov edx, dword [ecx]
+0x44e0b7: mov eax, ebp
+0x44e0b9: sub eax, dword [ecx+0xc]
+0x44e0bc: push eax
+0x44e0bd: mov eax, edi
+0x44e0bf: sub eax, dword [ecx+8]
+0x44e0c2: push eax
+0x44e0c3: call dword [edx+0x74]
+0x44e0c6: mov ecx, dword [esi+0x44]
+0x44e0c9: mov edx, dword [ecx]
+0x44e0cb: push ebp
+0x44e0cc: push edi
+0x44e0cd: call dword [edx+0x98]
+0x44e0d3: test al, al
+0x44e0d5: je loc_44e0e9
+0x44e0d7: cmp dword [esi+0x48], ebx
+0x44e0da: jne loc_44e0f8
+0x44e0dc: mov ecx, dword [esi+0x44]
+0x44e0df: mov dword [esi+0x48], ecx
+0x44e0e2: mov eax, dword [ecx]
+0x44e0e4: call dword [eax+0x5c]
+0x44e0e7: jmp loc_44e0f8
+0x44e0f8: cmp byte [esi+0x2c], bl
+0x44e0fb: je loc_44e13a
+0x44e0fd: mov eax, dword [esi+0x28]
+0x44e100: mov ecx, dword [eax+0x58]
+0x44e103: cmp ecx, ebx
+0x44e105: mov dword [esp+0x8+arg_8], eax
+0x44e109: jne loc_44e10f
+0x44e10b: xor eax, eax
+0x44e10d: jmp loc_44e12c
+0x44e12c: mov ecx, dword [esi+0x28]
+0x44e12f: mov edx, dword [ecx]
+0x44e131: sub ebp, ebx
+0x44e133: push ebp
+0x44e134: sub edi, eax
+0x44e136: push edi
+0x44e137: call dword [edx+0x38]
+0x44e10f: call sub_45c1a0
+0x44e114: cdq
+0x44e115: sub eax, edx
+0x44e117: mov ebx, eax
+0x44e119: mov eax, dword [esp+0x8+arg_8]
+0x44e11d: mov ecx, dword [eax+0x58]
+0x44e120: sar ebx, 0x1
+0x44e122: call sub_45c190
+0x44e127: cdq
+0x44e128: sub eax, edx
+0x44e12a: sar eax, 0x1
+0x44e13a: pop edi
+0x44e13b: pop esi
+0x44e13c: pop ebp
+0x44e13d: mov al, 0x1
+0x44e13f: pop ebx
+0x44e140: ret 0x8
+0x44e0e9: mov ecx, dword [esi+0x48]
+0x44e0ec: cmp ecx, ebx
+0x44e0ee: je loc_44e0f8
+0x44e0f0: mov dword [esi+0x48], ebx
+0x44e0f3: mov edx, dword [ecx]
+0x44e0f5: call dword [edx+0x60]
+0x44e0ae: mov ecx, dword [esi+0x44]
+0x44e0b1: cmp ecx, ebx
+0x44e0b3: je loc_44e0f8
+

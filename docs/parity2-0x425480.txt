@@ -1,0 +1,457 @@
+Evidence ev_d79f41aa1b93172c43723561ac1dd6ca118d930339e31b6b927cd459ffcbfaa3
+
+    var_C = *0x0;
+    *0x0 = &var_C;
+    ebx = arg_0;
+    eax = ebx[0x15];
+    esi = 0x0;
+    esp = esp - 0x2c;
+    edi = ecx;
+    if (eax >= 0xb) {
+            esi = 0x5;
+    }
+    else {
+            if (eax == 0xa) {
+                    esi = sub_4745a0() & 0x1 | 0x4;
+            }
+            else {
+                    if (eax == 0x9) {
+                            esi = 0x4;
+                    }
+                    else {
+                            if (eax == 0x8) {
+                                    eax = sub_4745a0();
+                                    esi = (-(eax & 0x1) - -(eax & 0x1) + CARRY(EFLAGS(cf)) & 0x2) + 0x2;
+                            }
+                            else {
+                                    if (eax == 0x7) {
+                                            eax = sub_4745a0();
+                                            esi = (-(eax & 0x3) - -(eax & 0x3) + CARRY(EFLAGS(cf)) & 0x2) + 0x2;
+                                    }
+                                    else {
+                                            if (eax == 0x6) {
+                                                    if (*dword_50d558 >= 0x6) {
+                                                            eax = sub_4745a0();
+                                                            esi = (-(eax & 0x1) - -(eax & 0x1) + CARRY(EFLAGS(cf)) & 0x2) + 0x2;
+                                                    }
+                                                    else {
+                                                            esi = 0x2;
+                                                    }
+                                            }
+                                            else {
+                                                    if (eax == 0x5) {
+                                                            eax = sub_4745a0();
+                                                            if (eax % 0x5 == 0x0) {
+                                                                    esi = 0x2;
+                                                            }
+                                                    }
+                                                    else {
+                                                            if (eax == 0x4) {
+                                                                    eax = sub_4745a0();
+                                                                    if (eax % 0x64 == 0x0) {
+                                                                            esi = 0x2;
+                                                                    }
+                                                            }
+                                                    }
+                                            }
+                                    }
+                            }
+                    }
+            }
+    }
+    if (ebx[0x1d] >= 0x2) {
+            edi[0x3c8] = 0x1;
+            edi[0xf3] = esi;
+    }
+    if (ebx[0x1c] >= 0x2) {
+            esi = 0x5;
+            if (*(int8_t *)(edi[0x17] + 0x424) != 0x0) {
+                    eax = edi[0x6e];
+                    eax = eax + 0x1;
+            }
+            else {
+                    eax = 0x0;
+            }
+    }
+    else {
+            eax = ebx[0x1a];
+            if (eax >= 0x3) {
+                    esi = 0x5;
+                    if (*(int8_t *)(edi[0x17] + 0x424) != 0x0) {
+                            eax = edi[0x6e];
+                            eax = eax + 0x1;
+                    }
+                    else {
+                            eax = 0x0;
+                    }
+            }
+            else {
+                    if (eax >= 0x2) {
+                            if (esi <= 0x4) {
+                                    esi = 0x4;
+                                    if (*(int8_t *)(edi[0x17] + 0x424) != 0x0) {
+                                            eax = edi[0x6e];
+                                            eax = eax + 0x1;
+                                    }
+                                    else {
+                                            eax = 0x0;
+                                    }
+                            }
+                            else {
+                                    if (esi != 0x0 && *(int8_t *)(edi[0x17] + 0x424) != 0x0) {
+                                            eax = edi[0x6e];
+                                            eax = eax + 0x1;
+                                    }
+                                    else {
+                                            eax = 0x0;
+                                    }
+                            }
+                    }
+                    else {
+                            if (ebx[0x19] >= 0x3) {
+                                    eax = sub_4745a0();
+                                    if (esi <= (-(eax & 0x1) - -(eax & 0x1) + CARRY(EFLAGS(cf)) & 0x2) + 0x2) {
+                                            eax = sub_4745a0();
+                                            esi = (-(eax & 0x1) - -(eax & 0x1) + CARRY(EFLAGS(cf)) & 0x2) + 0x2;
+                                    }
+                            }
+                            if (esi != 0x0 && *(int8_t *)(edi[0x17] + 0x424) != 0x0) {
+                                    eax = edi[0x6e];
+                                    eax = eax + 0x1;
+                            }
+                            else {
+                                    eax = 0x0;
+                            }
+                    }
+            }
+    }
+    edi[0x6e] = eax;
+    if (eax >= 0x5) {
+            if (esi <= 0x5) {
+                    var_4 = 0x0;
+                    esp = esp - 0x4;
+                    eax = sub_4253a0(&var_C, decomp_var_1c, decomp_var_18);
+                    if (0x0 != 0x0) {
+                            ebx = 0x0;
+                            ebp = SAR(var_4 - 0x0, 0x2);
+                            if (ebp != 0x0 && *(ebx + sub_4745a0() % ebp * 0x4) != 0x0) {
+                                    if (0x5 >= 0x0) {
+                                            esi = 0x5;
+                                    }
+                                    esi = 0x5;
+                                    esp = esp - 0x4;
+                                    (*(*edi[0x17] + 0x94))(0x1a);
+                                    asm { fld        qword [qword_4f9e20] };
+                                    edi[0x3c8] = 0x1;
+                                    edi[0xf3] = esi;
+                                    asm { fstp       qword [ebp+0xe0] };
+                            }
+                            eax = sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    *0x0 = arg_0;
+            }
+            else {
+                    if (esi != 0x0) {
+                            var_4 = 0x0;
+                            esp = esp - 0x4;
+                            eax = sub_4253a0(&var_C, decomp_var_1c, decomp_var_18);
+                            if (0x0 != 0x0) {
+                                    ebx = 0x0;
+                                    ebp = SAR(var_4 - 0x0, 0x2);
+                                    if (ebp != 0x0 && *(ebx + sub_4745a0() % ebp * 0x4) != 0x0) {
+                                            esp = esp - 0x4;
+                                            (*(*edi[0x17] + 0x94))(0x1a);
+                                            asm { fld        qword [qword_4f9e20] };
+                                            edi[0x3c8] = 0x1;
+                                            edi[0xf3] = esi;
+                                            asm { fstp       qword [ebp+0xe0] };
+                                    }
+                                    eax = sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            *0x0 = arg_0;
+                    }
+                    else {
+                            *0x0 = arg_0;
+                    }
+            }
+    }
+    else {
+            if (eax >= 0x3) {
+                    if (esi <= 0x4) {
+                            var_4 = 0x0;
+                            esp = esp - 0x4;
+                            eax = sub_4253a0(&var_C, decomp_var_1c, decomp_var_18);
+                            if (0x0 != 0x0) {
+                                    ebx = 0x0;
+                                    ebp = SAR(var_4 - 0x0, 0x2);
+                                    if (ebp != 0x0 && *(ebx + sub_4745a0() % ebp * 0x4) != 0x0) {
+                                            if (0x4 >= 0x0) {
+                                                    esi = 0x4;
+                                            }
+                                            esi = 0x4;
+                                            esp = esp - 0x4;
+                                            (*(*edi[0x17] + 0x94))(0x1a);
+                                            asm { fld        qword [qword_4f9e20] };
+                                            edi[0x3c8] = 0x1;
+                                            edi[0xf3] = esi;
+                                            asm { fstp       qword [ebp+0xe0] };
+                                    }
+                                    eax = sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            *0x0 = arg_0;
+                    }
+                    else {
+                            if (esi != 0x0) {
+                                    var_4 = 0x0;
+                                    esp = esp - 0x4;
+                                    eax = sub_4253a0(&var_C, decomp_var_1c, decomp_var_18);
+                                    if (0x0 != 0x0) {
+                                            ebx = 0x0;
+                                            ebp = SAR(var_4 - 0x0, 0x2);
+                                            if (ebp != 0x0 && *(ebx + sub_4745a0() % ebp * 0x4) != 0x0) {
+                                                    esp = esp - 0x4;
+                                                    (*(*edi[0x17] + 0x94))(0x1a);
+                                                    asm { fld        qword [qword_4f9e20] };
+                                                    edi[0x3c8] = 0x1;
+                                                    edi[0xf3] = esi;
+                                                    asm { fstp       qword [ebp+0xe0] };
+                                            }
+                                            eax = sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                            }
+                            *0x0 = arg_0;
+                    }
+            }
+            else {
+                    if (esi != 0x0) {
+                            var_4 = 0x0;
+                            esp = esp - 0x4;
+                            eax = sub_4253a0(&var_C, decomp_var_1c, decomp_var_18);
+                            if (0x0 != 0x0) {
+                                    ebx = 0x0;
+                                    ebp = SAR(var_4 - 0x0, 0x2);
+                                    if (ebp != 0x0 && *(ebx + sub_4745a0() % ebp * 0x4) != 0x0) {
+                                            esp = esp - 0x4;
+                                            (*(*edi[0x17] + 0x94))(0x1a);
+                                            asm { fld        qword [qword_4f9e20] };
+                                            edi[0x3c8] = 0x1;
+                                            edi[0xf3] = esi;
+                                            asm { fstp       qword [ebp+0xe0] };
+                                    }
+                                    eax = sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            *0x0 = arg_0;
+                    }
+                    else {
+                            *0x0 = arg_0;
+                    }
+            }
+    }
+    return eax;
+
+
+ASSEMBLY
+0x425480: push 0xffffffff
+0x425482: mov eax, dword [fs:0x0]
+0x425488: push 0x4d4c88
+0x42548d: push eax
+0x42548e: mov dword [fs:0x0], esp
+0x425495: sub esp, 0x10
+0x425498: push ebx
+0x425499: mov ebx, dword [esp+0x20+arg_0]
+0x42549d: mov eax, dword [ebx+0x54]
+0x4254a0: push ebp
+0x4254a1: push esi
+0x4254a2: xor ebp, ebp
+0x4254a4: xor esi, esi
+0x4254a6: cmp eax, 0xb
+0x4254a9: push edi
+0x4254aa: mov edi, ecx
+0x4254ac: jl loc_4254b8
+0x4254ae: mov esi, 0x5
+0x4254b3: jmp loc_425574
+0x425574: mov eax, dword [ebx+0x74]
+0x425577: mov ecx, 0x2
+0x42557c: cmp eax, ecx
+0x42557e: jl loc_42558d
+0x425580: mov byte [edi+0x3c8], 0x1
+0x425587: mov dword [edi+0x3cc], esi
+0x425592: mov esi, 0x5
+0x425597: jmp loc_4255f0
+0x4255f0: mov edx, dword [edi+0x5c]
+0x4255f3: mov al, byte [edx+0x424]
+0x4255f9: test al, al
+0x4255fb: je loc_425606
+0x4255fd: mov eax, dword [edi+0x1b8]
+0x425603: inc eax
+0x425604: jmp loc_425608
+0x425608: cmp eax, 0x5
+0x42560b: mov dword [edi+0x1b8], eax
+0x425611: jl loc_42561f
+0x425613: cmp esi, 0x5
+0x425616: jg loc_425630
+0x425618: mov esi, 0x5
+0x42561d: jmp loc_425638
+0x425638: mov dword [esp+0x1c+var_8], ebp
+0x42563c: mov dword [esp+0x1c+var_4], ebp
+0x425640: mov dword [esp+0x1c+ret_addr], ebp
+0x425644: lea eax, dword [esp+0x1c+var_C]
+0x425648: push eax
+0x425649: mov ecx, edi
+0x42564b: mov dword [esp+0x20+arg_8], ebp
+0x42564f: call sub_4253a0
+0x425654: mov ebx, dword [esp+0x1c+var_8]
+0x425658: cmp ebx, ebp
+0x42565a: je loc_4256da
+0x42565c: mov ebp, dword [esp+0x1c+var_4]
+0x425660: sub ebp, ebx
+0x425662: sar ebp, 0x2
+0x425665: test ebp, ebp
+0x425667: je loc_4256d1
+0x425669: mov ecx, dword [edi+0x6c]
+0x42566c: call sub_4745a0
+0x425671: xor edx, edx
+0x425673: div ebp
+0x425675: mov ebp, dword [ebx+edx*4]
+0x425678: test ebp, ebp
+0x42567a: lea eax, dword [ebx+edx*4]
+0x42567d: je loc_4256d1
+0x42567f: test esi, esi
+0x425681: jl loc_425698
+0x425683: cmp esi, 0x5
+0x425686: jg loc_425698
+0x425688: mov dword [ebp+0xe8], esi
+0x42568e: mov dword [ebp+0xec], 0x0
+0x425698: mov ecx, dword [edi+0x5c]
+0x42569b: mov edx, dword [ecx]
+0x42569d: push 0x1a
+0x42569f: call dword [edx+0x94]
+0x4256a5: fld qword [qword_4f9e20]
+0x4256ab: mov byte [edi+0x3c8], 0x1
+0x4256b2: mov dword [edi+0x3cc], esi
+0x4256b8: fstp qword [ebp+0xe0]
+0x4256be: mov al, byte [ebp+0xa4]
+0x4256c4: mov byte [ebp+0xa5], al
+0x4256ca: mov byte [ebp+0xd8], 0x1
+0x4256d1: push ebx
+0x4256d2: call j_sub_4c1f5d
+0x4256d7: add esp, 0x4
+0x4256da: mov ecx, dword [esp+0x1c+arg_0]
+0x4256de: pop edi
+0x4256df: pop esi
+0x4256e0: pop ebp
+0x4256e1: pop ebx
+0x4256e2: mov dword [fs:0x0], ecx
+0x4256e9: add esp, 0x1c
+0x4256ec: ret 0x4
+0x425630: cmp esi, ebp
+0x425632: je loc_4256da
+0x42561f: cmp eax, 0x3
+0x425622: jl loc_425630
+0x425624: cmp esi, 0x4
+0x425627: jg loc_425630
+0x425629: mov esi, 0x4
+0x42562e: jmp loc_425638
+0x425606: xor eax, eax
+0x425599: mov eax, dword [ebx+0x68]
+0x42559c: cmp eax, 0x3
+0x42559f: jl loc_4255a8
+0x4255a1: mov esi, 0x5
+0x4255a6: jmp loc_4255f0
+0x4255a8: cmp eax, ecx
+0x4255aa: jl loc_4255b8
+0x4255ac: cmp esi, 0x4
+0x4255af: jg loc_4255ec
+0x4255b1: mov esi, 0x4
+0x4255b6: jmp loc_4255f0
+0x4255ec: cmp esi, ebp
+0x4255ee: je loc_425606
+0x4255b8: cmp dword [ebx+0x64], 0x3
+0x4255bc: jl loc_4255ec
+0x4255be: mov ecx, dword [edi+0x6c]
+0x4255c1: call sub_4745a0
+0x4255c6: and al, 0x1
+0x4255c8: neg al
+0x4255ca: sbb eax, eax
+0x4255cc: and eax, 0x2
+0x4255cf: add eax, 0x2
+0x4255d2: cmp esi, eax
+0x4255d4: jg loc_4255ec
+0x4255d6: mov ecx, dword [edi+0x6c]
+0x4255d9: call sub_4745a0
+0x4255de: and al, 0x1
+0x4255e0: neg al
+0x4255e2: sbb eax, eax
+0x4255e4: and eax, 0x2
+0x4255e7: add eax, 0x2
+0x4255ea: mov esi, eax
+0x42558d: cmp dword [ebx+0x70], ecx
+0x425590: jl loc_425599
+0x4254b8: cmp eax, 0xa
+0x4254bb: jne loc_4254d2
+0x4254bd: mov ecx, dword [edi+0x6c]
+0x4254c0: call sub_4745a0
+0x4254c5: mov esi, eax
+0x4254c7: and esi, 0x1
+0x4254ca: or esi, 0x4
+0x4254cd: jmp loc_425574
+0x4254d2: cmp eax, 0x9
+0x4254d5: jne loc_4254e1
+0x4254d7: mov esi, 0x4
+0x4254dc: jmp loc_425574
+0x4254e1: cmp eax, 0x8
+0x4254e4: jne loc_4254fe
+0x4254e6: mov ecx, dword [edi+0x6c]
+0x4254e9: call sub_4745a0
+0x4254ee: and al, 0x1
+0x4254f0: neg al
+0x4254f2: sbb eax, eax
+0x4254f4: and eax, 0x2
+0x4254f7: add eax, 0x2
+0x4254fa: mov esi, eax
+0x4254fc: jmp loc_425574
+0x4254fe: cmp eax, 0x7
+0x425501: jne loc_42551b
+0x425503: mov ecx, dword [edi+0x6c]
+0x425506: call sub_4745a0
+0x42550b: and al, 0x3
+0x42550d: neg al
+0x42550f: sbb eax, eax
+0x425511: and eax, 0x2
+0x425514: add eax, 0x2
+0x425517: mov esi, eax
+0x425519: jmp loc_425574
+0x42551b: cmp eax, 0x6
+0x42551e: jne loc_425541
+0x425520: cmp dword [dword_50d558], 0x6
+0x425527: jl loc_42556f
+0x425529: mov ecx, dword [edi+0x6c]
+0x42552c: call sub_4745a0
+0x425531: and al, 0x1
+0x425533: neg al
+0x425535: sbb eax, eax
+0x425537: and eax, 0x2
+0x42553a: add eax, 0x2
+0x42553d: mov esi, eax
+0x42553f: jmp loc_425574
+0x42556f: mov esi, 0x2
+0x425541: cmp eax, 0x5
+0x425544: jne loc_425555
+0x425546: mov ecx, dword [edi+0x6c]
+0x425549: call sub_4745a0
+0x42554e: mov ecx, 0x5
+0x425553: jmp loc_425567
+0x425567: xor edx, edx
+0x425569: div ecx
+0x42556b: test edx, edx
+0x42556d: jne loc_425574
+0x425555: cmp eax, 0x4
+0x425558: jne loc_425574
+0x42555a: mov ecx, dword [edi+0x6c]
+0x42555d: call sub_4745a0
+0x425562: mov ecx, 0x64

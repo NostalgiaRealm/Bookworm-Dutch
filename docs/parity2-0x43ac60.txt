@@ -1,0 +1,618 @@
+Evidence ev_9a905829a79bb491a7ee47079a22d7bd68326fc244f49faba29590995710473d
+
+    decomp_var_14 = esi;
+    esi = ecx;
+    esp = esp - 0x18;
+    decomp_var_18 = edi;
+    if (esi[0x15] == 0x0) {
+            eax = esi[0x16];
+            if (eax <= 0xa) {
+                    switch (*(eax * 0x4 + switch_table)) {
+                        case 0:
+                            esi[0x15] = sub_45c1a0() / sub_45c190();
+                            break;
+                        case 1:
+                            edi = sub_45c1a0();
+                            esi[0x15] = edi / sub_45c190();
+                            break;
+                        case 2:
+                            edi = sub_45c1a0();
+                            esi[0x15] = edi / sub_45c190();
+                            break;
+                        case 3:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        case 4:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        case 5:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        case 6:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        case 7:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        case 8:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        case 9:
+                            edi = sub_45c1a0();
+                            esi[0x15] = sub_45c190() / edi;
+                            break;
+                        default:
+                            esi[0x15] = 0x1;
+                            break;
+                    }
+            }
+    }
+    eax = esi[0x12];
+    if (eax > 0x0) {
+            eax = eax - 0x1;
+            esi[0x12] = eax;
+    }
+    else {
+            eax = esi[0x16];
+            if (eax >= 0x0) {
+                    if (eax > 0x9) {
+                            if (eax == 0xa) {
+                                    esi[0x14] = 0x0;
+                            }
+                    }
+                    else {
+                            eax = esi[0x4c];
+                            if (eax != 0x0) {
+                                    edx = esi[0x1];
+                                    edx = edx & 0x80000003;
+                                    bool_8 = edx != 0x0;
+                                    if (!bool_8) {
+                                            eax = esi[0x14];
+                                            temp_0 = (eax + 0x1) / esi[0x15];
+                                            temp_1 = (eax + 0x1) % esi[0x15];
+                                            eax = temp_0;
+                                            esi[0x14] = temp_1;
+                                    }
+                            }
+                            else {
+                                    edi = esi[0x15];
+                                    asm { fild       dword [esp+0x18+var_10] };
+                                    eax = edi - 0x1;
+                                    var_10 = eax;
+                                    asm { fmul       qword [esi+0x38] };
+                                    asm { fsub       qword [qword_4e08c8] };
+                                    asm { fild       dword [esp+0x18+var_10] };
+                                    asm { fstp       qword [esp+0x18+var_10] };
+                                    asm { fcom       qword [esp+0x18+var_10] };
+                                    asm { fnstsw     ax };
+                                    if (PARITY(HIBYTE(eax) & 0x5)) {
+                                            asm { fstp       st0 };
+                                            asm { fld        qword [esp+0x18+var_10] };
+                                    }
+                                    eax = sub_4c1828();
+                                    esi[0x14] = edi - eax - 0x1;
+                            }
+                    }
+            }
+            asm { fld        qword [esi+0x20] };
+            asm { fadd       qword [esi+0x10] };
+            asm { fst        qword [esi+0x10] };
+            asm { fld        qword [esi+0x30] };
+            asm { fadd       qword [esi+0x28] };
+            asm { fst        qword [esp+0x18+var_8] };
+            asm { fst        qword [esi+0x28] };
+            asm { fadd       qword [esi+0x18] };
+            asm { fst        qword [esp+0x18+var_10] };
+            asm { fstp       qword [esi+0x18] };
+            asm { fld        qword [esi+0x38] };
+            asm { fsub       qword [esi+0x40] };
+            asm { fst        qword [esi+0x38] };
+            asm { fcomp      qword [qword_4f9e20] };
+            asm { fnstsw     ax };
+            if (PARITY(HIBYTE(eax) & 0x5)) {
+                    asm { fcom       qword [qword_4f9e20] };
+                    asm { fnstsw     ax };
+                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                            asm { fld        qword [esi+0x20] };
+                            asm { fcomp      qword [qword_4f9e20] };
+                            asm { fnstsw     ax };
+                            if (PARITY(HIBYTE(eax) & 0x41)) {
+                                    ecx = *esi;
+                                    ecx = ecx[0x1];
+                                    asm { fild       dword [ecx+0x5c] };
+                                    asm { fxch       st0, st1 };
+                                    asm { fcompp };
+                                    asm { fnstsw     ax };
+                                    if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                            asm { fld        qword [esi+0x20] };
+                                            asm { fcomp      qword [qword_4f9e20] };
+                                            asm { fnstsw     ax };
+                                            if ((HIBYTE(eax) & 0x1) != 0x0) {
+                                                    asm { fld        qword [esp+0x18+var_10] };
+                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                    asm { fnstsw     ax };
+                                                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                            asm { fld        qword [esp+0x18+var_8] };
+                                                            asm { fcomp      qword [qword_4f9e20] };
+                                                            asm { fnstsw     ax };
+                                                            if (PARITY(HIBYTE(eax) & 0x41)) {
+                                                                    asm { fild       dword [ecx+0x60] };
+                                                                    asm { fcomp      qword [esp+0x18+var_10] };
+                                                                    asm { fnstsw     ax };
+                                                                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                                            asm { fld        qword [esp+0x18+var_8] };
+                                                                            asm { fcomp      qword [qword_4f9e20] };
+                                                                            asm { fnstsw     ax };
+                                                                            if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                                    esi[0x8] = 0x1;
+                                                                            }
+                                                                    }
+                                                            }
+                                                            else {
+                                                                    esi[0x8] = 0x1;
+                                                            }
+                                                    }
+                                                    else {
+                                                            asm { fild       dword [ecx+0x60] };
+                                                            asm { fcomp      qword [esp+0x18+var_10] };
+                                                            asm { fnstsw     ax };
+                                                            if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                                    asm { fld        qword [esp+0x18+var_8] };
+                                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                                    asm { fnstsw     ax };
+                                                                    if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                            esi[0x8] = 0x1;
+                                                                    }
+                                                            }
+                                                    }
+                                            }
+                                            else {
+                                                    esi[0x8] = 0x1;
+                                            }
+                                    }
+                                    else {
+                                            asm { fld        qword [esp+0x18+var_10] };
+                                            asm { fcomp      qword [qword_4f9e20] };
+                                            asm { fnstsw     ax };
+                                            if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                    asm { fld        qword [esp+0x18+var_8] };
+                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                    asm { fnstsw     ax };
+                                                    if (PARITY(HIBYTE(eax) & 0x41)) {
+                                                            asm { fild       dword [ecx+0x60] };
+                                                            asm { fcomp      qword [esp+0x18+var_10] };
+                                                            asm { fnstsw     ax };
+                                                            if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                                    asm { fld        qword [esp+0x18+var_8] };
+                                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                                    asm { fnstsw     ax };
+                                                                    if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                            esi[0x8] = 0x1;
+                                                                    }
+                                                            }
+                                                    }
+                                                    else {
+                                                            esi[0x8] = 0x1;
+                                                    }
+                                            }
+                                            else {
+                                                    asm { fild       dword [ecx+0x60] };
+                                                    asm { fcomp      qword [esp+0x18+var_10] };
+                                                    asm { fnstsw     ax };
+                                                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                            asm { fld        qword [esp+0x18+var_8] };
+                                                            asm { fcomp      qword [qword_4f9e20] };
+                                                            asm { fnstsw     ax };
+                                                            if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                    esi[0x8] = 0x1;
+                                                            }
+                                                    }
+                                            }
+                                    }
+                            }
+                            else {
+                                    asm { fstp       st0 };
+                                    esi[0x8] = 0x1;
+                            }
+                    }
+                    else {
+                            ecx = *esi;
+                            ecx = ecx[0x1];
+                            asm { fild       dword [ecx+0x5c] };
+                            asm { fxch       st0, st1 };
+                            asm { fcompp };
+                            asm { fnstsw     ax };
+                            if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                    asm { fld        qword [esi+0x20] };
+                                    asm { fcomp      qword [qword_4f9e20] };
+                                    asm { fnstsw     ax };
+                                    if ((HIBYTE(eax) & 0x1) != 0x0) {
+                                            asm { fld        qword [esp+0x18+var_10] };
+                                            asm { fcomp      qword [qword_4f9e20] };
+                                            asm { fnstsw     ax };
+                                            if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                    asm { fld        qword [esp+0x18+var_8] };
+                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                    asm { fnstsw     ax };
+                                                    if (PARITY(HIBYTE(eax) & 0x41)) {
+                                                            asm { fild       dword [ecx+0x60] };
+                                                            asm { fcomp      qword [esp+0x18+var_10] };
+                                                            asm { fnstsw     ax };
+                                                            if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                                    asm { fld        qword [esp+0x18+var_8] };
+                                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                                    asm { fnstsw     ax };
+                                                                    if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                            esi[0x8] = 0x1;
+                                                                    }
+                                                            }
+                                                    }
+                                                    else {
+                                                            esi[0x8] = 0x1;
+                                                    }
+                                            }
+                                            else {
+                                                    asm { fild       dword [ecx+0x60] };
+                                                    asm { fcomp      qword [esp+0x18+var_10] };
+                                                    asm { fnstsw     ax };
+                                                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                            asm { fld        qword [esp+0x18+var_8] };
+                                                            asm { fcomp      qword [qword_4f9e20] };
+                                                            asm { fnstsw     ax };
+                                                            if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                    esi[0x8] = 0x1;
+                                                            }
+                                                    }
+                                            }
+                                    }
+                                    else {
+                                            esi[0x8] = 0x1;
+                                    }
+                            }
+                            else {
+                                    asm { fld        qword [esp+0x18+var_10] };
+                                    asm { fcomp      qword [qword_4f9e20] };
+                                    asm { fnstsw     ax };
+                                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                            asm { fld        qword [esp+0x18+var_8] };
+                                            asm { fcomp      qword [qword_4f9e20] };
+                                            asm { fnstsw     ax };
+                                            if (PARITY(HIBYTE(eax) & 0x41)) {
+                                                    asm { fild       dword [ecx+0x60] };
+                                                    asm { fcomp      qword [esp+0x18+var_10] };
+                                                    asm { fnstsw     ax };
+                                                    if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                            asm { fld        qword [esp+0x18+var_8] };
+                                                            asm { fcomp      qword [qword_4f9e20] };
+                                                            asm { fnstsw     ax };
+                                                            if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                                    esi[0x8] = 0x1;
+                                                            }
+                                                    }
+                                            }
+                                            else {
+                                                    esi[0x8] = 0x1;
+                                            }
+                                    }
+                                    else {
+                                            asm { fild       dword [ecx+0x60] };
+                                            asm { fcomp      qword [esp+0x18+var_10] };
+                                            asm { fnstsw     ax };
+                                            if (!PARITY(HIBYTE(eax) & 0x5)) {
+                                                    asm { fld        qword [esp+0x18+var_8] };
+                                                    asm { fcomp      qword [qword_4f9e20] };
+                                                    asm { fnstsw     ax };
+                                                    if ((HIBYTE(eax) & 0x1) == 0x0) {
+                                                            esi[0x8] = 0x1;
+                                                    }
+                                            }
+                                    }
+                            }
+                    }
+            }
+            else {
+                    asm { fstp       st0 };
+                    esi[0x8] = 0x1;
+            }
+    }
+    return eax;
+
+
+ASSEMBLY
+0x43ac60: sub esp, 0x10
+0x43ac63: push esi
+0x43ac64: mov esi, ecx
+0x43ac66: mov eax, dword [esi+0x54]
+0x43ac69: test eax, eax
+0x43ac6b: push edi
+0x43ac6c: jne loc_43aec9
+0x43ac72: mov eax, dword [esi+0x58]
+0x43ac75: cmp eax, 0xa
+0x43ac78: ja loc_43aec9
+0x43ac7e: jmp dword [switch_table_43b02c+eax*4]
+0x43aec2: mov dword [esi+0x54], 0x1
+0x43aed0: dec eax
+0x43aed1: pop edi
+0x43aed2: mov dword [esi+0x48], eax
+0x43aed5: pop esi
+0x43aed6: add esp, 0x10
+0x43aed9: ret
+0x43aeda: mov eax, dword [esi+0x58]
+0x43aedd: test eax, eax
+0x43aedf: jl loc_43af59
+0x43aee1: cmp eax, 0x9
+0x43aee4: jle loc_43aef4
+0x43aee6: cmp eax, 0xa
+0x43aee9: jne loc_43af59
+0x43aeeb: mov dword [esi+0x50], 0x0
+0x43aef2: jmp loc_43af59
+0x43af59: fld qword [esi+0x20]
+0x43af5c: fadd qword [esi+0x10]
+0x43af5f: fst qword [esi+0x10]
+0x43af62: fld qword [esi+0x30]
+0x43af65: fadd qword [esi+0x28]
+0x43af68: fst qword [esp+0x18+var_8]
+0x43af6c: fst qword [esi+0x28]
+0x43af6f: fadd qword [esi+0x18]
+0x43af72: fst qword [esp+0x18+var_10]
+0x43af76: fstp qword [esi+0x18]
+0x43af79: fld qword [esi+0x38]
+0x43af7c: fsub qword [esi+0x40]
+0x43af7f: fst qword [esi+0x38]
+0x43af82: fcomp qword [qword_4f9e20]
+0x43af88: fnstsw ax
+0x43af8a: test ah, 0x5
+0x43af8d: jnp loc_43b01e
+0x43af93: fcom qword [qword_4f9e20]
+0x43af99: fnstsw ax
+0x43af9b: test ah, 0x5
+0x43af9e: jp loc_43afb0
+0x43afa0: fld qword [esi+0x20]
+0x43afa3: fcomp qword [qword_4f9e20]
+0x43afa9: fnstsw ax
+0x43afab: test ah, 0x41
+0x43afae: jnp loc_43b01e
+0x43afb0: mov ecx, dword [esi]
+0x43afb2: mov ecx, dword [ecx+4]
+0x43afb5: fild dword [ecx+0x5c]
+0x43afb8: fxch st0, st1
+0x43afba: fcompp
+0x43afbc: fnstsw ax
+0x43afbe: test ah, 0x41
+0x43afc1: jne loc_43afd3
+0x43afc3: fld qword [esi+0x20]
+0x43afc6: fcomp qword [qword_4f9e20]
+0x43afcc: fnstsw ax
+0x43afce: test ah, 0x1
+0x43afd1: je loc_43b020
+0x43afd3: fld qword [esp+0x18+var_10]
+0x43afd7: fcomp qword [qword_4f9e20]
+0x43afdd: fnstsw ax
+0x43afdf: test ah, 0x5
+0x43afe2: jp loc_43aff5
+0x43afe4: fld qword [esp+0x18+var_8]
+0x43afe8: fcomp qword [qword_4f9e20]
+0x43afee: fnstsw ax
+0x43aff0: test ah, 0x41
+0x43aff3: jnp loc_43b020
+0x43aff5: fild dword [ecx+0x60]
+0x43aff8: fcomp qword [esp+0x18+var_10]
+0x43affc: fnstsw ax
+0x43affe: test ah, 0x5
+0x43b001: jp loc_43b024
+0x43b003: fld qword [esp+0x18+var_8]
+0x43b007: fcomp qword [qword_4f9e20]
+0x43b00d: fnstsw ax
+0x43b00f: test ah, 0x1
+0x43b012: jne loc_43b024
+0x43b014: pop edi
+0x43b015: mov byte [esi+8], 0x1
+0x43b019: pop esi
+0x43b01a: add esp, 0x10
+0x43b01d: ret
+0x43b024: pop edi
+0x43b025: pop esi
+0x43b026: add esp, 0x10
+0x43b029: ret
+0x43b020: mov byte [esi+8], 0x1
+0x43b01e: fstp st0
+0x43aef4: mov al, byte [esi+0x4c]
+0x43aef7: test al, al
+0x43aef9: je loc_43af1a
+0x43aefb: mov edx, dword [esi+4]
+0x43aefe: and edx, 0x80000003
+0x43af04: jns loc_43af0b
+0x43af06: dec edx
+0x43af07: or edx, 0xfffffffc
+0x43af0a: inc edx
+0x43af0d: mov eax, dword [esi+0x50]
+0x43af10: inc eax
+0x43af11: cdq
+0x43af12: idiv dword [esi+0x54]
+0x43af15: mov dword [esi+0x50], edx
+0x43af18: jmp loc_43af59
+0x43af0b: jne loc_43af59
+0x43af1a: mov edi, dword [esi+0x54]
+0x43af1d: mov dword [esp+0x18+var_10], edi
+0x43af21: fild dword [esp+0x18+var_10]
+0x43af25: lea eax, dword [edi-1]
+0x43af28: mov dword [esp+0x18+var_10], eax
+0x43af2c: fmul qword [esi+0x38]
+0x43af2f: fsub qword [qword_4e08c8]
+0x43af35: fild dword [esp+0x18+var_10]
+0x43af39: fstp qword [esp+0x18+var_10]
+0x43af3d: fcom qword [esp+0x18+var_10]
+0x43af41: fnstsw ax
+0x43af43: test ah, 0x5
+0x43af46: jnp loc_43af4e
+0x43af48: fstp st0
+0x43af4a: fld qword [esp+0x18+var_10]
+0x43af4e: call sub_4c1828
+0x43af53: sub edi, eax
+0x43af55: dec edi
+0x43af56: mov dword [esi+0x50], edi
+0x43ae8c: mov edx, dword [esi]
+0x43ae8e: mov eax, dword [edx+4]
+0x43ae91: mov ecx, dword [eax+0x1110]
+0x43ae97: mov ecx, dword [ecx+0xfc]
+0x43ae9d: call sub_45c1a0
+0x43aea2: mov edx, dword [esi]
+0x43aea4: mov edi, eax
+0x43aea6: mov eax, dword [edx+4]
+0x43aea9: mov ecx, dword [eax+0x1110]
+0x43aeaf: mov ecx, dword [ecx+0xfc]
+0x43aeb5: call sub_45c190
+0x43aeba: cdq
+0x43aebb: idiv edi
+0x43aebd: mov dword [esi+0x54], eax
+0x43aec0: jmp loc_43aec9
+0x43aec9: mov eax, dword [esi+0x48]
+0x43aecc: test eax, eax
+0x43aece: jle loc_43aeda
+0x43ae56: mov edx, dword [esi]
+0x43ae58: mov eax, dword [edx+4]
+0x43ae5b: mov ecx, dword [eax+0x1110]
+0x43ae61: mov ecx, dword [ecx+0xdc]
+0x43ae67: call sub_45c1a0
+0x43ae6c: mov edx, dword [esi]
+0x43ae6e: mov edi, eax
+0x43ae70: mov eax, dword [edx+4]
+0x43ae73: mov ecx, dword [eax+0x1110]
+0x43ae79: mov ecx, dword [ecx+0xdc]
+0x43ae7f: call sub_45c190
+0x43ae84: cdq
+0x43ae85: idiv edi
+0x43ae87: mov dword [esi+0x54], eax
+0x43ae8a: jmp loc_43aec9
+0x43ae20: mov edx, dword [esi]
+0x43ae22: mov eax, dword [edx+4]
+0x43ae25: mov ecx, dword [eax+0x1110]
+0x43ae2b: mov ecx, dword [ecx+0xd8]
+0x43ae31: call sub_45c1a0
+0x43ae36: mov edx, dword [esi]
+0x43ae38: mov edi, eax
+0x43ae3a: mov eax, dword [edx+4]
+0x43ae3d: mov ecx, dword [eax+0x1110]
+0x43ae43: mov ecx, dword [ecx+0xd8]
+0x43ae49: call sub_45c190
+0x43ae4e: cdq
+0x43ae4f: idiv edi
+0x43ae51: mov dword [esi+0x54], eax
+0x43ae54: jmp loc_43aec9
+0x43ade7: mov edx, dword [esi]
+0x43ade9: mov eax, dword [edx+4]
+0x43adec: mov ecx, dword [eax+0x1110]
+0x43adf2: mov ecx, dword [ecx+0xd4]
+0x43adf8: call sub_45c1a0
+0x43adfd: mov edx, dword [esi]
+0x43adff: mov edi, eax
+0x43ae01: mov eax, dword [edx+4]
+0x43ae04: mov ecx, dword [eax+0x1110]
+0x43ae0a: mov ecx, dword [ecx+0xd4]
+0x43ae10: call sub_45c190
+0x43ae15: cdq
+0x43ae16: idiv edi
+0x43ae18: mov dword [esi+0x54], eax
+0x43ae1b: jmp loc_43aec9
+0x43adae: mov edx, dword [esi]
+0x43adb0: mov eax, dword [edx+4]
+0x43adb3: mov ecx, dword [eax+0x1110]
+0x43adb9: mov ecx, dword [ecx+0xd0]
+0x43adbf: call sub_45c1a0
+0x43adc4: mov edx, dword [esi]
+0x43adc6: mov edi, eax
+0x43adc8: mov eax, dword [edx+4]
+0x43adcb: mov ecx, dword [eax+0x1110]
+0x43add1: mov ecx, dword [ecx+0xd0]
+0x43add7: call sub_45c190
+0x43addc: cdq
+0x43addd: idiv edi
+0x43addf: mov dword [esi+0x54], eax
+0x43ade2: jmp loc_43aec9
+0x43ad75: mov edx, dword [esi]
+0x43ad77: mov eax, dword [edx+4]
+0x43ad7a: mov ecx, dword [eax+0x1110]
+0x43ad80: mov ecx, dword [ecx+0xcc]
+0x43ad86: call sub_45c1a0
+0x43ad8b: mov edx, dword [esi]
+0x43ad8d: mov edi, eax
+0x43ad8f: mov eax, dword [edx+4]
+0x43ad92: mov ecx, dword [eax+0x1110]
+0x43ad98: mov ecx, dword [ecx+0xcc]
+0x43ad9e: call sub_45c190
+0x43ada3: cdq
+0x43ada4: idiv edi
+0x43ada6: mov dword [esi+0x54], eax
+0x43ada9: jmp loc_43aec9
+0x43ad3c: mov edx, dword [esi]
+0x43ad3e: mov eax, dword [edx+4]
+0x43ad41: mov ecx, dword [eax+0x1110]
+0x43ad47: mov ecx, dword [ecx+0xc8]
+0x43ad4d: call sub_45c1a0
+0x43ad52: mov edx, dword [esi]
+0x43ad54: mov edi, eax
+0x43ad56: mov eax, dword [edx+4]
+0x43ad59: mov ecx, dword [eax+0x1110]
+0x43ad5f: mov ecx, dword [ecx+0xc8]
+0x43ad65: call sub_45c190
+0x43ad6a: cdq
+0x43ad6b: idiv edi
+0x43ad6d: mov dword [esi+0x54], eax
+0x43ad70: jmp loc_43aec9
+0x43acff: mov edx, dword [esi]
+0x43ad01: mov eax, dword [edx+4]
+0x43ad04: mov ecx, dword [eax+0x1110]
+0x43ad0a: mov ecx, dword [ecx+0xf4]
+0x43ad10: call sub_45c1a0
+0x43ad15: mov edx, dword [esi]
+0x43ad17: mov edi, eax
+0x43ad19: mov eax, dword [edx+4]
+0x43ad1c: mov ecx, dword [eax+0x1110]
+0x43ad22: mov ecx, dword [ecx+0xf4]
+0x43ad28: call sub_45c190
+0x43ad2d: mov ecx, eax
+0x43ad2f: mov eax, edi
+0x43ad31: cdq
+0x43ad32: idiv ecx
+0x43ad34: mov dword [esi+0x54], eax
+0x43ad37: jmp loc_43aec9
+0x43acc2: mov edx, dword [esi]
+0x43acc4: mov eax, dword [edx+4]
+0x43acc7: mov ecx, dword [eax+0x1110]
+0x43accd: mov ecx, dword [ecx+0xf0]
+0x43acd3: call sub_45c1a0
+0x43acd8: mov edx, dword [esi]
+0x43acda: mov edi, eax
+0x43acdc: mov eax, dword [edx+4]
+0x43acdf: mov ecx, dword [eax+0x1110]
+0x43ace5: mov ecx, dword [ecx+0xf0]
+0x43aceb: call sub_45c190
+0x43acf0: mov ecx, eax
+0x43acf2: mov eax, edi
+0x43acf4: cdq
+0x43acf5: idiv ecx
+0x43acf7: mov dword [esi+0x54], eax
+0x43acfa: jmp loc_43aec9
+0x43ac85: mov eax, dword [esi]
+0x43ac87: mov ecx, dword [eax+4]
+0x43ac8a: mov edx, dword [ecx+0x1110]
+0x43ac90: mov ecx, dword [edx+0xec]
+0x43ac96: call sub_45c1a0
+0x43ac9b: mov edi, eax
+0x43ac9d: mov eax, dword [esi]
+0x43ac9f: mov ecx, dword [eax+4]
+0x43aca2: mov edx, dword [ecx+0x1110]
+0x43aca8: mov ecx, dword [edx+0xec]
+0x43acae: call sub_45c190
+0x43acb3: mov ecx, eax
+0x43acb5: mov eax, edi
+0x43acb7: cdq
+0x43acb8: idiv ecx
+0x43acba: mov dword [esi+0x54], eax
+0x43acbd: jmp loc_43aec9

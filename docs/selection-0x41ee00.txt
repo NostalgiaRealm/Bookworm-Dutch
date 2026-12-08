@@ -1,0 +1,110 @@
+Native selection audit — 0x41ee00
+Evidence: ev_f556ebc5d7cdd0bbf8e3c3221d6c28b4bec13f4c3cb91a8df2189abb6598539e
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    eax = arg_4;
+    decomp_var_4 = ebx;
+    ebx = arg_8;
+    esp = esp - 0x8;
+    decomp_var_8 = edi;
+    edi = ecx;
+    ecx = edi[0x1];
+    if (eax == *ecx) {
+            if (ebx == ecx) {
+                    sub_42ada0();
+                    eax = arg_0;
+                    *eax = ebx;
+            }
+            else {
+                    if (eax != ebx) {
+                            esp = esp - 0x4;
+                            decomp_var_c = esi;
+                            do {
+                                    bool_7 = eax == edi[0x1];
+                                    esi = *eax;
+                                    if (!bool_7) {
+                                            *eax[0x1] = esi;
+                                            *(*eax + 0x4) = eax[0x1];
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                            edi[0x2] = edi[0x2] - 0x1;
+                                    }
+                                    eax = esi;
+                            } while (esi != ebx);
+                            esp = esp + 0x4;
+                    }
+                    eax = arg_0;
+                    *eax = ebx;
+            }
+    }
+    else {
+            if (eax != ebx) {
+                    esp = esp - 0x4;
+                    decomp_var_c = esi;
+                    do {
+                            bool_4 = eax == edi[0x1];
+                            esi = *eax;
+                            if (!bool_4) {
+                                    *eax[0x1] = esi;
+                                    *(*eax + 0x4) = eax[0x1];
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                                    edi[0x2] = edi[0x2] - 0x1;
+                            }
+                            eax = esi;
+                    } while (esi != ebx);
+                    esp = esp + 0x4;
+            }
+            eax = arg_0;
+            *eax = ebx;
+    }
+    return eax;
+
+ASSEMBLY
+0x41ee00: mov eax, dword [esp+arg_4]
+0x41ee04: push ebx
+0x41ee05: mov ebx, dword [esp+0x4+arg_8]
+0x41ee09: push edi
+0x41ee0a: mov edi, ecx
+0x41ee0c: mov ecx, dword [edi+4]
+0x41ee0f: cmp eax, dword [ecx]
+0x41ee11: jne loc_41ee29
+0x41ee13: cmp ebx, ecx
+0x41ee15: jne loc_41ee29
+0x41ee17: mov ecx, edi
+0x41ee19: call sub_42ada0
+0x41ee1e: mov eax, dword [esp+0x8+arg_0]
+0x41ee22: pop edi
+0x41ee23: mov dword [eax], ebx
+0x41ee25: pop ebx
+0x41ee26: ret 0xc
+0x41ee29: cmp eax, ebx
+0x41ee2b: je loc_41ee5b
+0x41ee2d: push esi
+0x41ee2e: mov edi, edi
+0x41ee37: mov ecx, dword [eax+4]
+0x41ee3a: mov dword [ecx], esi
+0x41ee3c: mov edx, dword [eax]
+0x41ee3e: mov ecx, dword [eax+4]
+0x41ee41: push eax
+0x41ee42: mov dword [edx+4], ecx
+0x41ee45: call j_sub_4c1f5d
+0x41ee4a: mov eax, dword [edi+8]
+0x41ee4d: add esp, 0x4
+0x41ee50: dec eax
+0x41ee51: mov dword [edi+8], eax
+0x41ee30: cmp eax, dword [edi+4]
+0x41ee33: mov esi, dword [eax]
+0x41ee35: je loc_41ee54
+0x41ee5a: pop esi
+0x41ee54: cmp esi, ebx
+0x41ee56: mov eax, esi
+0x41ee58: jne loc_41ee30
+0x41ee5b: mov eax, dword [esp+0x8+arg_0]
+0x41ee5f: pop edi
+0x41ee60: mov dword [eax], ebx
+0x41ee62: pop ebx
+0x41ee63: ret 0xc
+

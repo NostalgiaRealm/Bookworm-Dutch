@@ -1,0 +1,191 @@
+Evidence ev_506334ee4b5d3a295dbbad3a327753af83c9dfe550a06c4be5be81cf3f8da84a
+
+    decomp_var_4 = ebx;
+    ebx = arg_8;
+    decomp_var_8 = esi;
+    esi = arg_4;
+    esp = esp - 0xc;
+    decomp_var_c = edi;
+    edi = ecx;
+    eax = edi[0x1];
+    if (esi == *eax) {
+            if (ebx == eax) {
+                    sub_43fc00(eax[0x1]);
+                    eax = edi[0x1];
+                    eax[0x1] = eax;
+                    eax = edi[0x1];
+                    edi[0x2] = 0x0;
+                    *eax = eax;
+                    eax = edi[0x1];
+                    eax[0x2] = eax;
+                    eax = arg_0;
+                    *eax = *edi[0x1];
+            }
+            else {
+                    if (esi != ebx) {
+                            do {
+                                    ecx = esi;
+                                    if (esi[0x15] == 0x0) {
+                                            eax = esi[0x2];
+                                            if (eax[0x15] == 0x0) {
+                                                    esi = eax;
+                                                    eax = *esi;
+                                                    if (eax[0x15] == 0x0) {
+                                                            do {
+                                                                    esi = eax;
+                                                                    eax = *esi;
+                                                            } while (eax[0x15] == 0x0);
+                                                    }
+                                            }
+                                            else {
+                                                    eax = esi[0x1];
+                                                    if (eax[0x15] == 0x0) {
+                                                            while (true) {
+                                                                    if (esi != eax[0x2]) {
+                                                                            temp_0 = 0x0;
+                                                                            break;
+                                                                    }
+                                                                    esi = eax;
+                                                                    eax = eax[0x1];
+                                                                    if (eax[0x15] == 0x0) {
+                                                                            continue;
+                                                                    }
+                                                                    temp_0 = 0x1;
+                                                                    break;
+                                                            }
+                                                    }
+                                                    esi = eax;
+                                            }
+                                    }
+                                    esp = esp - 0x8;
+                                    eax = sub_43fdf0(&arg_10, ecx, saved_fp, arg_0, arg_4, arg_8, arg_c, arg_10, arg_14, arg_18, arg_1c, arg_20);
+                            } while (esi != ebx);
+                    }
+                    eax = arg_c;
+                    *eax = esi;
+            }
+    }
+    else {
+            if (esi != ebx) {
+                    do {
+                            ecx = esi;
+                            if (esi[0x15] == 0x0) {
+                                    eax = esi[0x2];
+                                    if (eax[0x15] == 0x0) {
+                                            esi = eax;
+                                            eax = *esi;
+                                            if (eax[0x15] == 0x0) {
+                                                    do {
+                                                            esi = eax;
+                                                            eax = *esi;
+                                                    } while (eax[0x15] == 0x0);
+                                            }
+                                    }
+                                    else {
+                                            eax = esi[0x1];
+                                            if (eax[0x15] == 0x0) {
+                                                    while (true) {
+                                                            if (esi != eax[0x2]) {
+                                                                    temp_0 = 0x0;
+                                                                    break;
+                                                            }
+                                                            esi = eax;
+                                                            eax = eax[0x1];
+                                                            if (eax[0x15] == 0x0) {
+                                                                    continue;
+                                                            }
+                                                            temp_0 = 0x1;
+                                                            break;
+                                                    }
+                                            }
+                                            esi = eax;
+                                    }
+                            }
+                            esp = esp - 0x8;
+                            eax = sub_43fdf0(&arg_10, ecx, saved_fp, arg_0, arg_4, arg_8, arg_c, arg_10, arg_14, arg_18, arg_1c, arg_20);
+                    } while (esi != ebx);
+            }
+            eax = arg_c;
+            *eax = esi;
+    }
+    return eax;
+
+
+ASSEMBLY
+0x440500: push ebx
+0x440501: mov ebx, dword [esp+0x4+arg_8]
+0x440505: push esi
+0x440506: mov esi, dword [esp+0x8+arg_4]
+0x44050a: push edi
+0x44050b: mov edi, ecx
+0x44050d: mov eax, dword [edi+4]
+0x440510: cmp esi, dword [eax]
+0x440512: jne loc_44054c
+0x440514: cmp ebx, eax
+0x440516: jne loc_44054c
+0x440518: mov eax, dword [eax+4]
+0x44051b: push eax
+0x44051c: mov ecx, edi
+0x44051e: call sub_43fc00
+0x440523: mov eax, dword [edi+4]
+0x440526: mov dword [eax+4], eax
+0x440529: mov eax, dword [edi+4]
+0x44052c: mov dword [edi+8], 0x0
+0x440533: mov dword [eax], eax
+0x440535: mov eax, dword [edi+4]
+0x440538: mov dword [eax+8], eax
+0x44053b: mov ecx, dword [edi+4]
+0x44053e: mov edx, dword [ecx]
+0x440540: mov eax, dword [esp+0xc+arg_0]
+0x440544: pop edi
+0x440545: pop esi
+0x440546: mov dword [eax], edx
+0x440548: pop ebx
+0x440549: ret 0xc
+0x44054c: cmp esi, ebx
+0x44054e: je loc_4405ab
+0x440550: mov al, byte [esi+0x15]
+0x440553: test al, al
+0x440555: mov ecx, esi
+0x440557: jne loc_44059a
+0x440559: mov eax, dword [esi+8]
+0x44055c: mov dl, byte [eax+0x15]
+0x44055f: test dl, dl
+0x440561: jne loc_44057d
+0x440563: mov esi, eax
+0x440565: mov eax, dword [esi]
+0x440567: mov dl, byte [eax+0x15]
+0x44056a: test dl, dl
+0x44056c: jne loc_44059a
+0x44056e: mov edi, edi
+0x440570: mov esi, eax
+0x440572: mov eax, dword [esi]
+0x440574: mov dl, byte [eax+0x15]
+0x440577: test dl, dl
+0x440579: je loc_440570
+0x44057b: jmp loc_44059a
+0x44059a: push ecx
+0x44059b: lea eax, dword [esp+0x4+arg_10]
+0x44059f: push eax
+0x4405a0: mov ecx, edi
+0x4405a2: call sub_43fdf0
+0x4405a7: cmp esi, ebx
+0x4405a9: jne loc_440550
+0x4405ab: mov eax, dword [esp+arg_C]
+0x4405af: pop edi
+0x4405b0: mov dword [eax], esi
+0x4405b2: pop esi
+0x4405b3: pop ebx
+0x4405b4: ret 0xc
+0x44057d: mov eax, dword [esi+4]
+0x440580: mov dl, byte [eax+0x15]
+0x440583: test dl, dl
+0x440585: jne loc_440598
+0x440587: cmp esi, dword [eax+8]
+0x44058a: jne loc_440598
+0x44058c: mov esi, eax
+0x44058e: mov eax, dword [eax+4]
+0x440591: mov dl, byte [eax+0x15]
+0x440594: test dl, dl
+0x440596: je loc_440587
+0x440598: mov esi, eax

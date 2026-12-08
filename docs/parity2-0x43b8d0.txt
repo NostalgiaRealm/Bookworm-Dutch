@@ -1,0 +1,91 @@
+Evidence ev_7f65a2e2ffa421e9bd08ff1d5a1391ca4e3f2190249bb5f7a72f46e28f8c843b
+
+    decomp_var_4 = ebx;
+    decomp_var_8 = ebp;
+    esp = esp - 0xc;
+    decomp_var_c = esi;
+    esi = *arg_10;
+    ebx = arg_14 > 0x0 ? 0x1 : 0x0;
+    if (arg_14 != 0x0) {
+            esp = esp - 0x4;
+            decomp_var_10 = edi;
+            do {
+                    edi = esi[0x2];
+                    (*(*edi + 0x4))();
+                    if ((*(*edi + 0x10))() != 0x0) {
+                            esp = esp - 0x4;
+                            (**edi)(edi);
+                            edi = *esi;
+                            if (esi != arg_10) {
+                                    *esi[0x1] = edi;
+                                    *(*esi + 0x4) = esi[0x1];
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                                    arg_14 = arg_14 - 0x1;
+                            }
+                            esi = edi;
+                    }
+                    else {
+                            esi = *esi;
+                    }
+            } while (esi != arg_10);
+            esp = esp + 0x4;
+    }
+    eax = ebx;
+    return eax;
+
+
+ASSEMBLY
+0x43b8d0: push ebx
+0x43b8d1: push ebp
+0x43b8d2: mov ebp, ecx
+0x43b8d4: mov edx, dword [ebp+0x18]
+0x43b8d7: mov eax, dword [ebp+0x14]
+0x43b8da: test edx, edx
+0x43b8dc: push esi
+0x43b8dd: mov esi, dword [eax]
+0x43b8df: seta bl
+0x43b8e2: cmp esi, eax
+0x43b8e4: je loc_43b933
+0x43b8e6: push edi
+0x43b8fc: mov eax, dword [edi]
+0x43b8fe: push edi
+0x43b8ff: mov ecx, edi
+0x43b901: call dword [eax]
+0x43b903: cmp esi, dword [ebp+0x14]
+0x43b906: mov edi, dword [esi]
+0x43b908: je loc_43b927
+0x43b90a: mov ecx, dword [esi+4]
+0x43b90d: mov dword [ecx], edi
+0x43b90f: mov edx, dword [esi]
+0x43b911: mov eax, dword [esi+4]
+0x43b914: push esi
+0x43b915: mov dword [edx+4], eax
+0x43b918: call j_sub_4c1f5d
+0x43b91d: mov eax, dword [ebp+0x18]
+0x43b920: add esp, 0x4
+0x43b923: dec eax
+0x43b924: mov dword [ebp+0x18], eax
+0x43b92d: cmp esi, dword [ebp+0x14]
+0x43b930: jne loc_43b8e7
+0x43b8e7: mov edi, dword [esi+8]
+0x43b8ea: mov eax, dword [edi]
+0x43b8ec: mov ecx, edi
+0x43b8ee: call dword [eax+4]
+0x43b8f1: mov edx, dword [edi]
+0x43b8f3: mov ecx, edi
+0x43b8f5: call dword [edx+0x10]
+0x43b8f8: test al, al
+0x43b8fa: je loc_43b92b
+0x43b932: pop edi
+0x43b927: mov esi, edi
+0x43b929: jmp loc_43b92d
+0x43b92b: mov esi, dword [esi]
+0x43b933: mov eax, dword [ebp+0xc]
+0x43b936: inc eax
+0x43b937: pop esi
+0x43b938: mov dword [ebp+0xc], eax
+0x43b93b: pop ebp
+0x43b93c: mov al, bl
+0x43b93e: pop ebx
+0x43b93f: ret

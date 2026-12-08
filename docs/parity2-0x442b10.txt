@@ -1,0 +1,106 @@
+Evidence ev_429a179c130d1a7e9fb28fe88206e294036703cc7eb4ac9950f6bd3f03dc57a0
+
+    esp = esp - 0x4;
+    decomp_var_4 = esi;
+    esi = ecx;
+    sub_4534d0();
+    asm { fld        qword [qword_4f9e20] };
+    eax = arg_0;
+    asm { fstp       qword [esi+0x70] };
+    asm { fld        qword [qword_4e0bf8] };
+    edx = esi[0xc5];
+    asm { fstp       qword [esi+0x78] };
+    ecx = 0x1;
+    asm { fld        qword [qword_4f9e20] };
+    esi[0x1a] = eax;
+    asm { fstp       qword [esi+0x88] };
+    eax = 0x0;
+    bool_0 = edx == eax;
+    asm { fld        qword [qword_4f9e20] };
+    asm { fstp       qword [esi+0x90] };
+    *esi = 0x4e6470;
+    asm { fld        qword [qword_4f9e20] };
+    esi[0x20] = eax;
+    asm { fstp       qword [esi+0x98] };
+    esi[0x21] = eax;
+    asm { fld        qword [qword_4f9e20] };
+    esi[0x2d] = 0xffffffff;
+    asm { fstp       qword [esi+0xa0] };
+    esi[0x2e] = eax;
+    asm { fld        qword [qword_4f9e20] };
+    esi[0x2f] = eax;
+    asm { fstp       qword [esi+0xa8] };
+    esi[0x30] = 0x61;
+    asm { fld        qword [qword_4f9e20] };
+    esi[0xc4] = eax;
+    asm { fstp       qword [esi+0x58] };
+    esi[0x21] = ecx;
+    esi[0x48] = ecx;
+    esi[0x20] = ecx;
+    esi[0xb1] = ecx;
+    esi[0xb0] = ecx;
+    esi[0x60] = eax;
+    esi[0x61] = eax;
+    if (!bool_0) {
+            esi[0x32] = 0x0;
+    }
+    esi[0xc5] = 0x0;
+    esi[0x32] = 0x0;
+    esi[0x48] = 0x1;
+    esi[0xf] = 0x1c;
+    esi[0x11] = 0x12;
+    eax = esi;
+    return eax;
+
+
+ASSEMBLY
+0x442b10: push esi
+0x442b11: mov esi, ecx
+0x442b13: call sub_4534d0
+0x442b18: fld qword [qword_4f9e20]
+0x442b1e: mov eax, dword [esp+0x4+arg_0]
+0x442b22: fstp qword [esi+0x70]
+0x442b25: fld qword [qword_4e0bf8]
+0x442b2b: mov dl, byte [esi+0xc5]
+0x442b31: fstp qword [esi+0x78]
+0x442b34: mov cl, 0x1
+0x442b36: fld qword [qword_4f9e20]
+0x442b3c: mov dword [esi+0x68], eax
+0x442b3f: fstp qword [esi+0x88]
+0x442b45: xor eax, eax
+0x442b47: cmp dl, al
+0x442b49: fld qword [qword_4f9e20]
+0x442b4f: fstp qword [esi+0x90]
+0x442b55: mov dword [esi], 0x4e6470
+0x442b5b: fld qword [qword_4f9e20]
+0x442b61: mov dword [esi+0x80], eax
+0x442b67: fstp qword [esi+0x98]
+0x442b6d: mov dword [esi+0x84], eax
+0x442b73: fld qword [qword_4f9e20]
+0x442b79: mov dword [esi+0xb4], 0xffffffff
+0x442b83: fstp qword [esi+0xa0]
+0x442b89: mov dword [esi+0xb8], eax
+0x442b8f: fld qword [qword_4f9e20]
+0x442b95: mov dword [esi+0xbc], eax
+0x442b9b: fstp qword [esi+0xa8]
+0x442ba1: mov dword [esi+0xc0], 0x61
+0x442bab: fld qword [qword_4f9e20]
+0x442bb1: mov byte [esi+0xc4], al
+0x442bb7: fstp qword [esi+0x58]
+0x442bba: mov byte [esi+0x21], cl
+0x442bbd: mov byte [esi+0x48], cl
+0x442bc0: mov byte [esi+0x20], cl
+0x442bc3: mov byte [esi+0xb1], cl
+0x442bc9: mov byte [esi+0xb0], cl
+0x442bcf: mov byte [esi+0x60], al
+0x442bd2: mov byte [esi+0x61], al
+0x442bd5: je loc_442bdd
+0x442bd7: mov dword [esi+0xc8], eax
+0x442bdd: mov byte [esi+0xc5], al
+0x442be3: mov dword [esi+0xc8], eax
+0x442be9: mov byte [esi+0x48], cl
+0x442bec: mov dword [esi+0x3c], 0x1c
+0x442bf3: mov dword [esi+0x44], 0x12
+0x442bfa: mov eax, esi
+0x442bfc: pop esi
+0x442bfd: ret 0x4

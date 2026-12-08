@@ -8,5 +8,73 @@
   "author": "Bookworm Dutch port contributors",
   "license": "UNLICENSED",
   "type": "module",
-  "main": "electron/main.cjs"
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test",
+    "test:pointer": "node scripts/diagnose-pointer.mjs",
+    "test:desktop": "node scripts/diagnose-desktop.mjs",
+    "test:desktop:protocol": "node scripts/smoke-desktop.mjs",
+    "test:android": "node scripts/diagnose-android.mjs",
+    "test:webkit": "python3 scripts/diagnose-webkit.py",
+    "desktop": "npm run build && electron .",
+    "dist:linux": "npm run build && electron-builder --linux AppImage tar.gz --x64",
+    "dist:web": "npm run build && node scripts/package-web.mjs",
+    "dist:win": "npm run build && electron-builder --win zip --x64",
+    "dist:win:portable": "npm run build && electron-builder --win portable --x64",
+    "dist:all": "npm run build && node scripts/package-web.mjs && electron-builder --linux AppImage tar.gz --win zip --x64"
+  },
+  "devDependencies": {
+    "archiver": "8.0.0",
+    "electron": "44.7.2",
+    "electron-builder": "26.15.3",
+    "vite": "8.3.4"
+  },
+  "build": {
+    "appId": "nl.bookworm.port",
+    "productName": "Bookworm Dutch",
+    "artifactName": "Bookworm-Dutch-${version}-${os}-${arch}.${ext}",
+    "asar": true,
+    "toolsets": {
+      "appimage": "1.0.3"
+    },
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "syncDesktopName": true,
+      "target": [
+        "AppImage",
+        "tar.gz"
+      ],
+      "category": "Game",
+      "icon": "public/assets/icon.png",
+      "executableName": "bookworm-dutch",
+      "synopsis": "Dutch Bookworm word game",
+      "desktop": {
+        "entry": {
+          "Name": "Bookworm Dutch",
+          "Comment": "Vorm woorden en houd de bibliotheek veilig",
+          "Categories": "Game;LogicGame;"
+        }
+      }
+    },
+    "win": {
+      "target": [
+        "zip"
+      ],
+      "icon": "public/assets/icon.ico",
+      "signExecutable": false
+    },
+    "portable": {
+      "artifactName": "Bookworm-Dutch-${version}-windows-${arch}-portable.exe"
+    }
+  }
 }

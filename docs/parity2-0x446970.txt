@@ -1,0 +1,34 @@
+Evidence ev_7886862828380b0fffe2a27ec230ad24c72451836084f3736e34a632ecea5417
+
+    esp = esp - 0x4;
+    decomp_var_4 = esi;
+    esi = ecx;
+    *esi = 0x4e6910;
+    if (esi[0x1e] >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    esi[0x1e] = 0xf;
+    esi[0x1d] = 0x0;
+    esi[0x64] = 0x0;
+    eax = sub_453570();
+    return eax;
+
+
+ASSEMBLY
+0x446970: push esi
+0x446971: mov esi, ecx
+0x446973: mov dword [esi], 0x4e6910
+0x446979: cmp dword [esi+0x78], 0x10
+0x44697d: jb loc_44698b
+0x44697f: mov eax, dword [esi+0x64]
+0x446982: push eax
+0x446983: call j_sub_4c1f5d
+0x446988: add esp, 0x4
+0x44698b: xor eax, eax
+0x44698d: mov dword [esi+0x78], 0xf
+0x446994: mov dword [esi+0x74], eax
+0x446997: mov byte [esi+0x64], al
+0x44699a: mov ecx, esi
+0x44699c: pop esi
+0x44699d: jmp sub_453570

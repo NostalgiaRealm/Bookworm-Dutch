@@ -1,0 +1,358 @@
+TAP version 13
+# Subtest: Lex spring reaches the same pose at60Hz,144Hz and a single delayed frame
+ok 1 - Lex spring reaches the same pose at60Hz,144Hz and a single delayed frame
+  ---
+  duration_ms: 1.72344
+  type: 'test'
+  ...
+# Subtest: frozen game clock preserves a voice and a feeding chain
+ok 2 - frozen game clock preserves a voice and a feeding chain
+  ---
+  duration_ms: 1.437561
+  type: 'test'
+  ...
+# Subtest: native fire uses independent60ms and80ms strip cycles
+ok 3 - native fire uses independent60ms and80ms strip cycles
+  ---
+  duration_ms: 0.16807
+  type: 'test'
+  ...
+# Subtest: native spin travels diagonally and finishes within100ticks
+ok 4 - native spin travels diagonally and finishes within100ticks
+  ---
+  duration_ms: 0.13442
+  type: 'test'
+  ...
+# Subtest: gravity and lifetime agree at precise native tick boundaries
+ok 5 - gravity and lifetime agree at precise native tick boundaries
+  ---
+  duration_ms: 0.17111
+  type: 'test'
+  ...
+# Subtest: game-over transition begins600ms after readiness and finishes at1600ms
+ok 6 - game-over transition begins600ms after readiness and finishes at1600ms
+  ---
+  duration_ms: 0.48946
+  type: 'test'
+  ...
+# Subtest: burn preserves its column for770ms and refill honors the native spawn coordinate
+ok 7 - burn preserves its column for770ms and refill honors the native spawn coordinate
+  ---
+  duration_ms: 0.41681
+  type: 'test'
+  ...
+# Subtest: scramble blocks selection for the complete1000ms diagonal spin
+ok 8 - scramble blocks selection for the complete1000ms diagonal spin
+  ---
+  duration_ms: 0.14888
+  type: 'test'
+  ...
+# Subtest: bonus completion preserves the score, synchronizes sequence12, and queues its native label
+ok 9 - bonus completion preserves the score, synchronizes sequence12, and queues its native label
+  ---
+  duration_ms: 0.27118
+  type: 'test'
+  ...
+# Subtest: bonus panel exits and enters at2px every20ms without advancing on pause
+ok 10 - bonus panel exits and enters at2px every20ms without advancing on pause
+  ---
+  duration_ms: 0.217261
+  type: 'test'
+  ...
+# Subtest: portable backup preserves board, selection, RNG and tutorial preference
+ok 11 - portable backup preserves board, selection, RNG and tutorial preference
+  ---
+  duration_ms: 3.384001
+  type: 'test'
+  ...
+# Subtest: merge adds uniquely named profiles and preserves existing saves
+ok 12 - merge adds uniquely named profiles and preserves existing saves
+  ---
+  duration_ms: 2.838321
+  type: 'test'
+  ...
+# Subtest: invalid save and unsupported backup cannot corrupt a library
+ok 13 - invalid save and unsupported backup cannot corrupt a library
+  ---
+  duration_ms: 1.229241
+  type: 'test'
+  ...
+# Subtest: native tables, both modes and per-player hints survive collision-safe backup merge
+ok 14 - native tables, both modes and per-player hints survive collision-safe backup merge
+  ---
+  duration_ms: 1.38567
+  type: 'test'
+  ...
+# Subtest: older partial statistics are filled and malformed nested statistics rejected
+ok 15 - older partial statistics are filled and malformed nested statistics rejected
+  ---
+  duration_ms: 3.586841
+  type: 'test'
+  ...
+# Subtest: book time uses native optional days/hours and padded minutes/seconds
+ok 16 - book time uses native optional days/hours and padded minutes/seconds
+  ---
+  duration_ms: 0.56089
+  type: 'test'
+  ...
+# Subtest: native book falls, tilts, bounces then reveals header and footer
+ok 17 - native book falls, tilts, bounces then reveals header and footer
+  ---
+  duration_ms: 0.609451
+  type: 'test'
+  ...
+# Subtest: original staggered board has 52 cells and symmetric hex adjacency
+ok 18 - original staggered board has 52 cells and symmetric hex adjacency
+  ---
+  duration_ms: 2.352791
+  type: 'test'
+  ...
+# Subtest: Dutch original dictionary reconstructed across carried prefixes and accents
+ok 19 - Dutch original dictionary reconstructed across carried prefixes and accents
+  ---
+  duration_ms: 22.521127
+  type: 'test'
+  ...
+# Subtest: Dutch score uses letter values, displayed level, additive reward weights and factor 10
+ok 20 - Dutch score uses letter values, displayed level, additive reward weights and factor 10
+  ---
+  duration_ms: 0.28918
+  type: 'test'
+  ...
+# Subtest: selection backtracks, jumps and forbids reused tiles
+ok 21 - selection backtracks, jumps and forbids reused tiles
+  ---
+  duration_ms: 34.524871
+  type: 'test'
+  ...
+# Subtest: valid words score once, collapse columns, refill, track stats and cross levels
+ok 22 - valid words score once, collapse columns, refill, track stats and cross levels
+  ---
+  duration_ms: 31.8846
+  type: 'test'
+  ...
+# Subtest: level book snapshots level words and time independently from game totals
+ok 23 - level book snapshots level words and time independently from game totals
+  ---
+  duration_ms: 1.036451
+  type: 'test'
+  ...
+# Subtest: bonus sequence awards original escalating values without replacing word score
+ok 24 - bonus sequence awards original escalating values without replacing word score
+  ---
+  duration_ms: 33.76338
+  type: 'test'
+  ...
+# Subtest: Q tile expands to QU in dictionary lookup and solver
+ok 25 - Q tile expands to QU in dictionary lookup and solver
+  ---
+  duration_ms: 0.37585
+  type: 'test'
+  ...
+# Subtest: classic clock is untimed and pause prevents both elapsed time and action fire
+ok 26 - classic clock is untimed and pause prevents both elapsed time and action fire
+  ---
+  duration_ms: 63.10499
+  type: 'test'
+  ...
+# Subtest: fire burns ordinary tiles, reward tiles resist, bottom flames end game
+ok 27 - fire burns ordinary tiles, reward tiles resist, bottom flames end game
+  ---
+  duration_ms: 40.087733
+  type: 'test'
+  ...
+# Subtest: scramble preserves fire and rerolls other letters with increasing penalty
+ok 28 - scramble preserves fire and rerolls other letters with increasing penalty
+  ---
+  duration_ms: 30.356079
+  type: 'test'
+  ...
+# Subtest: long words create rewards and combined gold rewards upgrade to sapphire
+ok 29 - long words create rewards and combined gold rewards upgrade to sapphire
+  ---
+  duration_ms: 33.027221
+  type: 'test'
+  ...
+# Subtest: serialized state keeps deterministic subsequent gameplay and rejects malformed saves
+ok 30 - serialized state keeps deterministic subsequent gameplay and rejects malformed saves
+  ---
+  duration_ms: 96.868381
+  type: 'test'
+  ...
+# Subtest: rank follows original level thresholds and caps at the last localized rank
+ok 31 - rank follows original level thresholds and caps at the last localized rank
+  ---
+  duration_ms: 0.11502
+  type: 'test'
+  ...
+# Subtest: a submitted tile under a flame is removed without an additional burn in that column
+ok 32 - a submitted tile under a flame is removed without an additional burn in that column
+  ---
+  duration_ms: 30.37502
+  type: 'test'
+  ...
+# Subtest: bonus word replenishes the classic fire buffer by its letter count
+ok 33 - bonus word replenishes the classic fire buffer by its letter count
+  ---
+  duration_ms: 30.96497
+  type: 'test'
+  ...
+# Subtest: action time handling is independent of the render tick size
+ok 34 - action time handling is independent of the render tick size
+  ---
+  duration_ms: 65.531331
+  type: 'test'
+  ...
+# Subtest: action ignition is marked before collapse and follows the original tile
+ok 35 - action ignition is marked before collapse and follows the original tile
+  ---
+  duration_ms: 32.49648
+  type: 'test'
+  ...
+# Subtest: native action retry retains its weighted remainder when a reward is drawn
+ok 36 - native action retry retains its weighted remainder when a reward is drawn
+  ---
+  duration_ms: 0.2066
+  type: 'test'
+  ...
+# Subtest: elapsed time stops on the losing action pulse for every tick size
+ok 37 - elapsed time stops on the losing action pulse for every tick size
+  ---
+  duration_ms: 62.39225
+  type: 'test'
+  ...
+# Subtest: action bottom warning counts ten through zero and clearing danger cancels it
+ok 38 - action bottom warning counts ten through zero and clearing danger cancels it
+  ---
+  duration_ms: 31.937991
+  type: 'test'
+  ...
+# Subtest: native level transitions advance once per word and restart the action cycle
+ok 39 - native level transitions advance once per word and restart the action cycle
+  ---
+  duration_ms: 31.82143
+  type: 'test'
+  ...
+# Subtest: the first refill after advancing a level suppresses the buffer fire
+ok 40 - the first refill after advancing a level suppresses the buffer fire
+  ---
+  duration_ms: 32.59514
+  type: 'test'
+  ...
+# Subtest: a reward resets native burn resistance until the next refill primes it
+ok 41 - a reward resets native burn resistance until the next refill primes it
+  ---
+  duration_ms: 30.06254
+  type: 'test'
+  ...
+# Subtest: mobile board maps all 52 visible touch targets without changing game coordinates
+ok 42 - mobile board maps all 52 visible touch targets without changing game coordinates
+  ---
+  duration_ms: 0.92678
+  type: 'test'
+  ...
+# Subtest: phone orientation preserves native desktop composition in landscape
+ok 43 - phone orientation preserves native desktop composition in landscape
+  ---
+  duration_ms: 0.913391
+  type: 'test'
+  ...
+# Subtest: original native v3 fixture imports all52 cells and round trips byte-for-byte
+ok 44 - original native v3 fixture imports all52 cells and round trips byte-for-byte
+  ---
+  duration_ms: 11.774324
+  type: 'test'
+  ...
+# Subtest: native seconds retain current-level and total time after resume and export
+ok 45 - native seconds retain current-level and total time after resume and export
+  ---
+  duration_ms: 16.230265
+  type: 'test'
+  ...
+# Subtest: fresh classic and action games export a complete native save independently of an imported document
+ok 46 - fresh classic and action games export a complete native save independently of an imported document
+  ---
+  duration_ms: 10.393773
+  type: 'test'
+  ...
+# Subtest: native export updates variable length words, tile types, fire damage, counters and action timing
+ok 47 - native export updates variable length words, tile types, fire damage, counters and action timing
+  ---
+  duration_ms: 7.670313
+  type: 'test'
+  ...
+# Subtest: native importer rejects truncation, invalid versions, oversized strings and trailing data
+ok 48 - native importer rejects truncation, invalid versions, oversized strings and trailing data
+  ---
+  duration_ms: 1.63041
+  type: 'test'
+  ...
+# Subtest: Wine registry imports only the game profiles and handles native NUL garbage
+ok 49 - Wine registry imports only the game profiles and handles native NUL garbage
+  ---
+  duration_ms: 0.872951
+  type: 'test'
+  ...
+# Subtest: Windows UTF16 registry round trips settings, profiles and all four native record tables
+ok 50 - Windows UTF16 registry round trips settings, profiles and all four native record tables
+  ---
+  duration_ms: 0.92776
+  type: 'test'
+  ...
+# Subtest: registry scores preserve UTF16 player names and invalid key names fail in Dutch
+ok 51 - registry scores preserve UTF16 player names and invalid key names fail in Dutch
+  ---
+  duration_ms: 0.60824
+  type: 'test'
+  ...
+# Subtest: native longest word keeps first equal length word and tracks cleared tile types
+ok 52 - native longest word keeps first equal length word and tracks cleared tile types
+  ---
+  duration_ms: 0.56364
+  type: 'test'
+  ...
+# Subtest: native bonus selection consumes rejected full-list draws and has a finite bound
+ok 53 - native bonus selection consumes rejected full-list draws and has a finite bound
+  ---
+  duration_ms: 0.409621
+  type: 'test'
+  ...
+# Subtest: Wine str(7) score lists keep decimal digits immediately after NUL escapes
+ok 54 - Wine str(7) score lists keep decimal digits immediately after NUL escapes
+  ---
+  duration_ms: 0.14135
+  type: 'test'
+  ...
+# Subtest: refill consumes native column/gap draws, generates bottom first and rerolls fire letters
+ok 55 - refill consumes native column/gap draws, generates bottom first and rerolls fire letters
+  ---
+  duration_ms: 0.2089
+  type: 'test'
+  ...
+# Subtest: the first bonus appears after a word in level two
+ok 56 - the first bonus appears after a word in level two
+  ---
+  duration_ms: 0.36409
+  type: 'test'
+  ...
+# Subtest: profile settings and tutorial preference persist independently
+ok 57 - profile settings and tutorial preference persist independently
+  ---
+  duration_ms: 5.534912
+  type: 'test'
+  ...
+# Subtest: independent score and word tables survive history pruning and duplicate submission
+ok 58 - independent score and word tables survive history pruning and duplicate submission
+  ---
+  duration_ms: 17.570136
+  type: 'test'
+  ...
+1..58
+# tests 58
+# suites 0
+# pass 58
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 886.651124

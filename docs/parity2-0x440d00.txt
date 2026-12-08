@@ -1,0 +1,78 @@
+Evidence ev_50de6948b636608f4f1668f15279073390e7d19d5bcc2f0c40cde20e80838a46
+
+    var_C = *0x0;
+    *0x0 = &var_C;
+    decomp_var_14 = esi;
+    esi = ecx;
+    esp = esp - 0x18;
+    decomp_var_18 = edi;
+    *esi = 0x4e2ae0;
+    esi[0x16] = 0x4e2ad0;
+    ecx = esi[0x35];
+    if (ecx != 0x0) {
+            esp = esp - 0x4;
+            (**ecx)(0x1);
+            esi[0x35] = 0x0;
+    }
+    ecx = esi[0x34];
+    if (ecx != 0x0) {
+            esp = esp - 0x4;
+            (**ecx)(0x1);
+            esi[0x34] = 0x0;
+    }
+    ecx = esi[0x18];
+    if (ecx != 0x0) {
+            esp = esp - 0x4;
+            (**ecx)(0x1);
+            esi[0x18] = 0x0;
+    }
+    eax = sub_453570();
+    *0x0 = var_C;
+    return eax;
+
+
+ASSEMBLY
+0x440d00: push 0xffffffff
+0x440d02: push 0x4d6578
+0x440d07: mov eax, dword [fs:0x0]
+0x440d0d: push eax
+0x440d0e: mov dword [fs:0x0], esp
+0x440d15: push ecx
+0x440d16: push esi
+0x440d17: mov esi, ecx
+0x440d19: push edi
+0x440d1a: mov dword [esp+0x18+var_10], esi
+0x440d1e: mov dword [esi], 0x4e2ae0
+0x440d24: mov dword [esi+0x58], 0x4e2ad0
+0x440d2b: mov ecx, dword [esi+0xd4]
+0x440d31: xor edi, edi
+0x440d33: cmp ecx, edi
+0x440d35: mov dword [esp+0x18+var_4], edi
+0x440d39: je loc_440d47
+0x440d3b: mov eax, dword [ecx]
+0x440d3d: push 0x1
+0x440d3f: call dword [eax]
+0x440d41: mov dword [esi+0xd4], edi
+0x440d51: mov edx, dword [ecx]
+0x440d53: push 0x1
+0x440d55: call dword [edx]
+0x440d57: mov dword [esi+0xd0], edi
+0x440d64: mov eax, dword [ecx]
+0x440d66: push 0x1
+0x440d68: call dword [eax]
+0x440d6a: mov dword [esi+0x60], edi
+0x440d6d: mov ecx, esi
+0x440d6f: mov dword [esp+0x18+var_4], 0xffffffff
+0x440d77: call sub_453570
+0x440d7c: mov ecx, dword [esp+0x18+var_C]
+0x440d80: pop edi
+0x440d81: pop esi
+0x440d82: mov dword [fs:0x0], ecx
+0x440d89: add esp, 0x10
+0x440d8c: ret
+0x440d5d: mov ecx, dword [esi+0x60]
+0x440d60: cmp ecx, edi
+0x440d62: je loc_440d6d
+0x440d47: mov ecx, dword [esi+0xd0]
+0x440d4d: cmp ecx, edi
+0x440d4f: je loc_440d5d

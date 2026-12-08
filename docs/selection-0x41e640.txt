@@ -1,0 +1,53 @@
+Native selection audit — 0x41e640
+Evidence: ev_141ff7e700cb2ecbd1a48629a7388c8e91fd536c3a69d7a38eaf5be537012fd8
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    decomp_var_4 = esi;
+    esi = arg_0;
+    esp = esp - 0x8;
+    decomp_var_8 = edi;
+    edi = arg_4;
+    if (esi != edi) {
+            esp = esp - 0x4;
+            decomp_var_c = ebx;
+            ebx = arg_8;
+            do {
+                    (ebx)(esi[0x2], decomp_var_c);
+                    esi = *esi;
+                    esp = (esp - 0x4) + 0x4;
+            } while (esi != edi);
+            eax = ebx;
+    }
+    else {
+            eax = arg_8;
+    }
+    return eax;
+
+ASSEMBLY
+0x41e640: push esi
+0x41e641: mov esi, dword [esp+0x4+arg_0]
+0x41e645: push edi
+0x41e646: mov edi, dword [esp+0x8+arg_4]
+0x41e64a: cmp esi, edi
+0x41e64c: je loc_41e668
+0x41e64e: push ebx
+0x41e64f: mov ebx, dword [esp+0xc+arg_8]
+0x41e653: mov eax, dword [esi+8]
+0x41e656: push eax
+0x41e657: call ebx
+0x41e659: mov esi, dword [esi]
+0x41e65b: add esp, 0x4
+0x41e65e: cmp esi, edi
+0x41e660: jne loc_41e653
+0x41e662: mov eax, ebx
+0x41e664: pop ebx
+0x41e665: pop edi
+0x41e666: pop esi
+0x41e667: ret
+0x41e668: mov eax, dword [esp+0x8+arg_8]
+0x41e66c: pop edi
+0x41e66d: pop esi
+0x41e66e: ret
+

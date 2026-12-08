@@ -1,0 +1,167 @@
+Native selection audit — 0x41cdf0
+Evidence: ev_ed94c7bb08be73bb74fa87eec69a60ef266bab68260c3fd8c1de1695a7d7d163
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    &saved_fp = &saved_fp & 0xfffffff8;
+    decomp_var_10 = ebx;
+    decomp_var_14 = esi;
+    esp = esp - 0x18;
+    decomp_var_18 = edi;
+    ebx = 0x0;
+    edi = ecx + 0x78;
+    while (true) {
+            esi = 0x0;
+            edx = edi;
+            while (true) {
+                    ecx = *edx;
+                    if (ecx == 0x0) {
+                            esi = esi + 0x1;
+                            edx = edx + 0x4;
+                            if (esi < 0x7) {
+                                    continue;
+                            }
+                            temp_0 = 0x1;
+                            break;
+                    }
+                    asm { fild       dword [ebp+arg_0] };
+                    asm { fst        qword [esp+0x18+var_8] };
+                    asm { fcomp      qword [ecx+8] };
+                    asm { fnstsw     ax };
+                    if ((HIBYTE(eax) & 0x1) != 0x0) {
+                            esi = esi + 0x1;
+                            edx = edx + 0x4;
+                            if (esi < 0x7) {
+                                    continue;
+                            }
+                            temp_0 = 0x1;
+                            break;
+                    }
+                    asm { fild       dword [ebp+arg_4] };
+                    asm { fcom       qword [ecx+0x10] };
+                    asm { fnstsw     ax };
+                    if ((HIBYTE(eax) & 0x1) != 0x0) {
+                            asm { fstp       st0 };
+                            esi = esi + 0x1;
+                            edx = edx + 0x4;
+                            if (esi < 0x7) {
+                                    continue;
+                            }
+                            temp_0 = 0x1;
+                            break;
+                    }
+                    asm { fld        qword [ecx+8] };
+                    asm { fadd       qword [qword_4e08d0] };
+                    asm { fcomp      qword [esp+0x18+var_8] };
+                    asm { fnstsw     ax };
+                    if ((HIBYTE(eax) & 0x41) != 0x0) {
+                            asm { fstp       st0 };
+                            esi = esi + 0x1;
+                            edx = edx + 0x4;
+                            if (esi < 0x7) {
+                                    continue;
+                            }
+                            temp_0 = 0x1;
+                            break;
+                    }
+                    asm { fld        qword [ecx+0x10] };
+                    asm { fadd       qword [qword_4e08d0] };
+                    asm { fxch       st0, st1 };
+                    asm { fcompp };
+                    asm { fnstsw     ax };
+                    if (PARITY(HIBYTE(eax) & 0x5)) {
+                            esi = esi + 0x1;
+                            edx = edx + 0x4;
+                            if (esi < 0x7) {
+                                    continue;
+                            }
+                            temp_0 = 0x1;
+                            break;
+                    }
+                    eax = ecx;
+                    edi = decomp_var_18;
+                    ebx = decomp_var_10;
+                    &decomp_var_c = ebp;
+                    ebp = saved_fp;
+                    esp = esp + 0x10;
+                    temp_0 = 0x0;
+                    break;
+            }
+            if (temp_0 == 0x0) {
+                    break;
+            }
+            ebx = ebx + 0x1;
+            edi = edi + 0x1c;
+            if (ebx < 0x8) {
+                    continue;
+            }
+            eax = 0x0;
+            &decomp_var_c = ebp;
+            break;
+    }
+    return eax;
+
+ASSEMBLY
+0x41cdf0: push ebp
+0x41cdf1: mov ebp, esp
+0x41cdf3: and esp, 0xfffffff8
+0x41cdf6: sub esp, 0xc
+0x41cdf9: push ebx
+0x41cdfa: push esi
+0x41cdfb: push edi
+0x41cdfc: xor ebx, ebx
+0x41cdfe: lea edi, dword [ecx+0x78]
+0x41ce0b: fild dword [ebp+arg_0]
+0x41ce0e: fst qword [esp+0x18+var_8]
+0x41ce12: fcomp qword [ecx+8]
+0x41ce15: fnstsw ax
+0x41ce17: test ah, 0x1
+0x41ce1a: jne loc_41ce5e
+0x41ce1c: fild dword [ebp+arg_4]
+0x41ce1f: fcom qword [ecx+0x10]
+0x41ce22: fnstsw ax
+0x41ce24: test ah, 0x1
+0x41ce27: jne loc_41ce5c
+0x41ce29: fld qword [ecx+8]
+0x41ce2c: fadd qword [qword_4e08d0]
+0x41ce32: fcomp qword [esp+0x18+var_8]
+0x41ce36: fnstsw ax
+0x41ce38: test ah, 0x41
+0x41ce3b: jne loc_41ce5c
+0x41ce3d: fld qword [ecx+0x10]
+0x41ce40: fadd qword [qword_4e08d0]
+0x41ce46: fxch st0, st1
+0x41ce48: fcompp
+0x41ce4a: fnstsw ax
+0x41ce4c: test ah, 0x5
+0x41ce4f: jp loc_41ce5e
+0x41ce51: mov eax, ecx
+0x41ce53: pop edi
+0x41ce54: pop esi
+0x41ce55: pop ebx
+0x41ce56: mov esp, ebp
+0x41ce58: pop ebp
+0x41ce59: ret 0x8
+0x41ce5e: inc esi
+0x41ce5f: add edx, 0x4
+0x41ce62: cmp esi, 0x7
+0x41ce65: jl loc_41ce05
+0x41ce05: mov ecx, dword [edx]
+0x41ce07: test ecx, ecx
+0x41ce09: je loc_41ce5e
+0x41ce67: inc ebx
+0x41ce68: add edi, 0x1c
+0x41ce6b: cmp ebx, 0x8
+0x41ce6e: jl loc_41ce01
+0x41ce01: xor esi, esi
+0x41ce03: mov edx, edi
+0x41ce70: pop edi
+0x41ce71: pop esi
+0x41ce72: xor eax, eax
+0x41ce74: pop ebx
+0x41ce75: mov esp, ebp
+0x41ce77: pop ebp
+0x41ce78: ret 0x8
+0x41ce5c: fstp st0
+

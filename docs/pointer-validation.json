@@ -1,0 +1,1908 @@
+{
+  "status": "passed",
+  "createdAtUtc": "2026-10-14T19:08:45.201Z",
+  "scope": "Source-only Vite pointer integration",
+  "url": "http://127.0.0.1:43333/",
+  "electron": "44.7.2",
+  "chromium": "152.0.7977.149",
+  "assertions": [
+    {
+      "path": "mouse.forward.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "mouse.backtrackOne.selected",
+      "equals": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "mouse.backtrackStart.selected",
+      "equals": [
+        0
+      ]
+    },
+    {
+      "path": "mouse.nonNeighbor.selected",
+      "equals": [
+        0
+      ]
+    },
+    {
+      "path": "mouse.revisitEarlier.selected",
+      "equals": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "mouse.clickEarlier.selected",
+      "equals": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "mouse.clickFirst.selected",
+      "equals": [
+        0
+      ]
+    },
+    {
+      "path": "mouse.clickSole.selected",
+      "equals": []
+    },
+    {
+      "path": "mouse.branchRepair.selected",
+      "equals": [
+        0,
+        1,
+        8
+      ]
+    },
+    {
+      "path": "mouse.validBeforeRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "mouse.validAfterRelease.scored",
+      "equals": true
+    },
+    {
+      "path": "mouse.selectedTailDown.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "mouse.selectedTailDown.scored",
+      "equals": false
+    },
+    {
+      "path": "mouse.selectedTailUp.scored",
+      "equals": true
+    },
+    {
+      "path": "mouse.outsideRelease.selected",
+      "equals": []
+    },
+    {
+      "path": "mouse.outsideRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "mouse.nonNeighborArmedBeforeRelease.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "mouse.nonNeighborArmedBeforeRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "mouse.nonNeighborArmedRelease.scored",
+      "equals": true
+    },
+    {
+      "path": "mouse.tailExtensionBeforeRelease.selected",
+      "equals": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "mouse.tailExtensionBeforeRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "mouse.tailExtensionRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "touch.forward.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "touch.backtrackOne.selected",
+      "equals": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "touch.backtrackStart.selected",
+      "equals": [
+        0
+      ]
+    },
+    {
+      "path": "touch.nonNeighbor.selected",
+      "equals": [
+        0
+      ]
+    },
+    {
+      "path": "touch.revisitEarlier.selected",
+      "equals": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "touch.clickEarlier.selected",
+      "equals": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "touch.clickFirst.selected",
+      "equals": [
+        0
+      ]
+    },
+    {
+      "path": "touch.clickSole.selected",
+      "equals": []
+    },
+    {
+      "path": "touch.branchRepair.selected",
+      "equals": [
+        0,
+        1,
+        8
+      ]
+    },
+    {
+      "path": "touch.validBeforeRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "touch.validAfterRelease.scored",
+      "equals": true
+    },
+    {
+      "path": "touch.selectedTailDown.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "touch.selectedTailDown.scored",
+      "equals": false
+    },
+    {
+      "path": "touch.selectedTailUp.scored",
+      "equals": true
+    },
+    {
+      "path": "touch.outsideRelease.selected",
+      "equals": []
+    },
+    {
+      "path": "touch.outsideRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "touch.nonNeighborArmedBeforeRelease.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "touch.nonNeighborArmedBeforeRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "touch.nonNeighborArmedRelease.scored",
+      "equals": true
+    },
+    {
+      "path": "touch.tailExtensionBeforeRelease.selected",
+      "equals": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "touch.tailExtensionBeforeRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "touch.tailExtensionRelease.scored",
+      "equals": false
+    },
+    {
+      "path": "mouse.finalCoordinateRelease.scored",
+      "equals": true
+    },
+    {
+      "path": "touch.afterCancel.selected",
+      "equals": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "touch.afterCancelNewGesture.selected",
+      "equals": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "observations": {
+    "mouse": {
+      "viewport": {
+        "width": 639,
+        "height": 479
+      },
+      "forward": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "backtrackOne": {
+        "selected": [
+          0,
+          1
+        ],
+        "word": "XX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "backtrackStart": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "invalidRelease": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "nonNeighbor": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "revisitEarlier": {
+        "selected": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "word": "XXXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickSelection": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickEarlier": {
+        "selected": [
+          0,
+          1
+        ],
+        "word": "XX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickFirst": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickSole": {
+        "selected": [],
+        "word": "",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "branchRepair": {
+        "selected": [
+          0,
+          1,
+          8
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "invalidEventTrace": [
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 2,
+          "button": 2,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 2,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 601,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 601,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 2,
+          "button": 2,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 2,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 239
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 2,
+          "button": 2,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 2,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 239
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 239
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 239
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 317,
+          "y": 96
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 317,
+          "y": 96
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 317,
+          "y": 96
+        }
+      ],
+      "validBeforeRelease": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "validAfterRelease": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "validEventTrace": [
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        }
+      ],
+      "validClickSelection": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "selectedTailDown": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "selectedTailUp": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "outsideRelease": {
+        "selected": [],
+        "word": "",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "nonNeighborArmedBeforeRelease": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "nonNeighborArmedRelease": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "tailExtensionBeforeRelease": {
+        "selected": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "word": "HETX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "tailExtensionRelease": {
+        "selected": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "word": "HETX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "finalCoordinateRelease": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "finalCoordinateTrace": [
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 68
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 260,
+          "y": 125
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 260,
+          "y": 182
+        }
+      ]
+    },
+    "touch": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "forward": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "backtrackOne": {
+        "selected": [
+          0,
+          1
+        ],
+        "word": "XX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "backtrackStart": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "invalidRelease": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "nonNeighbor": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "revisitEarlier": {
+        "selected": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "word": "XXXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickSelection": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickEarlier": {
+        "selected": [
+          0,
+          1
+        ],
+        "word": "XX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickFirst": {
+        "selected": [
+          0
+        ],
+        "word": "X",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "clickSole": {
+        "selected": [],
+        "word": "",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "branchRepair": {
+        "selected": [
+          0,
+          1,
+          8
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "invalidEventTrace": [
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 2,
+          "button": 2,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 2,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 355,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 355,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 2,
+          "button": 2,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 2,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 502
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "mouse",
+          "buttons": 2,
+          "button": 2,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "mouse",
+          "buttons": 0,
+          "button": 2,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 502
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 502
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 87,
+          "y": 368
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 87,
+          "y": 368
+        }
+      ],
+      "validBeforeRelease": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "validAfterRelease": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "validEventTrace": [
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        }
+      ],
+      "validClickSelection": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "selectedTailDown": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "selectedTailUp": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "outsideRelease": {
+        "selected": [],
+        "word": "",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "nonNeighborArmedBeforeRelease": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "HET",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "nonNeighborArmedRelease": {
+        "selected": [],
+        "word": "",
+        "score": 240,
+        "scored": true,
+        "screen": "board",
+        "dialog": null
+      },
+      "tailExtensionBeforeRelease": {
+        "selected": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "word": "HETX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "tailExtensionRelease": {
+        "selected": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "word": "HETX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "afterCancel": {
+        "selected": [
+          0,
+          1
+        ],
+        "word": "XX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "afterCancelNewGesture": {
+        "selected": [
+          0,
+          1,
+          2
+        ],
+        "word": "XXX",
+        "score": 0,
+        "scored": false,
+        "screen": "board",
+        "dialog": null
+      },
+      "cancelEventTrace": [
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 341
+        },
+        {
+          "type": "pointermove",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointercancel",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": -1,
+          "isTrusted": true,
+          "x": 33,
+          "y": 395
+        },
+        {
+          "type": "pointerdown",
+          "pointerType": "touch",
+          "buttons": 1,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        },
+        {
+          "type": "pointerup",
+          "pointerType": "touch",
+          "buttons": 0,
+          "button": 0,
+          "isTrusted": true,
+          "x": 33,
+          "y": 449
+        }
+      ]
+    }
+  },
+  "sourceScripts": [
+    "http://127.0.0.1:43333/@vite/client",
+    "http://127.0.0.1:43333/src/main.js"
+  ]
+}

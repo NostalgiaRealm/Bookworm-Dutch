@@ -1,0 +1,733 @@
+    var_8 = 0x4d639e;
+    decomp_var_c = *0x0;
+    *0x0 = &decomp_var_c;
+    decomp_var_160 = ebx;
+    var_164 = ebp;
+    decomp_var_168 = esi;
+    edi = ecx;
+    temp_1 = (edi[0x13] << 0x2) % 0x1fe;
+    esi = arg_0;
+    var_150 = (0xff - (temp_1 - 0xff ^ (temp_1 - 0xff & 0x80000000 ? 0xffffffff : 0x0))) + (temp_1 - 0xff & 0x80000000 ? 0xffffffff : 0x0);
+    sub_461280(*(*(edi[0x17] + 0x1110) + 0x58), 0x0, 0x0);
+    sub_43a7c0();
+    esp = esp - 0x180;
+    sub_45c230(*(edi[0x17] + 0x1150));
+    eax = sub_45c220();
+    eax = (*(*eax + 0x10))();
+    ecx = edi[0x17];
+    var_144 = eax;
+    eax = ecx[0x439];
+    eax = *eax;
+    var_148 = eax;
+    var_14C = 0x0;
+    if (eax != ecx[0x439]) {
+            while (true) {
+                    if (var_14C >= 0xa) {
+                            temp_7 = 0x0;
+                            break;
+                    }
+                    ebx = 0x0;
+                    sub_42b310(eax + 0xc);
+                    eax = sub_47a3c0(&var_138, 0x4f8e90, var_C8);
+                    esp = (esp - 0x10) + 0xc;
+                    asm { fild       dword [esp+0x15c+var_144] };
+                    arg_8 = 0x1;
+                    asm { fmul       qword [qword_4e2890] };
+                    ebp = 0x98 - sub_4c1828() * var_14C;
+                    decomp_var_160 = sub_455130(ebx, ebx, ebx, var_140);
+                    sub_429bb0(esi, 0x60 - sub_45c2f0(), decomp_var_174, decomp_var_170, decomp_var_16c, decomp_var_168, var_164);
+                    eax = sub_401417(&var_104, ebx, 0xffffffff);
+                    var_108 = 0xf;
+                    var_11C = ebx;
+                    sub_401512(0x4e2888, 0x3);
+                    eax = sub_43d8e0(&var_98, esi, &var_13C, 0x5a, &var_120, decomp_var_160, var_15C, var_158, var_154);
+                    esp = (esp - 0x30) + 0x1c - 0x2c;
+                    esp = esp - 0x8;
+                    sub_401417(eax, ebx, 0xffffffff);
+                    if (var_80 >= 0x10) {
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_80 = 0xf;
+                    var_94 = 0x0;
+                    if (var_108 >= 0x10) {
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    ebx = 0x0;
+                    var_108 = 0xf;
+                    var_11C = 0x0;
+                    var_164 = sub_455130(0x0, 0x0, 0x0, var_144);
+                    decomp_var_168 = var_C8;
+                    eax = sub_429bb0(esi, 0x6a, ebp, &var_13C, 0x50ed10, decomp_var_168, var_164);
+                    esp = (esp - 0x2c) + 0x1c;
+                    if (var_124 >= 0x10) {
+                            var_164 = var_138;
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_124 = 0xf;
+                    var_128 = ebx;
+                    var_138 = ebx;
+                    arg_4 = 0xffffffff;
+                    if (var_D0 >= 0x10) {
+                            var_164 = var_E4;
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_D0 = 0xf;
+                    var_D4 = ebx;
+                    var_E4 = ebx;
+                    if (var_EC >= 0x10) {
+                            var_164 = var_100;
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_EC = 0xf;
+                    var_F0 = ebx;
+                    var_100 = ebx;
+                    sub_42a750();
+                    var_150 = var_150 + 0x1;
+                    eax = var_14C;
+                    if (eax != *(edi[0x17] + 0x10e4)) {
+                            continue;
+                    }
+                    temp_7 = 0x1;
+                    break;
+            }
+    }
+    eax = edi[0x17];
+    ecx = eax[0x43c];
+    ebp = *ecx;
+    var_150 = 0x0;
+    if (ebp != ecx) {
+            while (true) {
+                    if (var_14C >= 0xa) {
+                            temp_6 = 0x1;
+                            break;
+                    }
+                    ebx = 0x0;
+                    sub_42b310(&arg_8);
+                    var_120 = 0xf;
+                    var_124 = 0x0;
+                    var_134 = 0x0;
+                    eax = sub_401417(&var_100, 0x0, 0xffffffff);
+                    var_104 = 0xf;
+                    var_118 = 0x0;
+                    sub_401512(0x4e2888, 0x3);
+                    eax = sub_43d8e0(&var_94, esi, &var_138, 0x5a, &var_11C, var_15C, var_158, var_154, var_150);
+                    esp = esp - 0x38;
+                    sub_401417(eax, 0x0, 0xffffffff);
+                    if (var_7C >= 0x10) {
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_7C = 0xf;
+                    var_80 = ebx;
+                    var_90 = ebx;
+                    arg_8 = 0x5;
+                    if (var_104 >= 0x10) {
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    ebx = 0x0;
+                    eax = var_140;
+                    asm { fild       dword [esp+0x15c+var_144] };
+                    decomp_var_160 = eax;
+                    var_164 = ebx;
+                    esp = esp - 0xc;
+                    decomp_var_168 = ebx;
+                    asm { fstp       qword [esp+0x168+var_A4] };
+                    esp = esp - 0x4;
+                    var_104 = 0xf;
+                    var_108 = ebx;
+                    eax = sub_455130(ebx, decomp_var_168, var_164, decomp_var_160);
+                    asm { fld        qword [esp+0x15c+var_A4] };
+                    asm { fmul       qword [qword_4e0bd0] };
+                    asm { fimul      dword [esp+0x15c+var_14C] };
+                    decomp_var_160 = eax;
+                    esp = esp - 0x10;
+                    asm { fadd       qword [qword_4e2880] };
+                    sub_4c1828();
+                    sub_429bb0(esi, 0x21a - sub_45c2f0(), decomp_var_174, decomp_var_170, decomp_var_16c, decomp_var_168, var_164);
+                    eax = sub_47a3c0(&var_C4, 0x4f8e90, var_CC);
+                    esp = (esp - 0x1c) + 0x28 - 0xc;
+                    sub_401417(eax, ebx, 0xffffffff);
+                    if (var_AC >= 0x10) {
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    esp = esp - 0x10;
+                    var_AC = 0xf;
+                    var_B0 = ebx;
+                    var_C0 = ebx;
+                    eax = sub_455130(ebx, ebx, ebx, var_144);
+                    asm { fld        qword [esp+0x160+var_A8] };
+                    asm { fmul       qword [qword_4e2890] };
+                    var_164 = eax;
+                    decomp_var_168 = var_C8;
+                    sub_429bb0(esi, 0x221, 0x98 - sub_4c1828() * var_150, decomp_var_170, decomp_var_16c, decomp_var_168, var_164);
+                    esp = (esp - 0x1c) + 0x1c;
+                    if (var_124 >= 0x10) {
+                            var_164 = var_138;
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_124 = 0xf;
+                    var_128 = ebx;
+                    var_138 = ebx;
+                    arg_4 = 0xffffffff;
+                    if (var_D0 >= 0x10) {
+                            var_164 = var_E4;
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_D0 = 0xf;
+                    var_D4 = ebx;
+                    var_E4 = ebx;
+                    if (var_EC >= 0x10) {
+                            var_164 = var_100;
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    var_EC = 0xf;
+                    var_F0 = ebx;
+                    var_100 = ebx;
+                    if (arg_49 != ebx) {
+                            var_14C = var_14C + 0x1;
+                            eax = edi[0x17];
+                            ecx = eax[0x43c];
+                            eax = eax + 0x10ec;
+                            if (ebp != ecx) {
+                                    continue;
+                            }
+                            temp_6 = 0x2;
+                            break;
+                    }
+                    eax = arg_4;
+                    if (eax[0x4d] != ebx) {
+                            eax = arg_0;
+                            if (eax[0x4d] == ebx) {
+                                    sub_43e000();
+                            }
+                            ebp = eax;
+                            var_14C = var_14C + 0x1;
+                            eax = edi[0x17];
+                            ecx = eax[0x43c];
+                            eax = eax + 0x10ec;
+                            if (ebp != ecx) {
+                                    continue;
+                            }
+                            temp_6 = 0x2;
+                            break;
+                    }
+                    ebp = eax;
+                    eax = *ebp;
+                    if (eax[0x4d] == ebx) {
+                            ebp = eax;
+                            eax = *ebp;
+                            if (eax[0x4d] == ebx) {
+                                    continue;
+                            }
+                            break;
+                    }
+                    var_14C = var_14C + 0x1;
+                    eax = edi[0x17];
+                    ecx = eax[0x43c];
+                    eax = eax + 0x10ec;
+                    if (ebp != ecx) {
+                            continue;
+                    }
+                    temp_6 = 0x2;
+                    break;
+            }
+            if (temp_6 != 0x0) {
+                    ebx = 0x0;
+                    ecx = *(edi[0x17] + 0x10fc);
+                    ebp = *ecx;
+                    var_13C = 0x0;
+                    if (ebp != ecx) {
+                            var_148 = 0x7a;
+                            var_14C = var_144 + 0x7a;
+                            while (true) {
+                                    if (var_138 >= 0x3) {
+                                            temp_4 = 0x0;
+                                            break;
+                                    }
+                                    sub_42b310(&arg_8);
+                                    eax = sub_401417(&var_E0, ebx, 0xffffffff);
+                                    var_15C = sub_455130(ebx, ebx, ebx, var_13C);
+                                    eax = sub_45c2f0();
+                                    edx = edi[0x4];
+                                    sub_429bb0(esi, SAR(edx - eax - (edx - eax & 0x80000000 ? 0xffffffff : 0x0), 0x1), decomp_var_170, decomp_var_16c, decomp_var_168, var_164, decomp_var_160);
+                                    eax = sub_47a3c0(&var_C0, 0x4f8e90, var_C8);
+                                    esp = (esp - 0x4c) + 0x28 - 0xc;
+                                    sub_401417(eax, ebx, 0xffffffff);
+                                    arg_8 = 0xa;
+                                    if (var_A8 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_A8 = 0xf;
+                                    var_BC = ebx;
+                                    decomp_var_160 = sub_455130(ebx, ebx, ebx, var_140);
+                                    sub_429bb0(esi, 0x190 - sub_45c2f0(), decomp_var_174, decomp_var_170, decomp_var_16c, decomp_var_168, var_164);
+                                    var_164 = &var_13C;
+                                    var_AC = sub_45c2f0();
+                                    eax = sub_401417(&var_108, ebx, 0xffffffff);
+                                    var_10C = 0xf;
+                                    var_120 = ebx;
+                                    sub_401512(0x4e2888, 0x3);
+                                    esp = (esp - 0x30) + 0x1c - 0x2c;
+                                    eax = sub_43d8e0(&var_80, esi, &var_140, 0x8c - var_AC, &var_124, var_164, decomp_var_160, var_15C, var_158);
+                                    esp = esp - 0xc;
+                                    sub_401417(eax, ebx, 0xffffffff);
+                                    if (var_68 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_68 = 0xf;
+                                    var_7C = ebx;
+                                    if (var_10C >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_120 = ebx;
+                                    decomp_var_168 = sub_455130(ebx, ebx, ebx, var_148);
+                                    eax = sub_429bb0(esi, 0xf2, var_154, &var_140, 0x50ed00, var_CC, decomp_var_168);
+                                    esp = (esp - 0x2c) + 0x1c;
+                                    if (var_128 >= 0x10) {
+                                            decomp_var_168 = var_13C;
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_128 = 0xf;
+                                    var_12C = ebx;
+                                    var_13C = ebx;
+                                    arg_0 = 0xffffffff;
+                                    if (var_D4 >= 0x10) {
+                                            decomp_var_168 = var_E8;
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_D4 = 0xf;
+                                    var_E8 = ebx;
+                                    if (var_F0 >= 0x10) {
+                                            decomp_var_168 = var_104;
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_F0 = 0xf;
+                                    var_104 = ebx;
+                                    if (arg_49 == ebx) {
+                                            eax = arg_4;
+                                            if (eax[0x4d] == ebx) {
+                                                    ebp = eax;
+                                                    eax = *ebp;
+                                                    if (eax[0x4d] == ebx) {
+                                                            ebp = eax;
+                                                            eax = *ebp;
+                                                            if (eax[0x4d] == ebx) {
+                                                                    continue;
+                                                            }
+                                                            break;
+                                                    }
+                                            }
+                                            else {
+                                                    eax = arg_0;
+                                                    if (eax[0x4d] == ebx) {
+                                                            &var_164 = &var_164;
+                                                            while (true) {
+                                                                    if (ebp != eax[0x2]) {
+                                                                            temp_2 = 0x1;
+                                                                            break;
+                                                                    }
+                                                                    ebp = eax;
+                                                                    eax = eax[0x1];
+                                                                    if (eax[0x4d] == ebx) {
+                                                                            continue;
+                                                                    }
+                                                                    temp_2 = 0x0;
+                                                                    break;
+                                                            }
+                                                    }
+                                                    ebp = eax;
+                                            }
+                                    }
+                                    var_140 = var_140 + 0x1;
+                                    var_150 = var_150 + var_148 + var_148;
+                                    var_14C = var_14C + var_148 + var_148;
+                                    if (ebp != *(edi[0x17] + 0x10fc)) {
+                                            continue;
+                                    }
+                                    temp_4 = 0x1;
+                                    break;
+                            }
+                    }
+                    eax = edi[0x17];
+                    ecx = eax[0x442];
+                    ecx = *ecx;
+                    var_150 = ecx;
+                    var_14C = ebx;
+                    if (ecx != eax[0x442]) {
+                            eax = var_148 + 0x11f;
+                            var_140 = 0x11f;
+                            var_148 = eax;
+                            while (true) {
+                                    if (var_14C >= 0x3) {
+                                            temp_5 = 0x0;
+                                            break;
+                                    }
+                                    sub_42b310(var_150 + 0xc);
+                                    eax = sub_401417(&var_44, ebx, 0xffffffff);
+                                    var_164 = sub_455130(ebx, ebx, ebx, var_144);
+                                    eax = sub_45c2f0();
+                                    ecx = edi[0x4];
+                                    sub_429bb0(esi, SAR(ecx - eax - (ecx - eax & 0x80000000 ? 0xffffffff : 0x0), 0x1), decomp_var_178, decomp_var_174, decomp_var_170, decomp_var_16c, decomp_var_168);
+                                    eax = sub_47a3c0(&var_80, 0x4f8e90, var_34);
+                                    esp = (esp - 0x4c) + 0x28 - 0xc;
+                                    sub_401417(eax, ebx, 0xffffffff);
+                                    if (var_68 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_68 = 0xf;
+                                    var_6C = ebx;
+                                    var_7C = ebx;
+                                    decomp_var_168 = sub_455130(ebx, ebx, ebx, var_148);
+                                    sub_429bb0(esi, 0x190 - sub_45c2f0(), decomp_var_17c, decomp_var_178, decomp_var_174, decomp_var_170, decomp_var_16c);
+                                    ebp = sub_45c2f0();
+                                    sub_401417(&var_6C, ebx, 0xffffffff);
+                                    var_130 = 0xf;
+                                    var_144 = ebx;
+                                    sub_401512(0x4e2888, 0x3);
+                                    esp = (esp - 0x30) + 0x1c - 0x2c;
+                                    eax = sub_43d8e0(&var_D0, esi, &var_12C, 0x8c - ebp, &var_148, decomp_var_16c, decomp_var_168, var_164, decomp_var_160);
+                                    esp = esp - 0xc;
+                                    sub_401417(eax, ebx, 0xffffffff);
+                                    if (var_B8 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_B8 = 0xf;
+                                    var_CC = ebx;
+                                    if (var_130 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_144 = ebx;
+                                    eax = sub_455130(ebx, ebx, ebx, var_150);
+                                    eax = sub_429bb0(esi, 0xf2, var_154, &var_12C, 0x50ed70, var_30, eax);
+                                    esp = (esp - 0x2c) + 0x1c;
+                                    if (var_114 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    var_114 = 0xf;
+                                    var_128 = ebx;
+                                    if (var_38 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    ebp = 0xf;
+                                    var_38 = 0xf;
+                                    var_4C = ebx;
+                                    if (var_54 >= 0x10) {
+                                            sub_4c1f5d();
+                                            esp = (esp - 0x4) + 0x4;
+                                    }
+                                    ecx = var_15C;
+                                    var_54 = ebp;
+                                    var_68 = ebx;
+                                    if (ecx[0x4d] == ebx) {
+                                            eax = ecx[0x2];
+                                            if (eax[0x4d] == ebx) {
+                                                    ecx = eax;
+                                                    eax = *ecx;
+                                                    if (eax[0x4d] == ebx) {
+                                                            ecx = eax;
+                                                            eax = *ecx;
+                                                            if (eax[0x4d] == ebx) {
+                                                                    continue;
+                                                            }
+                                                            break;
+                                                    }
+                                            }
+                                            else {
+                                                    eax = ecx[0x1];
+                                                    if (eax[0x4d] == ebx) {
+                                                            while (true) {
+                                                                    if (ecx != eax[0x2]) {
+                                                                            temp_3 = 0x0;
+                                                                            break;
+                                                                    }
+                                                                    ecx = eax;
+                                                                    eax = eax[0x1];
+                                                                    if (eax[0x4d] == ebx) {
+                                                                            continue;
+                                                                    }
+                                                                    temp_3 = 0x1;
+                                                                    break;
+                                                            }
+                                                    }
+                                                    ecx = eax;
+                                            }
+                                    }
+                                    var_154 = var_154 + 0x1;
+                                    eax = var_B0;
+                                    var_150 = var_150 + eax;
+                                    var_148 = var_148 + eax;
+                                    if (ecx != *(edi[0x17] + 0x1108)) {
+                                            continue;
+                                    }
+                                    temp_5 = 0x1;
+                                    break;
+                            }
+                    }
+                    *0x0 = var_8;
+            }
+    }
+    else {
+            ebx = 0x0;
+            ecx = *(edi[0x17] + 0x10fc);
+            ebp = *ecx;
+            var_13C = 0x0;
+            if (ebp != ecx) {
+                    var_148 = 0x7a;
+                    var_14C = var_144 + 0x7a;
+                    while (true) {
+                            if (var_138 >= 0x3) {
+                                    temp_4 = 0x0;
+                                    break;
+                            }
+                            sub_42b310(&arg_8);
+                            eax = sub_401417(&var_E0, ebx, 0xffffffff);
+                            var_15C = sub_455130(ebx, ebx, ebx, var_13C);
+                            eax = sub_45c2f0();
+                            edx = edi[0x4];
+                            sub_429bb0(esi, SAR(edx - eax - (edx - eax & 0x80000000 ? 0xffffffff : 0x0), 0x1), decomp_var_170, decomp_var_16c, decomp_var_168, var_164, decomp_var_160);
+                            eax = sub_47a3c0(&var_C0, 0x4f8e90, var_C8);
+                            esp = (esp - 0x4c) + 0x28 - 0xc;
+                            sub_401417(eax, ebx, 0xffffffff);
+                            arg_8 = 0xa;
+                            if (var_A8 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_A8 = 0xf;
+                            var_BC = ebx;
+                            decomp_var_160 = sub_455130(ebx, ebx, ebx, var_140);
+                            sub_429bb0(esi, 0x190 - sub_45c2f0(), decomp_var_174, decomp_var_170, decomp_var_16c, decomp_var_168, var_164);
+                            var_164 = &var_13C;
+                            var_AC = sub_45c2f0();
+                            eax = sub_401417(&var_108, ebx, 0xffffffff);
+                            var_10C = 0xf;
+                            var_120 = ebx;
+                            sub_401512(0x4e2888, 0x3);
+                            esp = (esp - 0x30) + 0x1c - 0x2c;
+                            eax = sub_43d8e0(&var_80, esi, &var_140, 0x8c - var_AC, &var_124, var_164, decomp_var_160, var_15C, var_158);
+                            esp = esp - 0xc;
+                            sub_401417(eax, ebx, 0xffffffff);
+                            if (var_68 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_68 = 0xf;
+                            var_7C = ebx;
+                            if (var_10C >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_120 = ebx;
+                            decomp_var_168 = sub_455130(ebx, ebx, ebx, var_148);
+                            eax = sub_429bb0(esi, 0xf2, var_154, &var_140, 0x50ed00, var_CC, decomp_var_168);
+                            esp = (esp - 0x2c) + 0x1c;
+                            if (var_128 >= 0x10) {
+                                    decomp_var_168 = var_13C;
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_128 = 0xf;
+                            var_12C = ebx;
+                            var_13C = ebx;
+                            arg_0 = 0xffffffff;
+                            if (var_D4 >= 0x10) {
+                                    decomp_var_168 = var_E8;
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_D4 = 0xf;
+                            var_E8 = ebx;
+                            if (var_F0 >= 0x10) {
+                                    decomp_var_168 = var_104;
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_F0 = 0xf;
+                            var_104 = ebx;
+                            if (arg_49 == ebx) {
+                                    eax = arg_4;
+                                    if (eax[0x4d] == ebx) {
+                                            ebp = eax;
+                                            eax = *ebp;
+                                            if (eax[0x4d] == ebx) {
+                                                    do {
+                                                            ebp = eax;
+                                                            eax = *ebp;
+                                                    } while (eax[0x4d] == ebx);
+                                            }
+                                    }
+                                    else {
+                                            eax = arg_0;
+                                            if (eax[0x4d] == ebx) {
+                                                    &var_164 = &var_164;
+                                                    while (true) {
+                                                            if (ebp != eax[0x2]) {
+                                                                    temp_2 = 0x1;
+                                                                    break;
+                                                            }
+                                                            ebp = eax;
+                                                            eax = eax[0x1];
+                                                            if (eax[0x4d] == ebx) {
+                                                                    continue;
+                                                            }
+                                                            temp_2 = 0x0;
+                                                            break;
+                                                    }
+                                            }
+                                            ebp = eax;
+                                    }
+                            }
+                            var_140 = var_140 + 0x1;
+                            var_150 = var_150 + var_148 + var_148;
+                            var_14C = var_14C + var_148 + var_148;
+                            if (ebp != *(edi[0x17] + 0x10fc)) {
+                                    continue;
+                            }
+                            temp_4 = 0x1;
+                            break;
+                    }
+            }
+            eax = edi[0x17];
+            ecx = eax[0x442];
+            ecx = *ecx;
+            var_150 = ecx;
+            var_14C = ebx;
+            if (ecx != eax[0x442]) {
+                    eax = var_148 + 0x11f;
+                    var_140 = 0x11f;
+                    var_148 = eax;
+                    while (true) {
+                            if (var_14C >= 0x3) {
+                                    temp_5 = 0x0;
+                                    break;
+                            }
+                            sub_42b310(var_150 + 0xc);
+                            eax = sub_401417(&var_44, ebx, 0xffffffff);
+                            var_164 = sub_455130(ebx, ebx, ebx, var_144);
+                            eax = sub_45c2f0();
+                            ecx = edi[0x4];
+                            sub_429bb0(esi, SAR(ecx - eax - (ecx - eax & 0x80000000 ? 0xffffffff : 0x0), 0x1), decomp_var_178, decomp_var_174, decomp_var_170, decomp_var_16c, decomp_var_168);
+                            eax = sub_47a3c0(&var_80, 0x4f8e90, var_34);
+                            esp = (esp - 0x4c) + 0x28 - 0xc;
+                            sub_401417(eax, ebx, 0xffffffff);
+                            if (var_68 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_68 = 0xf;
+                            var_6C = ebx;
+                            var_7C = ebx;
+                            decomp_var_168 = sub_455130(ebx, ebx, ebx, var_148);
+                            sub_429bb0(esi, 0x190 - sub_45c2f0(), decomp_var_17c, decomp_var_178, decomp_var_174, decomp_var_170, decomp_var_16c);
+                            ebp = sub_45c2f0();
+                            sub_401417(&var_6C, ebx, 0xffffffff);
+                            var_130 = 0xf;
+                            var_144 = ebx;
+                            sub_401512(0x4e2888, 0x3);
+                            esp = (esp - 0x30) + 0x1c - 0x2c;
+                            eax = sub_43d8e0(&var_D0, esi, &var_12C, 0x8c - ebp, &var_148, decomp_var_16c, decomp_var_168, var_164, decomp_var_160);
+                            esp = esp - 0xc;
+                            sub_401417(eax, ebx, 0xffffffff);
+                            if (var_B8 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_B8 = 0xf;
+                            var_CC = ebx;
+                            if (var_130 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_144 = ebx;
+                            eax = sub_455130(ebx, ebx, ebx, var_150);
+                            eax = sub_429bb0(esi, 0xf2, var_154, &var_12C, 0x50ed70, var_30, eax);
+                            esp = (esp - 0x2c) + 0x1c;
+                            if (var_114 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_114 = 0xf;
+                            var_128 = ebx;
+                            if (var_38 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            var_38 = 0xf;
+                            var_4C = ebx;
+                            if (var_54 >= 0x10) {
+                                    sub_4c1f5d();
+                                    esp = (esp - 0x4) + 0x4;
+                            }
+                            ecx = var_15C;
+                            var_54 = 0xf;
+                            var_68 = ebx;
+                            if (ecx[0x4d] == ebx) {
+                                    eax = ecx[0x2];
+                                    if (eax[0x4d] == ebx) {
+                                            ecx = eax;
+                                            eax = *ecx;
+                                            if (eax[0x4d] == ebx) {
+                                                    ecx = eax;
+                                                    eax = *ecx;
+                                                    if (eax[0x4d] == ebx) {
+                                                            continue;
+                                                    }
+                                                    break;
+                                            }
+                                    }
+                                    else {
+                                            eax = ecx[0x1];
+                                            if (eax[0x4d] == ebx) {
+                                                    while (true) {
+                                                            if (ecx != eax[0x2]) {
+                                                                    temp_3 = 0x0;
+                                                                    break;
+                                                            }
+                                                            ecx = eax;
+                                                            eax = eax[0x1];
+                                                            if (eax[0x4d] == ebx) {
+                                                                    continue;
+                                                            }
+                                                            temp_3 = 0x1;
+                                                            break;
+                                                    }
+                                            }
+                                            ecx = eax;
+                                    }
+                            }
+                            var_154 = var_154 + 0x1;
+                            eax = var_B0;
+                            var_150 = var_150 + eax;
+                            var_148 = var_148 + eax;
+                            if (ecx != *(edi[0x17] + 0x1108)) {
+                                    continue;
+                            }
+                            temp_5 = 0x1;
+                            break;
+                    }
+            }
+            *0x0 = var_8;
+    }
+    return eax;
+

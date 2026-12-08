@@ -1,0 +1,57 @@
+Native selection audit — 0x44eb00
+Evidence: ev_918cd3f4a80fd231231835c203d47fb5983efdb4baff7090e6e58f32e5bb564a
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    decomp_var_4 = ebx;
+    ebx = arg_0;
+    decomp_var_8 = esi;
+    esi = ecx;
+    ecx = esi[0x11];
+    esp = esp - 0xc;
+    decomp_var_c = edi;
+    edi = arg_4;
+    if (ecx != 0x0) {
+            esi[0x11] = 0x0;
+            (*(*ecx + 0x6c))(ebx - ecx[0x2], edi - ecx[0x3], arg_8, ebp);
+            esp = (esp - 0x10) + 0x4;
+    }
+    sub_44ea20(ebx, edi, decomp_var_8);
+    return 0x1;
+
+ASSEMBLY
+0x44eb00: push ebx
+0x44eb01: mov ebx, dword [esp+0x4+arg_0]
+0x44eb05: push esi
+0x44eb06: mov esi, ecx
+0x44eb08: mov ecx, dword [esi+0x44]
+0x44eb0b: test ecx, ecx
+0x44eb0d: push edi
+0x44eb0e: mov edi, dword [esp+0xc+arg_4]
+0x44eb12: je loc_44eb37
+0x44eb14: mov edx, dword [esp+0xc+arg_8]
+0x44eb18: push ebp
+0x44eb19: push edx
+0x44eb1a: mov dword [esi+0x44], 0x0
+0x44eb21: mov ebp, dword [ecx+0xc]
+0x44eb24: mov eax, dword [ecx]
+0x44eb26: mov edx, edi
+0x44eb28: sub edx, ebp
+0x44eb2a: mov ebp, dword [ecx+8]
+0x44eb2d: push edx
+0x44eb2e: mov edx, ebx
+0x44eb30: sub edx, ebp
+0x44eb32: push edx
+0x44eb33: call dword [eax+0x6c]
+0x44eb36: pop ebp
+0x44eb37: push edi
+0x44eb38: push ebx
+0x44eb39: mov ecx, esi
+0x44eb3b: call sub_44ea20
+0x44eb40: pop edi
+0x44eb41: pop esi
+0x44eb42: mov al, 0x1
+0x44eb44: pop ebx
+0x44eb45: ret 0xc
+

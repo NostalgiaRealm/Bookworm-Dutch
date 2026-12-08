@@ -1,0 +1,32 @@
+Evidence ev_e07c0367ae079b7fc140f0949b200f0eb31243992f17c4e931d9fac582adccfc
+
+    eax = sub_43fbc0();
+    ecx[0x1] = eax;
+    eax[0x15] = 0x1;
+    eax = ecx[0x1];
+    eax[0x1] = eax;
+    eax = ecx[0x1];
+    *eax = eax;
+    eax = ecx[0x1];
+    eax[0x2] = eax;
+    ecx[0x2] = 0x0;
+    eax = ecx;
+    return eax;
+
+
+ASSEMBLY
+0x440840: push esi
+0x440841: mov esi, ecx
+0x440843: call sub_43fbc0
+0x440848: mov dword [esi+4], eax
+0x44084b: mov byte [eax+0x15], 0x1
+0x44084f: mov eax, dword [esi+4]
+0x440852: mov dword [eax+4], eax
+0x440855: mov eax, dword [esi+4]
+0x440858: mov dword [eax], eax
+0x44085a: mov eax, dword [esi+4]
+0x44085d: mov dword [eax+8], eax
+0x440860: mov dword [esi+8], 0x0
+0x440867: mov eax, esi
+0x440869: pop esi
+0x44086a: ret

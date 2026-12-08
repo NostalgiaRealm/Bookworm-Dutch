@@ -1,0 +1,37 @@
+Evidence ev_c942f50fcafb30d46af99940833a5359ebb48534ee5080d35c63b62cf3799ac0
+
+    esi = ecx;
+    sub_44ca90(arg_0, arg_4);
+    eax = esi[0x2];
+    ecx = esi[0x3];
+    asm { fild       dword [esp+0x4+arg_4] };
+    arg_4 = ecx;
+    esi[0x20] = eax;
+    esi[0x21] = ecx;
+    asm { fstp       qword [esi+0x88] };
+    asm { fild       dword [esp+0x4+arg_4] };
+    asm { fstp       qword [esi+0x90] };
+    return eax;
+
+
+ASSEMBLY
+0x442920: mov eax, dword [esp+arg_4]
+0x442924: push esi
+0x442925: mov esi, ecx
+0x442927: mov ecx, dword [esp+0x4+arg_0]
+0x44292b: push eax
+0x44292c: push ecx
+0x44292d: mov ecx, esi
+0x44292f: call sub_44ca90
+0x442934: mov eax, dword [esi+8]
+0x442937: mov ecx, dword [esi+0xc]
+0x44293a: mov dword [esp+0x4+arg_4], eax
+0x44293e: fild dword [esp+0x4+arg_4]
+0x442942: mov dword [esp+0x4+arg_4], ecx
+0x442946: mov dword [esi+0x80], eax
+0x44294c: mov dword [esi+0x84], ecx
+0x442952: fstp qword [esi+0x88]
+0x442958: fild dword [esp+0x4+arg_4]
+0x44295c: fstp qword [esi+0x90]
+0x442962: pop esi
+0x442963: ret 0x8

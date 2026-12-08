@@ -1,0 +1,104 @@
+Evidence: ev_c793303c885ab95ea6589af4570ef1474439242bd2b7b839ae2775503cfdd153
+    esp = esp - 0xc;
+    decomp_var_c = esi;
+    esi = arg_0;
+    if (esi != 0x0) {
+            decomp_var_10 = ebx;
+            decomp_var_14 = ebp;
+            edx = 0x0;
+            ebp = ecx + 0x13c;
+            esp = esp - 0xc;
+            arg_0 = 0x0;
+            var_8 = ebp;
+            do {
+                    eax = edx & 0x80000001;
+                    if (eax < 0x0) {
+                            eax = (eax - 0x1 | 0xfffffffe) + 0x1;
+                    }
+                    eax = (-eax - -eax + CARRY(EFLAGS(cf))) + 0x1;
+                    if (eax <= 0x7) {
+                            ebx = 0x8 - eax;
+                            do {
+                                    edi = *ebp;
+                                    var_4 = edi;
+                                    if (edi == 0x0) {
+                                            ebp = &decomp_var_1c;
+                                            ebx = ebx - 0x1;
+                                            if (ebx != 0x0) {
+                                                    continue;
+                                            }
+                                            break;
+                                    }
+                                    if (edi[0x3a] != 0x0) {
+                                            ebp = &decomp_var_1c;
+                                            ebx = ebx - 0x1;
+                                            if (ebx != 0x0) {
+                                                    continue;
+                                            }
+                                            break;
+                                    }
+                                    if (edi[0xb0] != 0x0) {
+                                            ebp = &decomp_var_1c;
+                                            ebx = ebx - 0x1;
+                                            if (ebx != 0x0) {
+                                                    continue;
+                                            }
+                                            break;
+                                    }
+                                    if (edi[0xbc] != 0x0) {
+                                            ebp = &decomp_var_1c;
+                                            ebx = ebx - 0x1;
+                                            if (ebx != 0x0) {
+                                                    continue;
+                                            }
+                                            break;
+                                    }
+                                    edx = esi[0x1];
+                                    if (edx == 0x0) {
+                                            ecx = 0x0;
+                                    }
+                                    else {
+                                            ecx = esi[0x2];
+                                            ecx = SAR(ecx - edx, 0x2);
+                                    }
+                                    if (edx == 0x0) {
+                                            eax = esi[0x2];
+                                            decomp_var_1c = 0x1;
+                                            esp = esp - 0xc;
+                                            eax = sub_421b60(eax, 0x1, &saved_fp, decomp_var_14, decomp_var_10, decomp_var_c, var_8, var_4, saved_fp, arg_0, arg_4, arg_8, arg_c, arg_10, arg_14, arg_18, arg_1c, arg_20, arg_24, arg_28);
+                                            ebp = &decomp_var_1c;
+                                            ebx = ebx - 0x1;
+                                            if (ebx != 0x0) {
+                                                    continue;
+                                            }
+                                            break;
+                                    }
+                                    if (ecx >= SAR(esi[0x3] - edx, 0x2)) {
+                                            eax = esi[0x2];
+                                            decomp_var_1c = 0x1;
+                                            esp = esp - 0xc;
+                                            eax = sub_421b60(eax, 0x1, &saved_fp, decomp_var_14, decomp_var_10, decomp_var_c, var_8, var_4, saved_fp, arg_0, arg_4, arg_8, arg_c, arg_10, arg_14, arg_18, arg_1c, arg_20, arg_24, arg_28);
+                                            ebp = &decomp_var_1c;
+                                            ebx = ebx - 0x1;
+                                            if (ebx != 0x0) {
+                                                    continue;
+                                            }
+                                            break;
+                                    }
+                                    eax = esi[0x2];
+                                    *eax = edi;
+                                    esi[0x2] = eax + 0x4;
+                                    ebp = &decomp_var_1c;
+                                    ebx = ebx - 0x1;
+                            } while (ebx != 0x0);
+                            edx = arg_8;
+                    }
+                    edx = edx + 0x1;
+                    ebp = &arg_0;
+                    arg_8 = edx;
+                    saved_fp = ebp;
+            } while (edx < 0x7);
+            esp = esp + 0xc;
+    }
+    return;
+

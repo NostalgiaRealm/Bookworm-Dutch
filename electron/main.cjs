@@ -49,6 +49,7 @@ async function createWindow() {
     show: false,
     backgroundColor: '#151109',
     title: 'Bookworm Dutch',
+    icon: path.join(appDirectory, 'assets', process.platform === 'win32' ? 'icon.ico' : 'icon.png'),
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,

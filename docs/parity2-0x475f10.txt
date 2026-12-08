@@ -1,0 +1,84 @@
+Evidence ev_2252c5b37b23160d77b4bfdc78bb4cd78dd787784d2332f7c866ac8995111a3a
+
+    var_C = *0x0;
+    *0x0 = &var_C;
+    decomp_var_30 = ebx;
+    decomp_var_34 = esi;
+    decomp_var_38 = edi;
+    esi = ecx;
+    var_10 = 0xf;
+    var_24 = 0x0;
+    esp = esp - 0x40;
+    sub_40d6bb(0x9c0, 0x0, decomp_var_38, decomp_var_34);
+    bool_2 = true;
+    edi = 0x0;
+    if (0xf < 0x10) {
+            edi = &var_24;
+    }
+    *edi = *esi;
+    esi = arg_0;
+    esi[0x6] = 0xf;
+    esi[0x5] = 0x0;
+    esp = esp - 0xc;
+    esi[0x4] = 0x0;
+    sub_401417(&var_28, 0x0, 0xffffffff);
+    if (var_10 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    eax = esi;
+    *0x0 = var_C;
+    return eax;
+
+
+ASSEMBLY
+0x475f10: push 0xffffffff
+0x475f12: push 0x4d8df8
+0x475f17: mov eax, dword [fs:0x0]
+0x475f1d: push eax
+0x475f1e: mov dword [fs:0x0], esp
+0x475f25: sub esp, 0x20
+0x475f28: push ebx
+0x475f29: xor ebx, ebx
+0x475f2b: push esi
+0x475f2c: push edi
+0x475f2d: mov esi, ecx
+0x475f2f: mov dword [esp+0x38+var_2C], ebx
+0x475f33: mov dword [esp+0x38+var_10], 0xf
+0x475f3b: mov dword [esp+0x38+var_14], ebx
+0x475f3f: mov byte [esp+0x38+var_24], bl
+0x475f43: push ebx
+0x475f44: push 0x9c0
+0x475f49: lea ecx, dword [esp+0x40+var_28]
+0x475f4d: mov dword [esp+0x40+var_4], ebx
+0x475f51: call sub_40d6bb
+0x475f56: cmp dword [esp+0x38+var_10], 0x10
+0x475f5b: mov edi, dword [esp+0x38+var_24]
+0x475f5f: jae loc_475f65
+0x475f61: lea edi, dword [esp+0x38+var_24]
+0x475f93: mov ecx, dword [esp+0x38+var_24]
+0x475f97: push ecx
+0x475f98: call j_sub_4c1f5d
+0x475f9d: add esp, 0x4
+0x475fa0: mov ecx, dword [esp+0x38+var_C]
+0x475fa4: pop edi
+0x475fa5: mov eax, esi
+0x475fa7: pop esi
+0x475fa8: pop ebx
+0x475fa9: mov dword [fs:0x0], ecx
+0x475fb0: add esp, 0x2c
+0x475fb3: ret 0x4
+0x475f65: push 0xffffffff
+0x475f67: mov ecx, 0x270
+0x475f6c: rep movsd dword [edi], dword [esi]
+0x475f6e: mov esi, dword [esp+0x3c+arg_0]
+0x475f72: push ebx
+0x475f73: lea eax, dword [esp+0x40+var_28]
+0x475f77: mov dword [esi+0x18], 0xf
+0x475f7e: mov dword [esi+0x14], ebx
+0x475f81: push eax
+0x475f82: mov ecx, esi
+0x475f84: mov byte [esi+4], bl
+0x475f87: call sub_401417
+0x475f8c: cmp dword [esp+0x38+var_10], 0x10
+0x475f91: jb loc_475fa0

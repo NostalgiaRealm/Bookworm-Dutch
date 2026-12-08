@@ -1,0 +1,400 @@
+    var_C = *0x0;
+    *0x0 = &var_C;
+    decomp_var_15c = ebx;
+    decomp_var_160 = ebp;
+    decomp_var_164 = esi;
+    esi = ecx;
+    *esi = 0x4eb3b4;
+    esi[0x8] = 0xf;
+    esi[0x7] = 0x0;
+    decomp_var_168 = edi;
+    esi[0xc] = 0x0;
+    esi[0xf] = 0xf;
+    esi[0xe] = 0x0;
+    esi[0x28] = 0x0;
+    esi[0x16] = 0xf;
+    esi[0x15] = 0x0;
+    esi[0x44] = 0x0;
+    esi[0x25] = 0xf;
+    esi[0x24] = 0x0;
+    esi[0x80] = 0x0;
+    sub_474880();
+    eax = sub_43fbc0();
+    *(esi + 0x2d0) = eax;
+    eax[0x15] = 0x1;
+    eax = *(esi + 0x2d0);
+    eax[0x1] = eax;
+    eax = *(esi + 0x2d0);
+    *eax = eax;
+    eax = *(esi + 0x2d0);
+    eax[0x2] = eax;
+    *(esi + 0x2d4) = 0x0;
+    *(esi + 0x2f4) = sub_42ad80();
+    *(esi + 0x2f8) = 0x0;
+    esi[0xcb] = 0xf;
+    esi[0xca] = 0x0;
+    esi[0x318] = 0x0;
+    esi[0xd2] = 0xf;
+    esi[0xd1] = 0x0;
+    esi[0x334] = 0x0;
+    esi[0xda] = 0xf;
+    esi[0xd9] = 0x0;
+    esi[0x354] = 0x0;
+    esi[0xe1] = 0xf;
+    esi[0xe0] = 0x0;
+    esi[0x370] = 0x0;
+    esi[0xef] = 0xf;
+    esi[0xee] = 0x0;
+    esi[0x3a8] = 0x0;
+    esi[0xfa] = 0xf;
+    esi[0xf9] = 0x0;
+    esi[0x3d4] = 0x0;
+    esi[0x101] = 0xf;
+    esi[0x100] = 0x0;
+    esi[0x3f0] = 0x0;
+    esi[0x108] = 0xf;
+    esi[0x107] = 0x0;
+    esi[0x40c] = 0x0;
+    eax = sub_4642a0();
+    *(esi + 0x444) = eax;
+    eax[0x11] = 0x1;
+    eax = *(esi + 0x444);
+    eax[0x1] = eax;
+    eax = *(esi + 0x444);
+    *eax = eax;
+    eax = *(esi + 0x444);
+    eax[0x2] = eax;
+    *(esi + 0x448) = 0x0;
+    *(esi + 0x494) = sub_41e620();
+    *(esi + 0x498) = 0x0;
+    esi[0x13e] = 0xf;
+    esi[0x13d] = 0x0;
+    esi[0x4e4] = 0x0;
+    sub_47b800();
+    eax = sub_4377d0();
+    *(esi + 0x548) = eax;
+    eax[0x45] = 0x1;
+    eax = *(esi + 0x548);
+    eax[0x1] = eax;
+    eax = *(esi + 0x548);
+    *eax = eax;
+    eax = *(esi + 0x548);
+    eax[0x2] = eax;
+    *(esi + 0x54c) = 0x0;
+    eax = sub_4642e0();
+    *(esi + 0x554) = eax;
+    eax[0x2d] = 0x1;
+    eax = *(esi + 0x554);
+    eax[0x1] = eax;
+    eax = *(esi + 0x554);
+    *eax = eax;
+    eax = *(esi + 0x554);
+    eax[0x2] = eax;
+    *(esi + 0x558) = 0x0;
+    eax = sub_4642e0();
+    *(esi + 0x560) = eax;
+    eax[0x2d] = 0x1;
+    eax = *(esi + 0x560);
+    eax[0x1] = eax;
+    eax = *(esi + 0x560);
+    *eax = eax;
+    eax = *(esi + 0x560);
+    eax[0x2] = eax;
+    *(esi + 0x564) = 0x0;
+    eax = sub_483d50();
+    *(esi + 0x56c) = eax;
+    eax[0x39] = 0x1;
+    eax = *(esi + 0x56c);
+    eax[0x1] = eax;
+    eax = *(esi + 0x56c);
+    *eax = eax;
+    eax = *(esi + 0x56c);
+    eax[0x2] = eax;
+    *(esi + 0x570) = 0x0;
+    *dword_545144 = esi;
+    esi[0x26] = 0x0;
+    esi[0x9c] = 0x1;
+    esi[0x28] = 0x0;
+    var_120 = 0x0;
+    sub_4c4190(&var_120, *dword_509bb8, 0x8);
+    eax = sub_4c210f(&var_120);
+    esp = (esp - 0x178) + 0x10;
+    esi[0x1e] = eax;
+    if (eax != 0x0) {
+            edx = *dword_509bb8;
+            edx = edx + 0x8;
+            eax = edx;
+            edi = eax + 0x1;
+            do {
+                    ecx = *(int8_t *)eax;
+                    eax = eax + 0x1;
+            } while (ecx != 0x0);
+            esp = esp - 0x8;
+            sub_401512(edx, eax - edi);
+    }
+    esp = esp - 0xc;
+    eax = (*0x4e00c0)(0x0, &var_10C, 0x100);
+    eax = &var_10C;
+    var_140 = 0xf;
+    var_154 = 0x0;
+    edx = eax + 0x1;
+    do {
+            ecx = *(int8_t *)eax;
+            eax = eax + 0x1;
+    } while (ecx != 0x0);
+    sub_401512(&var_10C, eax - edx);
+    eax = sub_486540(&var_13C, &var_158, decomp_var_168, decomp_var_164, decomp_var_160);
+    esp = esp - 0x1c;
+    sub_401417(eax, 0x0, 0xffffffff);
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_140 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    ebx = 0x0;
+    esi[0xb6] = (*0x4e00f8)();
+    esi[0x2fc] = ebx;
+    esi[0xb9] = (*0x4e0270)();
+    esi[0x2dc] = ebx;
+    sub_401512("Product", 0x7);
+    esp = esp - 0x10;
+    sub_401512("SexyApp", 0x7);
+    asm { fld        qword [qword_4e08c8] };
+    asm { fstp       qword [esi+0x468] };
+    esi[0x2dd] = ebx;
+    esi[0x17] = 0x280;
+    esi[0x18] = 0x1e0;
+    esi[0x2de] = 0x1;
+    esi[0xba] = ebx;
+    esi[0xc2] = ebx;
+    esi[0xb2] = ebx;
+    esi[0xc4] = ebx;
+    esi[0xbb] = ebx;
+    esi[0x114] = 0xa;
+    esi[0x113] = ebx;
+    esi[0x116] = ebx;
+    esi[0x118] = ebx;
+    esi[0x470] = ebx;
+    esi[0x11d] = ebx;
+    esi[0x121] = ebx;
+    esi[0x120] = ebx;
+    esi[0x49c] = ebx;
+    esi[0x49d] = ebx;
+    esi[0x49e] = ebx;
+    esi[0x49f] = ebx;
+    esi[0x4a0] = 0x1;
+    esi[0x4a1] = ebx;
+    esi[0x4c6] = ebx;
+    esi[0x4c7] = ebx;
+    esi[0x424] = ebx;
+    esi[0x425] = ebx;
+    esi[0x4c4] = ebx;
+    esi[0x4c5] = ebx;
+    esi[0x4c8] = ebx;
+    esi[0x135] = ebx;
+    esi[0x136] = ebx;
+    esi[0x133] = ebx;
+    esi[0x4d0] = ebx;
+    esi[0x11e] = dword_4e03a4();
+    esi[0x11f] = dword_4e03a4();
+    esi[0x4c9] = 0x1;
+    esi[0x2df] = ebx;
+    esi[0x2e0] = ebx;
+    esi[0x4a2] = 0x1;
+    esi[0x304] = ebx;
+    eax = sub_4bfd25(0xfc);
+    esp = (esp - 0x4) + 0x4;
+    if (eax != ebx) {
+            eax = sub_475050();
+    }
+    else {
+            eax = 0x0;
+    }
+    ebx = 0x0;
+    asm { fld        qword [qword_4e0b60] };
+    asm { fstp       qword [esi+0x68] };
+    esi[0xc0] = eax;
+    asm { fld        qword [qword_4e0b60] };
+    esi[0x2f] = ebx;
+    asm { fstp       qword [esi+0x70] };
+    esi[0x30] = ebx;
+    esi[0xc4] = ebx;
+    esi[0x2c5] = ebx;
+    esi[0x4ca] = ebx;
+    esi[0x3a0] = ebx;
+    esi[0x2e1] = ebx;
+    esi[0xf3] = ebx;
+    esi[0x4d1] = 0x1;
+    esi[0x2c6] = ebx;
+    esi[0xd3] = ebx;
+    esi[0x10e] = ebx;
+    esi[0x10f] = ebx;
+    esi[0x12d] = ebx;
+    esi[0x12a] = (*0x4e0270)();
+    esi[0x12b] = ebx;
+    esi[0x12e] = ebx;
+    esi[0x12c] = ebx;
+    esi[0x4bc] = ebx;
+    esi[0x129] = ebx;
+    esi[0x130] = ebx;
+    esi[0x30c] = ebx;
+    esi[0x539] = ebx;
+    esi[0x53a] = ebx;
+    esi[0x53b] = ebx;
+    esi[0x14f] = 0x6;
+    esi[0x150] = 0xe;
+    esi[0xe2] = 0x0;
+    esi[0xe3] = 0x0;
+    esi[0xe4] = 0x0;
+    esi[0xe5] = 0x0;
+    esi[0xe6] = 0x0;
+    esi[0xe7] = 0x0;
+    eax = 0x0;
+    do {
+            *(int8_t *)(esi + eax + 0xc5) = eax;
+            eax = eax + 0x1;
+            bool_3 = true;
+    } while (eax < 0x100);
+    ebp = 0xf;
+    asm { rep stosd  dword [edi], eax };
+    esi[0x15d] = ebx;
+    var_124 = ebp;
+    var_138 = ebx;
+    sub_401512(0x4e0c94, 0x2);
+    var_154 = ebx;
+    sub_401512("DIALOG_BUTTON_OK", 0x10);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (ebp >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("CANCEL", 0x6);
+    var_154 = ebx;
+    sub_401512("DIALOG_BUTTON_CANCEL", 0x14);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("Update Check", 0xc);
+    var_154 = ebx;
+    sub_401512("UPDATE_CHECK_TITLE", 0x12);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("Contacting PopCap.com to determine if there are any updates available for this product ...", 0x5a);
+    var_154 = ebx;
+    sub_401512("UPDATE_CHECK_BODY", 0x11);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("Up to Date", 0xa);
+    var_154 = ebx;
+    sub_401512("UP_TO_DATE_TITLE", 0x10);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("There are no updates available for this product at this time.", 0x3d);
+    var_154 = ebx;
+    sub_401512("UP_TO_DATE_BODY", 0xf);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("New Version", 0xb);
+    var_154 = ebx;
+    sub_401512("NEW_VERSION_TITLE", 0x11);
+    esp = esp - 0x18;
+    eax = sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_124 = 0xf;
+    var_138 = ebx;
+    sub_401512("There is an update available for this product.  Would you like to visit the web site to download it?", 0x64);
+    var_154 = ebx;
+    sub_401512("NEW_VERSION_BODY", 0x10);
+    esp = esp - 0x18;
+    sub_48cc10(&var_158, &var_13C);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    if (var_124 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    sub_401512("popcap.dmo", 0xa);
+    esi[0x4dd] = ebx;
+    esi[0x4dc] = ebx;
+    esi[0x147] = ebx;
+    esi[0x148] = ebx;
+    esi[0x149] = ebx;
+    esi[0x538] = ebx;
+    esi[0x146] = ebx;
+    esi[0x14b] = ebx;
+    esi[0x14d] = ebx;
+    esi[0x528] = 0x1;
+    esi[0x14c] = 0xffffffff;
+    *dword_544b68 = esi;
+    eax = esi;
+    *0x0 = var_C;
+    return eax;
+

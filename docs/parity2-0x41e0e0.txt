@@ -1,0 +1,97 @@
+Evidence ev_8a8b5a0cf4038519611c25ffe41d9c68e8544544c0c86aa30660704e077c9c40
+
+    ebp = arg_0;
+    esp = esp - 0xc;
+    esi = ecx;
+    if (esi[0x5] < ebp) {
+            sub_4bfd49();
+    }
+    eax = esi[0x5];
+    edx = arg_4;
+    eax = eax - ebp;
+    if (eax < edx) {
+            edx = eax;
+    }
+    ebx = arg_c;
+    if (edx == 0x0) goto loc_41e138;
+    goto loc_41e10a;
+
+loc_41e138:
+    if (edx >= ebx) goto .l1;
+    goto .l1;
+
+loc_41e10a:
+    if (esi[0x6] >= 0x10) {
+            eax = esi[0x1];
+    }
+    else {
+            eax = esi + 0x4;
+    }
+    esp = esp - 0x4;
+    edi = arg_18;
+    esi = eax + ebp;
+    eax = 0x0;
+    asm { rep  cmpsb byte [esi], byte [edi] };
+    bool_8 = asm { rep  cmpsb byte [esi], byte [edi] };
+    esp = esp + 0x4;
+    if (!asm { rep  cmpsb byte [esi], byte [edi] }) {
+            eax = 0x0 - 0x0 + CARRY(EFLAGS(cf)) - 0xffffffff + CARRY(EFLAGS(cf));
+    }
+    if (eax != 0x0 || edx < ebx) goto .l1;
+
+.l1:
+    return;
+
+
+ASSEMBLY
+0x41e0e0: push ebx
+0x41e0e1: push ebp
+0x41e0e2: mov ebp, dword [esp+0x8+arg_0]
+0x41e0e6: push esi
+0x41e0e7: mov esi, ecx
+0x41e0e9: cmp dword [esi+0x14], ebp
+0x41e0ec: jae loc_41e0f3
+0x41e0ee: call sub_4bfd49
+0x41e0f3: mov eax, dword [esi+0x14]
+0x41e0f6: mov edx, dword [esp+0xc+arg_4]
+0x41e0fa: sub eax, ebp
+0x41e0fc: cmp eax, edx
+0x41e0fe: jae loc_41e102
+0x41e100: mov edx, eax
+0x41e10a: cmp edx, ebx
+0x41e10c: mov ecx, edx
+0x41e10e: jb loc_41e112
+0x41e110: mov ecx, ebx
+0x41e118: mov eax, dword [esi+4]
+0x41e11b: jmp loc_41e120
+0x41e120: push edi
+0x41e121: mov edi, dword [esp+arg_18]
+0x41e125: lea esi, dword [eax+ebp]
+0x41e128: xor eax, eax
+0x41e12a: rep  cmpsb byte [esi], byte [edi]
+0x41e12c: pop edi
+0x41e12d: je loc_41e134
+0x41e12f: sbb eax, eax
+0x41e131: sbb eax, 0xffffffff
+0x41e138: cmp edx, ebx
+0x41e13a: jae loc_41e145
+0x41e13c: pop esi
+0x41e13d: pop ebp
+0x41e13e: or eax, 0xffffffff
+0x41e141: pop ebx
+0x41e142: ret 0x10
+0x41e145: xor eax, eax
+0x41e147: cmp edx, ebx
+0x41e149: setne al
+0x41e14c: pop esi
+0x41e14d: pop ebp
+0x41e14e: pop ebx
+0x41e14f: ret 0x10
+0x41e134: test eax, eax
+0x41e136: jne loc_41e14c
+0x41e11d: lea eax, dword [esi+4]
+0x41e112: cmp dword [esi+0x18], 0x10
+0x41e116: jb loc_41e11d
+0x41e102: test edx, edx
+0x41e104: mov ebx, dword [esp+0xc+arg_C]
+0x41e108: je loc_41e138

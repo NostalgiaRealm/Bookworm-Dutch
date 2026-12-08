@@ -1,0 +1,34 @@
+Evidence: ev_4a3babb87751eb53d57d7749405f1b9e8bf41b249177daaf687d53302d8b06ff
+Hopper split block inside0x423520. Use the original contiguous flow; not a separately called native source function.
+
+
+sub_4235d0:
+    ecx = *edx;
+    if (ecx == 0x0 || ecx[0xb0] != ebx) goto loc_4235e2;
+    goto .l1;
+
+loc_4235e2:
+    eax = eax + 0x1;
+    edx = edx + 0x1c;
+    if (eax <= 0x7) goto .l3;
+    goto sub_4235d0;
+
+.l1:
+    eax = (null)();
+    return eax;
+
+.l3:
+    eax = sub_4235d0();
+    return eax;
+
+
+0x4235d0: mov ecx, dword [edx]
+0x4235d2: test ecx, ecx
+0x4235d4: je loc_4235e2
+0x4235d6: cmp byte [ecx+0xb0], bl
+0x4235dc: je sub_4235d0+341
+0x4235e2: inc eax
+0x4235e3: add edx, 0x1c
+0x4235e6: cmp eax, 0x7
+0x4235e9: jle sub_4235d0
+

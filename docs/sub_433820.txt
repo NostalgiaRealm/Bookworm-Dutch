@@ -1,0 +1,184 @@
+Evidence: ev_bd3e2a314a1d6a157b0f0b93ae969c84b7b2ec47f299380b6509c1390cc3325d
+    var_C = *0x0;
+    *0x0 = &var_C;
+    var_20 = ecx;
+    var_18 = sub_4c0113(0x100);
+    esi = 0x0;
+    var_28 = sub_4c0113(0x100);
+    edi = 0x0;
+    var_11 = 0x0;
+    var_48 = 0x0;
+    sub_401512("CONVERT_Y_TO_IJ", 0xf);
+    esp = (esp - 0xf8) + 0x8 - 0x10;
+    sub_485340(&var_4C, 0x0);
+    if (0xf >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    var_30 = (*0x4e0270)();
+    eax = arg_0;
+    if (eax[0x6] >= 0x10) {
+            eax = eax[0x1];
+    }
+    else {
+            eax = eax + 0x4;
+    }
+    esp = (esp - 0x8) + 0x8;
+    var_24 = sub_4c1d54(eax, 0x4f9014);
+    goto loc_4338e3;
+
+loc_4338e3:
+    eax = sub_4c22e0();
+    esp = (esp - 0x4) + 0x4;
+    if (eax != 0xffffffff) {
+            ecx = var_20;
+            if (ecx[0x2dd] != 0x0) {
+                    sub_4c1ca7();
+                    eax = 0x0;
+                    ecx = var_C;
+                    *0x0 = ecx;
+                    edi = decomp_var_e4;
+                    esi = var_E0;
+                    &decomp_var_d8 = ebp;
+                    ebp = saved_fp;
+                    esp = (esp - 0x4) + 0x14;
+                    temp_0 = 0x0;
+                    break;
+            }
+            else {
+                    if (eax >= 0x30) {
+                            if (eax <= 0x39) {
+                                    if (var_11 == 0x0) {
+                                            var_11 = 0x1;
+                                            esi = 0x0;
+                                    }
+                                    esi = sign_extend_32(eax) + ((esi + esi * 0x4) * 0x2 - 0x30);
+                                    continue;
+                            }
+                            if (eax != 0xd) {
+                                    if (eax != 0xa) {
+                                            if (esi <= 0x0 || edi != 0x0) {
+                                                    *(int8_t *)(edi + var_18) = eax;
+                                                    edi = edi + 0x1;
+                                                    continue;
+                                            }
+                                            for (ecx = 0x0; ecx < esi; ecx = ecx + 0x1) {
+                                                    *(int8_t *)(ecx + var_18) = *(int8_t *)(ecx + var_28);
+                                            }
+                                            edi = esi;
+                                            *(int8_t *)(edi + var_18) = eax;
+                                            edi = edi + 0x1;
+                                            continue;
+                                    }
+                                    if (edi <= 0x0) {
+                                            var_11 = 0x0;
+                                            continue;
+                                    }
+                                    eax = 0xf;
+                                    esi = 0x0;
+                                    temp_0 = 0x1;
+                                    break;
+                            }
+                            else {
+                                    if (edi <= 0x0) {
+                                            var_11 = 0x0;
+                                            continue;
+                                    }
+                                    eax = 0xf;
+                                    esi = 0x0;
+                                    temp_0 = 0x1;
+                                    break;
+                            }
+                    }
+                    else {
+                            if (eax != 0xd) {
+                                    if (eax != 0xa) {
+                                            if (esi <= 0x0 || edi != 0x0) {
+                                                    *(int8_t *)(edi + var_18) = eax;
+                                                    edi = edi + 0x1;
+                                                    continue;
+                                            }
+                                            for (ecx = 0x0; ecx < esi; ecx = ecx + 0x1) {
+                                                    *(int8_t *)(ecx + var_18) = *(int8_t *)(ecx + var_28);
+                                            }
+                                            edi = esi;
+                                            *(int8_t *)(edi + var_18) = eax;
+                                            edi = edi + 0x1;
+                                            continue;
+                                    }
+                                    if (edi <= 0x0) {
+                                            var_11 = 0x0;
+                                            continue;
+                                    }
+                                    eax = 0xf;
+                                    esi = 0x0;
+                                    temp_0 = 0x1;
+                                    break;
+                            }
+                            else {
+                                    if (edi <= 0x0) {
+                                            var_11 = 0x0;
+                                            continue;
+                                    }
+                                    eax = 0xf;
+                                    esi = 0x0;
+                                    temp_0 = 0x1;
+                                    break;
+                            }
+                    }
+            }
+    }
+    else {
+            sub_4c1ca7();
+            esp = (esp - 0x4) + 0x4;
+            eax = (*0x4e0270)();
+            ecx = arg_0;
+            eax = eax - var_30;
+            esi = 0x10;
+            if (ecx[0x6] >= 0x10) {
+                    ecx = ecx[0x1];
+                    temp_0 = 0x2;
+            }
+            else {
+                    ecx = ecx + 0x4;
+                    temp_0 = 0x2;
+            }
+            break;
+    }
+    goto .l2;
+
+.l2:
+    if (temp_0 != 0x0) {
+            if (temp_0 != 0x1) {
+                    var_E0 = eax;
+                    eax = sub_47a3c0(&var_E0, "Time to load word list (%s): %d\r\n", ecx);
+                    esp = (esp - 0x10) + 0x10;
+                    if (eax[0x6] >= esi) {
+                            eax = eax[0x1];
+                    }
+                    else {
+                            eax = eax + 0x4;
+                    }
+                    esp = esp - 0x4;
+                    (*dword_4e0264)(eax);
+                    if (var_C8 >= esi) {
+                            sub_4c1f5d();
+                            esp = (esp - 0x4) + 0x4;
+                    }
+                    sub_4c1f5d();
+                    sub_4c1f5d();
+                    eax = 0x1;
+                    *0x0 = var_C;
+                    &var_C4 = ebp;
+            }
+            else {
+                    while (esi < edi) {
+                            esp = esp - 0x8;
+                            sub_40d6bb(0x1, *(int8_t *)(esi + var_18), decomp_var_e4, var_E0);
+                            esi = esi + 0x1;
+                    }
+                    eax = sub_4339e0();
+            }
+    }
+    return eax;
+

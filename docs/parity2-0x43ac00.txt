@@ -1,0 +1,55 @@
+Evidence ev_7507fa6072c1513df976eed48420a9ae8b66840529a09e0b01ee08f864b588f7
+
+    asm { fld        qword [qword_4f9e20] };
+    eax = arg_0;
+    asm { fstp       qword [ecx+0x10] };
+    *ecx = eax;
+    asm { fld        qword [qword_4f9e20] };
+    eax = 0x0;
+    asm { fstp       qword [ecx+0x18] };
+    ecx[0x1] = eax;
+    asm { fld        qword [qword_4f9e20] };
+    ecx[0x8] = eax;
+    asm { fstp       qword [ecx+0x20] };
+    ecx[0x12] = eax;
+    asm { fld        qword [qword_4f9e20] };
+    ecx[0x4c] = eax;
+    asm { fstp       qword [ecx+0x28] };
+    ecx[0x14] = eax;
+    asm { fld        qword [qword_4e0aa8] };
+    ecx[0x15] = eax;
+    asm { fstp       qword [ecx+0x30] };
+    ecx[0x16] = eax;
+    asm { fld        qword [qword_4f9e20] };
+    asm { fstp       qword [ecx+0x38] };
+    asm { fld        qword [qword_4f9e20] };
+    asm { fstp       qword [ecx+0x40] };
+    return 0x0;
+
+
+ASSEMBLY
+0x43ac00: fld qword [qword_4f9e20]
+0x43ac06: mov eax, dword [esp+arg_0]
+0x43ac0a: fstp qword [ecx+0x10]
+0x43ac0d: mov dword [ecx], eax
+0x43ac0f: fld qword [qword_4f9e20]
+0x43ac15: xor eax, eax
+0x43ac17: fstp qword [ecx+0x18]
+0x43ac1a: mov dword [ecx+4], eax
+0x43ac1d: fld qword [qword_4f9e20]
+0x43ac23: mov byte [ecx+8], al
+0x43ac26: fstp qword [ecx+0x20]
+0x43ac29: mov dword [ecx+0x48], eax
+0x43ac2c: fld qword [qword_4f9e20]
+0x43ac32: mov byte [ecx+0x4c], al
+0x43ac35: fstp qword [ecx+0x28]
+0x43ac38: mov dword [ecx+0x50], eax
+0x43ac3b: fld qword [qword_4e0aa8]
+0x43ac41: mov dword [ecx+0x54], eax
+0x43ac44: fstp qword [ecx+0x30]
+0x43ac47: mov dword [ecx+0x58], eax
+0x43ac4a: fld qword [qword_4f9e20]
+0x43ac50: fstp qword [ecx+0x38]
+0x43ac53: fld qword [qword_4f9e20]
+0x43ac59: fstp qword [ecx+0x40]
+0x43ac5c: ret 0x4

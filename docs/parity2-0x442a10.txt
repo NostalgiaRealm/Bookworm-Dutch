@@ -1,0 +1,85 @@
+Evidence ev_1d7b17c030cb3dcbbcd557de2694369bb13ef09cc8328c78ce3f53f216b22273
+
+    esp = esp - 0x4;
+    decomp_var_4 = esi;
+    esi = ecx;
+    eax = esi[0x1a];
+    eax = eax[0x430];
+    if (eax != 0x0) {
+            if (eax[0x10e] <= 0x0) {
+                    esp = esp - 0xc;
+                    sub_44cb90();
+                    asm { fld        qword [qword_4f9e20] };
+                    ecx = esi[0x1a];
+                    asm { fstp       qword [esi+0xa8] };
+                    esp = esp - 0x4;
+                    (*(*ecx + 0x94))(0x0);
+                    ecx = *(esi[0x1a] + 0x10c0);
+                    eax = esi[0x61];
+                    ecx = *(ecx[0x56] + 0x60);
+                    if (eax != 0x0) {
+                            esi[0x61] = 0x0;
+                            eax = *ecx;
+                            esp = esp - 0x4;
+                            eax = (eax[0x2e])(0x0);
+                    }
+            }
+    }
+    else {
+            esp = esp - 0xc;
+            sub_44cb90();
+            asm { fld        qword [qword_4f9e20] };
+            ecx = esi[0x1a];
+            asm { fstp       qword [esi+0xa8] };
+            esp = esp - 0x4;
+            (*(*ecx + 0x94))(0x0);
+            ecx = *(esi[0x1a] + 0x10c0);
+            eax = esi[0x61];
+            ecx = *(ecx[0x56] + 0x60);
+            if (eax != 0x0) {
+                    esi[0x61] = 0x0;
+                    eax = *ecx;
+                    esp = esp - 0x4;
+                    eax = (eax[0x2e])(0x0);
+            }
+    }
+    return eax;
+
+
+ASSEMBLY
+0x442a10: push esi
+0x442a11: mov esi, ecx
+0x442a13: mov eax, dword [esi+0x68]
+0x442a16: mov eax, dword [eax+0x10c0]
+0x442a1c: test eax, eax
+0x442a1e: je loc_442a2a
+0x442a20: mov ecx, dword [eax+0x438]
+0x442a26: test ecx, ecx
+0x442a28: jg loc_442a80
+0x442a2a: mov ecx, dword [esp+0x4+arg_8]
+0x442a2e: mov edx, dword [esp+0x4+arg_4]
+0x442a32: mov eax, dword [esp+0x4+arg_0]
+0x442a36: push ecx
+0x442a37: push edx
+0x442a38: push eax
+0x442a39: mov ecx, esi
+0x442a3b: call sub_44cb90
+0x442a40: fld qword [qword_4f9e20]
+0x442a46: mov ecx, dword [esi+0x68]
+0x442a49: fstp qword [esi+0xa8]
+0x442a4f: mov edx, dword [ecx]
+0x442a51: push 0x0
+0x442a53: call dword [edx+0x94]
+0x442a59: mov eax, dword [esi+0x68]
+0x442a5c: mov ecx, dword [eax+0x10c0]
+0x442a62: mov al, byte [esi+0x61]
+0x442a65: test al, al
+0x442a67: mov edx, dword [ecx+0x158]
+0x442a6d: mov ecx, dword [edx+0x60]
+0x442a70: je loc_442a80
+0x442a72: mov byte [esi+0x61], 0x0
+0x442a76: mov eax, dword [ecx]
+0x442a78: push 0x0
+0x442a7a: call dword [eax+0xb8]
+0x442a80: pop esi
+0x442a81: ret 0xc

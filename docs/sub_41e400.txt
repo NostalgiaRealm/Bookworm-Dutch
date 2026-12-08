@@ -1,0 +1,43 @@
+Evidence: ev_0a8da443582dc4634529592487878feb0073428418edd96968401ba60db8d171
+    esp = esp - 0x4;
+    decomp_var_4 = esi;
+    esi = ecx[0x7];
+    eax = 0x0;
+    if (esi >= 0x3) {
+            edx = 0x0;
+            esp = esp - 0x4;
+            decomp_var_8 = edi;
+            if (esi > 0x0) {
+                    decomp_var_c = ebx;
+                    ebx = ecx[0x1];
+                    esp = esp - 0x8;
+                    decomp_var_10 = ebp;
+                    ebp = ecx[0x8];
+                    do {
+                            if (ebp >= 0x10) {
+                                    edi = ecx[0x3];
+                            }
+                            else {
+                                    edi = ecx + 0xc;
+                            }
+                            edx = edx + *(ebx + sign_extend_32(*(int8_t *)(edi + eax)) * 0x4 + 0x11f0);
+                            eax = eax + 0x1;
+                    } while (eax < esi);
+                    esp = esp + 0x8;
+            }
+            edi = edx + *(*(ecx[0x1] + 0x10c0) + 0x434) + 0x1;
+            eax = esi + ecx[0x19] * 0x2;
+            edx = ecx[0x1a];
+            esi = ecx[0x1b];
+            eax = eax + edx * 0x4 + ecx[0x1c] * 0x7;
+            edx = ecx[0x1d];
+            eax = eax + (edx + edx * 0x4) * 0x2;
+            edx = ecx[0x1e];
+            if (esi == edx) {
+                    eax = eax + (edx - 0x1);
+            }
+            eax = eax * edi + eax * edi * 0x4 << 0x1;
+            esp = esp + 0x4;
+    }
+    return eax;
+

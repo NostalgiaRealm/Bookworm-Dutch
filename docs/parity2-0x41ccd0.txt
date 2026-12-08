@@ -1,0 +1,107 @@
+Evidence ev_92b8548e0bd1572f3ad1ee009c670110c99992d46ff7b538d79bd7dcaa36ad85
+
+    decomp_var_4 = esi;
+    decomp_var_8 = edi;
+    esi = ecx;
+    sub_47c6d0(0x0, 0x4, decomp_var_8, decomp_var_4, saved_fp, arg_0);
+    esp = esp - 0x14;
+    sub_47c7d0(*(esi[0xc6] + 0x8));
+    asm { fld        qword [qword_4f9e20] };
+    eax = esi[0x17];
+    asm { fstp       qword [esi+0x1c8] };
+    esi[0x64] = 0x1;
+    ecx = eax[0x471];
+    ecx = ecx - 0x0;
+    if (ecx != 0x0) {
+            if (ecx == 0x1) {
+                    (*(*eax[0x435] + 0xc))(0x2);
+                    (*(**(esi[0x17] + 0x10d4) + 0xc))(0x4);
+                    asm { fld        qword [qword_4e08c8] };
+                    edx = **(esi[0x17] + 0x10d4);
+                    asm { fstp       qword [esp+0x14+var_14] };
+                    eax = (edx[0x7])(0x3, 0x3b);
+            }
+    }
+    else {
+            (*(*eax[0x435] + 0xc))(0x1);
+            esp = esp - 0x8;
+            (*(**(esi[0x17] + 0x10d4) + 0xc))(0x4);
+            asm { fld        qword [qword_4e08c8] };
+            edx = **(esi[0x17] + 0x10d4);
+            esp = esp - 0xc;
+            asm { fstp       qword [esp+0x14+var_14] };
+            esp = esp - 0x8;
+            eax = (edx[0x7])(0x3, 0x3d);
+    }
+    return eax;
+
+
+ASSEMBLY
+0x41ccd0: push esi
+0x41ccd1: push edi
+0x41ccd2: mov esi, ecx
+0x41ccd4: push 0x4
+0x41ccd6: lea edi, dword [esi+0x160]
+0x41ccdc: push 0x0
+0x41ccde: mov ecx, edi
+0x41cce0: call sub_47c6d0
+0x41cce5: mov eax, dword [esi+0x318]
+0x41cceb: mov ecx, dword [eax+8]
+0x41ccee: push ecx
+0x41ccef: mov ecx, edi
+0x41ccf1: call sub_47c7d0
+0x41ccf6: fld qword [qword_4f9e20]
+0x41ccfc: mov eax, dword [esi+0x5c]
+0x41ccff: fstp qword [esi+0x1c8]
+0x41cd05: mov dword [esi+0x190], 0x1
+0x41cd0f: mov ecx, dword [eax+0x11c4]
+0x41cd15: sub ecx, 0x0
+0x41cd18: je loc_41cd63
+0x41cd1a: dec ecx
+0x41cd1b: jne loc_41cda2
+0x41cd21: mov eax, dword [eax+0x10d4]
+0x41cd27: mov edx, dword [eax]
+0x41cd29: push 0x2
+0x41cd2b: mov ecx, eax
+0x41cd2d: call dword [edx+0xc]
+0x41cd30: mov eax, dword [esi+0x5c]
+0x41cd33: mov ecx, dword [eax+0x10d4]
+0x41cd39: mov edx, dword [ecx]
+0x41cd3b: push 0x4
+0x41cd3d: call dword [edx+0xc]
+0x41cd40: fld qword [qword_4e08c8]
+0x41cd46: mov eax, dword [esi+0x5c]
+0x41cd49: mov ecx, dword [eax+0x10d4]
+0x41cd4f: mov edx, dword [ecx]
+0x41cd51: push 0x1
+0x41cd53: sub esp, 0x8
+0x41cd56: fstp qword [esp+0x14+var_14]
+0x41cd59: push 0x3b
+0x41cd5b: push 0x3
+0x41cd5d: call dword [edx+0x1c]
+0x41cd60: pop edi
+0x41cd61: pop esi
+0x41cd62: ret
+0x41cda2: pop edi
+0x41cda3: pop esi
+0x41cda4: ret
+0x41cd63: mov eax, dword [eax+0x10d4]
+0x41cd69: mov edx, dword [eax]
+0x41cd6b: push 0x1
+0x41cd6d: mov ecx, eax
+0x41cd6f: call dword [edx+0xc]
+0x41cd72: mov eax, dword [esi+0x5c]
+0x41cd75: mov ecx, dword [eax+0x10d4]
+0x41cd7b: mov edx, dword [ecx]
+0x41cd7d: push 0x4
+0x41cd7f: call dword [edx+0xc]
+0x41cd82: fld qword [qword_4e08c8]
+0x41cd88: mov eax, dword [esi+0x5c]
+0x41cd8b: mov ecx, dword [eax+0x10d4]
+0x41cd91: mov edx, dword [ecx]
+0x41cd93: push 0x1
+0x41cd95: sub esp, 0x8
+0x41cd98: fstp qword [esp+0x14+var_14]
+0x41cd9b: push 0x3d
+0x41cd9d: push 0x3
+0x41cd9f: call dword [edx+0x1c]

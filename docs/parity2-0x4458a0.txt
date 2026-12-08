@@ -1,0 +1,54 @@
+Evidence ev_94e0585462db008ec8ec643aa657badfdd34d50e143144cb4fd84c6178bbf867
+
+    sub_4c16a7();
+    sub_4c16a7();
+    sub_4c16a7();
+    sub_4c16a7();
+    sub_4c16a7();
+    eax = sub_43b970(arg_0);
+    return eax;
+
+
+ASSEMBLY
+0x4458a0: push esi
+0x4458a1: push edi
+0x4458a2: mov edi, dword [esp+0x8+arg_0]
+0x4458a6: push edi
+0x4458a7: mov esi, ecx
+0x4458a9: push 0x4
+0x4458ab: lea eax, dword [esi+0x68]
+0x4458ae: push 0x1
+0x4458b0: push eax
+0x4458b1: call sub_4c16a7
+0x4458b6: push edi
+0x4458b7: push 0x4
+0x4458b9: lea ecx, dword [esi+0x6c]
+0x4458bc: push 0x1
+0x4458be: push ecx
+0x4458bf: call sub_4c16a7
+0x4458c4: push edi
+0x4458c5: push 0x1
+0x4458c7: lea edx, dword [esi+0x70]
+0x4458ca: push 0x1
+0x4458cc: push edx
+0x4458cd: call sub_4c16a7
+0x4458d2: push edi
+0x4458d3: push 0x8
+0x4458d5: lea eax, dword [esi+0x78]
+0x4458d8: push 0x1
+0x4458da: push eax
+0x4458db: call sub_4c16a7
+0x4458e0: add esp, 0x40
+0x4458e3: push edi
+0x4458e4: push 0x10
+0x4458e6: lea ecx, dword [esi+0x80]
+0x4458ec: push 0x1
+0x4458ee: push ecx
+0x4458ef: call sub_4c16a7
+0x4458f4: mov ecx, dword [esi+0x5c]
+0x4458f7: add esp, 0x10
+0x4458fa: push edi
+0x4458fb: call sub_43b970
+0x445900: pop edi
+0x445901: pop esi
+0x445902: ret 0x4

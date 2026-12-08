@@ -1,0 +1,22 @@
+import { createWriteStream } from 'node:fs';
+import { mkdir, readFile, stat } from 'node:fs/promises';
+import { finished } from 'node:stream/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { ZipArchive } from 'archiver';
+
+const project = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const { version } = JSON.parse(await readFile(path.join(project, 'package.json'), 'utf8'));
+await stat(path.join(project, 'dist', 'index.html'));
+await mkdir(path.join(project, 'release'), { recursive: true });
+const output = path.join(project, 'release', `Bookworm-Dutch-${version}-web.zip`);
+const stream = createWriteStream(output);
+const archive = new ZipArchive({ zlib: { level: 9 } });
+archive.on('error', (error) => stream.destroy(error));
+archive.on('warning', (error) => stream.destroy(error));
+const complete = finished(stream);
+archive.pipe(stream);
+archive.directory(path.join(project, 'dist'), false);
+await archive.finalize();
+await complete;
+console.log(`${output} (${archive.pointer()} bytes)`);

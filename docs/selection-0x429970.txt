@@ -1,0 +1,210 @@
+Native selection audit — 0x429970
+Evidence: ev_a56f3e4af68544ccf99eeafc0dcda43b02632fe220b1da1a0f57ebb8be12991e
+Runtime SHA256: e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27
+Provider pseudocode is not original source; assembly is authoritative when the decompiler splits blocks.
+
+PSEUDOCODE
+    decomp_var_4 = ebx;
+    ebx = arg_0;
+    decomp_var_8 = ebp;
+    ebp = arg_4;
+    decomp_var_c = esi;
+    decomp_var_10 = edi;
+    edi = arg_8;
+    esp = esp - 0x1c;
+    esi = ecx;
+    sub_44cbb0(ebx, ebp);
+    if (esi[0x64] == 0x0) {
+            if (edi >= 0x0) {
+                    esp = esp - 0x8;
+                    if (sub_41cdf0(ebx, ebp) != 0x0) {
+                            if (edi > 0x0) {
+                                    eax = esi[0x65];
+                                    if (eax == 0x0) {
+                                            if (esi[0x68] != 0x0) {
+                                                    eax = *esi;
+                                                    esi[0x65] = 0x1;
+                                                    eax = (eax[0x2b])();
+                                            }
+                                            else {
+                                                    eax = *esi;
+                                                    eax = (eax[0x2b])();
+                                            }
+                                    }
+                                    else {
+                                            if (eax != 0x2) {
+                                                    if (eax == 0x3) {
+                                                            if (esi[0x68] != 0x0) {
+                                                                    edi = *(*(esi[0x67] + 0x4) + 0x8);
+                                                                    if (edi != 0x0) {
+                                                                            asm { fld        qword [edi+8] };
+                                                                            asm { fadd       qword [qword_4e0bc8] };
+                                                                            eax = sub_4c1828();
+                                                                            asm { fld        qword [edi+0x10] };
+                                                                            asm { fadd       qword [qword_4e0bc8] };
+                                                                            ebx = eax;
+                                                                            ebp = sub_4c1828();
+                                                                    }
+                                                                    sub_429120(ebx, ebp, decomp_var_10, decomp_var_c, decomp_var_8, decomp_var_4, saved_fp, arg_0, arg_4, arg_8, arg_c, arg_10, arg_14, arg_18, arg_1c, arg_20, arg_24, arg_28);
+                                                                    eax = *esi;
+                                                                    eax = (eax[0x2b])();
+                                                            }
+                                                            else {
+                                                                    eax = *esi;
+                                                                    eax = (eax[0x2b])();
+                                                            }
+                                                    }
+                                                    else {
+                                                            eax = *esi;
+                                                            eax = (eax[0x2b])();
+                                                    }
+                                            }
+                                            else {
+                                                    if (esi[0x68] != 0x0) {
+                                                            edi = *(*(esi[0x67] + 0x4) + 0x8);
+                                                            if (edi != 0x0) {
+                                                                    asm { fld        qword [edi+8] };
+                                                                    asm { fadd       qword [qword_4e0bc8] };
+                                                                    eax = sub_4c1828();
+                                                                    asm { fld        qword [edi+0x10] };
+                                                                    asm { fadd       qword [qword_4e0bc8] };
+                                                                    ebx = eax;
+                                                                    ebp = sub_4c1828();
+                                                            }
+                                                            sub_429120(ebx, ebp, decomp_var_10, decomp_var_c, decomp_var_8, decomp_var_4, saved_fp, arg_0, arg_4, arg_8, arg_c, arg_10, arg_14, arg_18, arg_1c, arg_20, arg_24, arg_28);
+                                                            eax = *esi;
+                                                            eax = (eax[0x2b])();
+                                                    }
+                                                    else {
+                                                            eax = *esi;
+                                                            eax = (eax[0x2b])();
+                                                    }
+                                            }
+                                    }
+                            }
+                            else {
+                                    eax = *esi;
+                                    eax = (eax[0x2b])();
+                            }
+                    }
+                    else {
+                            eax = esi[0x67];
+                            sub_41e640(*eax, eax, sub_41d2d0);
+                            sub_42ada0();
+                            esp = (esp - 0xc) + 0xc - 0x4;
+                            sub_422050(esi + 0x1d8);
+                            eax = *esi;
+                            eax = (eax[0x2b])();
+                    }
+            }
+            else {
+                    eax = esi[0x67];
+                    sub_41e640(*eax, eax, sub_41d2d0);
+                    sub_42ada0();
+                    esp = (esp - 0xc) + 0xc - 0x4;
+                    sub_422050(esi + 0x1d8);
+                    eax = *esi;
+                    eax = (eax[0x2b])();
+            }
+    }
+    else {
+            eax = *esi;
+            eax = (eax[0x2b])();
+    }
+    return eax;
+
+ASSEMBLY
+0x429970: push ebx
+0x429971: mov ebx, dword [esp+0x4+arg_0]
+0x429975: push ebp
+0x429976: mov ebp, dword [esp+0x8+arg_4]
+0x42997a: push esi
+0x42997b: push edi
+0x42997c: mov edi, dword [esp+0x10+arg_8]
+0x429980: push edi
+0x429981: push ebp
+0x429982: push ebx
+0x429983: mov esi, ecx
+0x429985: call sub_44cbb0
+0x42998a: mov eax, dword [esi+0x190]
+0x429990: test eax, eax
+0x429992: jne loc_429a82
+0x429998: test edi, edi
+0x42999a: jl loc_429a4e
+0x4299a0: push ebp
+0x4299a1: push ebx
+0x4299a2: mov ecx, esi
+0x4299a4: call sub_41cdf0
+0x4299a9: test eax, eax
+0x4299ab: je loc_429a4e
+0x4299b1: test edi, edi
+0x4299b3: jle loc_429a82
+0x4299b9: mov eax, dword [esi+0x194]
+0x4299bf: test eax, eax
+0x4299c1: jne loc_4299ec
+0x4299c3: mov eax, dword [esi+0x1a0]
+0x4299c9: test eax, eax
+0x4299cb: je loc_429a82
+0x4299d1: mov eax, dword [esi]
+0x4299d3: mov ecx, esi
+0x4299d5: mov dword [esi+0x194], 0x1
+0x4299df: call dword [eax+0xac]
+0x4299e5: pop edi
+0x4299e6: pop esi
+0x4299e7: pop ebp
+0x4299e8: pop ebx
+0x4299e9: ret 0xc
+0x429a82: mov eax, dword [esi]
+0x429a84: mov ecx, esi
+0x429a86: call dword [eax+0xac]
+0x429a8c: pop edi
+0x429a8d: pop esi
+0x429a8e: pop ebp
+0x429a8f: pop ebx
+0x429a90: ret 0xc
+0x4299ec: cmp eax, 0x2
+0x4299ef: je loc_4299fa
+0x4299f1: cmp eax, 0x3
+0x4299f4: jne loc_429a82
+0x4299fa: mov eax, dword [esi+0x1a0]
+0x429a00: test eax, eax
+0x429a02: je loc_429a82
+0x429a04: mov eax, dword [esi+0x19c]
+0x429a0a: mov ecx, dword [eax+4]
+0x429a0d: mov edi, dword [ecx+8]
+0x429a10: test edi, edi
+0x429a12: je loc_429a34
+0x429a14: fld qword [edi+8]
+0x429a17: fadd qword [qword_4e0bc8]
+0x429a1d: call sub_4c1828
+0x429a22: fld qword [edi+0x10]
+0x429a25: fadd qword [qword_4e0bc8]
+0x429a2b: mov ebx, eax
+0x429a2d: call sub_4c1828
+0x429a32: mov ebp, eax
+0x429a34: push ebp
+0x429a35: push ebx
+0x429a36: mov ecx, esi
+0x429a38: call sub_429120
+0x429a3d: mov eax, dword [esi]
+0x429a3f: mov ecx, esi
+0x429a41: call dword [eax+0xac]
+0x429a47: pop edi
+0x429a48: pop esi
+0x429a49: pop ebp
+0x429a4a: pop ebx
+0x429a4b: ret 0xc
+0x429a4e: mov eax, dword [esi+0x19c]
+0x429a54: mov ecx, dword [eax]
+0x429a56: push sub_41d2d0
+0x429a5b: push eax
+0x429a5c: push ecx
+0x429a5d: call sub_41e640
+0x429a62: add esp, 0xc
+0x429a65: lea ecx, dword [esi+0x198]
+0x429a6b: call sub_42ada0
+0x429a70: lea edx, dword [esi+0x1d8]
+0x429a76: push edx
+0x429a77: lea ecx, dword [esi+0x258]
+0x429a7d: call sub_422050
+

@@ -1,0 +1,406 @@
+Evidence ev_f424df1fd1a1a28f0ae4f99e2ddc61e3286c4120d03d988ff82a50c181751422
+
+    var_C = *0x0;
+    *0x0 = &var_C;
+    decomp_var_38 = ebx;
+    decomp_var_3c = ebp;
+    decomp_var_40 = esi;
+    esp = esp - 0x44;
+    decomp_var_44 = edi;
+    edi = 0x0;
+    ecx = 0xf;
+    var_10 = 0xf;
+    var_14 = 0x0;
+    var_24 = 0x0;
+    ebx = 0x0;
+    if (arg_10 > 0x0) {
+            while (true) {
+                    edx = arg_14;
+                    esi = &arg_0;
+                    if (edx >= 0x10) {
+                            eax = *esi;
+                    }
+                    else {
+                            eax = esi;
+                    }
+                    eax = sign_extend_32(*(int8_t *)(eax + ebx));
+                    eax = eax - 0x9;
+                    if (eax > 0x36) {
+                            if (edx >= 0x10) {
+                                    esi = *esi;
+                            }
+                            ebp = var_24;
+                            eax = ebp;
+                            if (ecx < 0x10) {
+                                    eax = &var_24;
+                            }
+                            eax = eax + edi;
+                            bool_20 = ecx >= 0x10;
+                            var_2C = *(int8_t *)(esi + ebx);
+                            ecx = ebp;
+                            if (!bool_20) {
+                                    ecx = &var_24;
+                            }
+                            if (eax != 0x0) {
+                                    eax = eax - ecx;
+                            }
+                            ecx = var_2C;
+                            esp = esp - 0xc;
+                            sub_40d71b(eax, 0x1, ecx);
+                            ebx = ebx + 0x1;
+                            if (ebx < arg_10) {
+                                    edi = var_14;
+                                    ecx = var_10;
+                                    continue;
+                            }
+                            break;
+                    }
+                    eax = eax[0x476218] & 0xff;
+                    if (*(eax * 0x4 + switch_table) == 0x0) {
+                            edx = var_24;
+                            eax = edx;
+                            if (ecx < 0x10) {
+                                    eax = &var_24;
+                            }
+                            eax = eax + edi;
+                            bool_11 = ecx >= 0x10;
+                            ecx = edx;
+                            if (!bool_11) {
+                                    ecx = &var_24;
+                            }
+                            if (eax != 0x0) {
+                                    eax = eax - ecx;
+                            }
+                            esp = esp - 0xc;
+                            sub_40d71b(eax, 0x1, 0x25);
+                            if (arg_14 >= 0x10) {
+                                    edx = *esi;
+                            }
+                            else {
+                                    edx = esi;
+                            }
+                            ecx = var_10;
+                            esi = var_24;
+                            eax = esi;
+                            if (ecx < 0x10) {
+                                    eax = &var_24;
+                            }
+                            var_34 = *(int8_t *)(((*(int8_t *)(edx + ebx) & 0xff) >> 0x4) + 0x4e8bf8);
+                            eax = eax + var_14;
+                            bool_3 = ecx >= 0x10;
+                            ecx = esi;
+                            if (!bool_3) {
+                                    ecx = &var_24;
+                            }
+                            if (eax != 0x0) {
+                                    eax = eax - ecx;
+                            }
+                            esp = esp - 0xc;
+                            sub_40d71b(eax, 0x1, var_34);
+                            eax = arg_4;
+                            if (eax[0x6] >= 0x10) {
+                                    esi = eax[0x1];
+                            }
+                            else {
+                                    esi = eax + 0x4;
+                            }
+                            ecx = var_10;
+                            edi = var_24;
+                            eax = edi;
+                            if (ecx < 0x10) {
+                                    eax = &var_24;
+                            }
+                            var_30 = *(int8_t *)((*(int8_t *)(esi + ebx) & 0xf) + 0x4e8bf8);
+                            eax = eax + var_14;
+                            bool_16 = ecx >= 0x10;
+                            ecx = edi;
+                            if (!bool_16) {
+                                    ecx = &var_24;
+                            }
+                            if (eax == 0x0) {
+                                    ecx = var_30;
+                            }
+                            else {
+                                    eax = eax - ecx;
+                                    ecx = var_30;
+                            }
+                            esp = esp - 0xc;
+                            sub_40d71b(eax, 0x1, ecx);
+                            ebx = ebx + 0x1;
+                            if (ebx < arg_10) {
+                                    edi = var_14;
+                                    ecx = var_10;
+                                    continue;
+                            }
+                            break;
+                    }
+                    if (*(eax * 0x4 + switch_table) == 0x1) {
+                            edx = var_24;
+                            eax = edx;
+                            if (ecx < 0x10) {
+                                    eax = &var_24;
+                            }
+                            eax = eax + edi;
+                            bool_25 = ecx >= 0x10;
+                            ecx = edx;
+                            if (!bool_25) {
+                                    ecx = &var_24;
+                            }
+                            if (eax == 0x0) {
+                                    esp = esp - 0xc;
+                                    sub_40d71b(eax, 0x1, 0x2b);
+                            }
+                            else {
+                                    esp = esp - 0xc;
+                                    sub_40d71b(eax - ecx, 0x1, 0x2b);
+                            }
+                            ebx = ebx + 0x1;
+                            if (ebx < arg_10) {
+                                    edi = var_14;
+                                    ecx = var_10;
+                                    continue;
+                            }
+                            break;
+                    }
+                    if (edx >= 0x10) {
+                            esi = *esi;
+                    }
+                    ebp = var_24;
+                    eax = ebp;
+                    if (ecx < 0x10) {
+                            eax = &var_24;
+                    }
+                    eax = eax + edi;
+                    bool_27 = ecx >= 0x10;
+                    var_2C = *(int8_t *)(esi + ebx);
+                    ecx = ebp;
+                    if (!bool_27) {
+                            ecx = &var_24;
+                    }
+                    if (eax != 0x0) {
+                            eax = eax - ecx;
+                    }
+                    ecx = var_2C;
+                    esp = esp - 0xc;
+                    sub_40d71b(eax, 0x1, ecx);
+                    ebx = ebx + 0x1;
+                    if (ebx >= arg_10) {
+                            break;
+                    }
+                    edi = var_14;
+                    ecx = var_10;
+            }
+    }
+    esi = arg_0;
+    esi[0x6] = 0xf;
+    esi[0x5] = 0x0;
+    esp = esp - 0xc;
+    esi[0x4] = 0x0;
+    sub_401417(&var_28, 0x0, 0xffffffff);
+    if (var_10 >= 0x10) {
+            sub_4c1f5d();
+            esp = (esp - 0x4) + 0x4;
+    }
+    eax = esi;
+    *0x0 = var_C;
+    return eax;
+
+
+ASSEMBLY
+0x475fc0: push 0xffffffff
+0x475fc2: push 0x4d8df8
+0x475fc7: mov eax, dword [fs:0x0]
+0x475fcd: push eax
+0x475fce: mov dword [fs:0x0], esp
+0x475fd5: sub esp, 0x28
+0x475fd8: push ebx
+0x475fd9: push ebp
+0x475fda: push esi
+0x475fdb: push edi
+0x475fdc: xor edi, edi
+0x475fde: mov ecx, 0xf
+0x475fe3: mov dword [esp+0x44+var_2C], edi
+0x475fe7: mov dword [esp+0x44+var_10], ecx
+0x475feb: mov dword [esp+0x44+var_14], edi
+0x475fef: mov byte [esp+0x44+var_24], 0x0
+0x475ff4: mov ebp, dword [esp+0x44+arg_4]
+0x475ff8: mov eax, dword [ebp+0x14]
+0x475ffb: xor ebx, ebx
+0x475ffd: cmp eax, edi
+0x475fff: mov dword [esp+0x44+var_4], edi
+0x476003: jbe loc_4761c2
+0x476009: jmp loc_476013
+0x476013: mov edx, dword [ebp+0x18]
+0x476016: cmp edx, 0x10
+0x476019: lea esi, dword [ebp+4]
+0x47601c: jb loc_476022
+0x47601e: mov eax, dword [esi]
+0x476020: jmp loc_476024
+0x476024: movsx eax, byte [eax+ebx]
+0x476028: add eax, 0xfffffff7
+0x47602b: cmp eax, 0x36
+0x47602e: ja loc_47616f
+0x476034: movzx eax, byte [eax+0x476218]
+0x47603b: jmp dword [switch_table_47620c+eax*4]
+0x47616f: cmp edx, 0x10
+0x476172: jb loc_476176
+0x476174: mov esi, dword [esi]
+0x476181: lea eax, dword [esp+0x44+var_24]
+0x476195: lea ecx, dword [esp+0x44+var_24]
+0x47619d: sub eax, ecx
+0x4761c0: xor edi, edi
+0x4761ea: mov eax, dword [esp+0x44+var_24]
+0x4761ee: push eax
+0x4761ef: call j_sub_4c1f5d
+0x4761f4: add esp, 0x4
+0x4761f7: mov ecx, dword [esp+0x44+var_C]
+0x4761fb: pop edi
+0x4761fc: mov eax, esi
+0x4761fe: pop esi
+0x4761ff: pop ebp
+0x476200: pop ebx
+0x476201: mov dword [fs:0x0], ecx
+0x476208: add esp, 0x34
+0x47620b: ret
+0x47600b: mov edi, dword [esp+0x44+var_14]
+0x47600f: mov ecx, dword [esp+0x44+var_10]
+0x47619f: mov ecx, dword [esp+0x44+var_2C]
+0x476199: test eax, eax
+0x47619b: je loc_47619f
+0x476185: mov dl, byte [esi+ebx]
+0x476188: add eax, edi
+0x47618a: cmp ecx, 0x10
+0x47618d: mov byte [esp+0x44+var_2C], dl
+0x476191: mov ecx, ebp
+0x476193: jae loc_476199
+0x476176: cmp ecx, 0x10
+0x476179: mov ebp, dword [esp+0x44+var_24]
+0x47617d: mov eax, ebp
+0x47617f: jae loc_476185
+0x476042: cmp ecx, 0x10
+0x476045: mov edx, dword [esp+0x44+var_24]
+0x476049: mov eax, edx
+0x47604b: jae loc_476051
+0x47604d: lea eax, dword [esp+0x44+var_24]
+0x47605a: lea ecx, dword [esp+0x44+var_24]
+0x476062: push 0x2b
+0x476064: push 0x1
+0x476066: push eax
+0x476067: lea ecx, dword [esp+0x50+var_28]
+0x47606b: call sub_40d71b
+0x476070: jmp loc_4761b4
+0x4761b4: mov eax, dword [ebp+0x14]
+0x4761b7: inc ebx
+0x4761b8: cmp ebx, eax
+0x4761ba: jb loc_47600b
+0x476075: push 0x2b
+0x476077: sub eax, ecx
+0x476079: push 0x1
+0x47607b: push eax
+0x47607c: lea ecx, dword [esp+0x50+var_28]
+0x476080: call sub_40d71b
+0x476085: jmp loc_4761b4
+0x47605e: test eax, eax
+0x476060: jne loc_476075
+0x476051: add eax, edi
+0x476053: cmp ecx, 0x10
+0x476056: mov ecx, edx
+0x476058: jae loc_47605e
+0x47608a: cmp ecx, 0x10
+0x47608d: mov edx, dword [esp+0x44+var_24]
+0x476091: mov eax, edx
+0x476093: jae loc_476099
+0x476095: lea eax, dword [esp+0x44+var_24]
+0x4760a2: lea ecx, dword [esp+0x44+var_24]
+0x4760aa: sub eax, ecx
+0x4760c0: mov edx, dword [esi]
+0x4760c2: jmp loc_4760c6
+0x4760c6: mov ecx, dword [esp+0x44+var_10]
+0x4760ca: cmp ecx, 0x10
+0x4760cd: mov esi, dword [esp+0x44+var_24]
+0x4760d1: mov eax, esi
+0x4760d3: jae loc_4760d9
+0x4760d5: lea eax, dword [esp+0x44+var_24]
+0x4760f7: lea ecx, dword [esp+0x44+var_24]
+0x4760ff: sub eax, ecx
+0x47611c: mov esi, dword [eax+4]
+0x47611f: add eax, 0x4
+0x476122: jmp loc_476127
+0x476127: mov ecx, dword [esp+0x44+var_10]
+0x47612b: cmp ecx, 0x10
+0x47612e: mov edi, dword [esp+0x44+var_24]
+0x476132: mov eax, edi
+0x476134: jae loc_47613a
+0x476136: lea eax, dword [esp+0x44+var_24]
+0x476159: lea ecx, dword [esp+0x44+var_24]
+0x476161: mov ecx, dword [esp+0x44+var_30]
+0x476165: jmp loc_4761a3
+0x4761a3: push ecx
+0x4761a4: push 0x1
+0x4761a6: lea ecx, dword [esp+0x4c+var_28]
+0x4761aa: push eax
+0x4761ab: call sub_40d71b
+0x4761b0: mov ebp, dword [esp+0x44+arg_4]
+0x476167: sub eax, ecx
+0x476169: mov ecx, dword [esp+0x44+var_30]
+0x47616d: jmp loc_4761a3
+0x47615d: test eax, eax
+0x47615f: jne loc_476167
+0x47613a: xor edx, edx
+0x47613c: mov dl, byte [esi+ebx]
+0x47613f: and edx, 0xf
+0x476142: mov dl, byte [edx+0x4e8bf8]
+0x476148: mov byte [esp+0x44+var_30], dl
+0x47614c: mov edx, dword [esp+0x44+var_14]
+0x476150: add eax, edx
+0x476152: cmp ecx, 0x10
+0x476155: mov ecx, edi
+0x476157: jae loc_47615d
+0x476124: lea esi, dword [eax+4]
+0x476101: mov ecx, dword [esp+0x44+var_34]
+0x476105: push ecx
+0x476106: push 0x1
+0x476108: push eax
+0x476109: lea ecx, dword [esp+0x50+var_28]
+0x47610d: call sub_40d71b
+0x476112: mov eax, dword [esp+0x44+arg_4]
+0x476116: cmp dword [eax+0x18], 0x10
+0x47611a: jb loc_476124
+0x4760fb: test eax, eax
+0x4760fd: je loc_476101
+0x4760d9: movzx edx, byte [edx+ebx]
+0x4760dd: shr edx, 0x4
+0x4760e0: mov dl, byte [edx+0x4e8bf8]
+0x4760e6: mov byte [esp+0x44+var_34], dl
+0x4760ea: mov edx, dword [esp+0x44+var_14]
+0x4760ee: add eax, edx
+0x4760f0: cmp ecx, 0x10
+0x4760f3: mov ecx, esi
+0x4760f5: jae loc_4760fb
+0x4760c4: mov edx, esi
+0x4760ac: push 0x25
+0x4760ae: push 0x1
+0x4760b0: push eax
+0x4760b1: lea ecx, dword [esp+0x50+var_28]
+0x4760b5: call sub_40d71b
+0x4760ba: cmp dword [ebp+0x18], 0x10
+0x4760be: jb loc_4760c4
+0x4760a6: test eax, eax
+0x4760a8: je loc_4760ac
+0x476099: add eax, edi
+0x47609b: cmp ecx, 0x10
+0x47609e: mov ecx, edx
+0x4760a0: jae loc_4760a6
+0x476022: mov eax, esi
+0x4761c2: mov esi, dword [esp+0x44+arg_0]
+0x4761c6: push 0xffffffff
+0x4761c8: push edi
+0x4761c9: lea edx, dword [esp+0x4c+var_28]
+0x4761cd: mov dword [esi+0x18], 0xf
+0x4761d4: mov dword [esi+0x14], edi
+0x4761d7: push edx
+0x4761d8: mov ecx, esi
+0x4761da: mov byte [esi+4], 0x0
+0x4761de: call sub_401417
+0x4761e3: cmp dword [esp+0x44+var_10], 0x10
+0x4761e8: jb loc_4761f7

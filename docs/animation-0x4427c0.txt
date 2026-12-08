@@ -1,0 +1,23 @@
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    esp = (esp - 0x48) + 0x40 - 0x14;
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    esp = (esp - 0x2c) + 0x40 - 0x30;
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    sub_4c17dc();
+    eax = sub_4c17dc();
+    return eax;
+

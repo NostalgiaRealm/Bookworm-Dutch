@@ -1,0 +1,258 @@
+Evidence ev_4d673ff2f06af57234da902cda1731b5779af7f73553de16c59c7714f988915c
+
+    esp = esp - 0x4;
+    decomp_var_4 = esi;
+    esi = ecx;
+    eax = esi[0x1a];
+    eax = eax[0x430];
+    if (eax != 0x0) {
+            if (eax[0x10e] <= 0x0) {
+                    sub_44cb50();
+                    edx = esi[0x1a];
+                    eax = edx[0x430];
+                    if (eax[0xe9] < 0xa) {
+                            if (*(int8_t *)(*(eax[0x56] + 0x60) + 0x19) != 0x0) {
+                                    eax = esi[0x61];
+                                    if (eax == 0x0) {
+                                            ecx = 0x0;
+                                            esp = esp - 0x4;
+                                            decomp_var_8 = ebp;
+                                            do {
+                                                    eax = *(edx[0x430] + ((!ecx & 0x1) * 0x7 + ecx) * 0x4 + 0x78);
+                                                    if (eax != 0x0) {
+                                                            if (eax[0x3a] != 0x3) {
+                                                                    eax = esi[0xc5];
+                                                                    if (eax == 0x0) {
+                                                                            esi[0x60] = 0x1;
+                                                                    }
+                                                            }
+                                                    }
+                                                    ecx = ecx + 0x1;
+                                            } while (ecx < 0x7);
+                                            esp = esp + 0x4;
+                                            asm { fld        qword [esi+0x58] };
+                                            asm { fcomp      qword [qword_4e08c8] };
+                                            asm { fnstsw     ax };
+                                            if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                                    eax = 0x4b;
+                                                    esi[0x19] = 0x4b;
+                                            }
+                                            else {
+                                                    eax = 0x0;
+                                                    esi[0x19] = 0x0;
+                                            }
+                                    }
+                                    else {
+                                            asm { fld        qword [esi+0x58] };
+                                            asm { fcomp      qword [qword_4e08c8] };
+                                            asm { fnstsw     ax };
+                                            if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                                    eax = 0x4b;
+                                                    esi[0x19] = 0x4b;
+                                            }
+                                            else {
+                                                    eax = 0x0;
+                                                    esi[0x19] = 0x0;
+                                            }
+                                    }
+                            }
+                            else {
+                                    ecx = 0x0;
+                                    esp = esp - 0x4;
+                                    decomp_var_8 = ebp;
+                                    do {
+                                            eax = *(edx[0x430] + ((!ecx & 0x1) * 0x7 + ecx) * 0x4 + 0x78);
+                                            if (eax != 0x0) {
+                                                    if (eax[0x3a] != 0x3) {
+                                                            eax = esi[0xc5];
+                                                            if (eax == 0x0) {
+                                                                    esi[0x60] = 0x1;
+                                                            }
+                                                    }
+                                            }
+                                            ecx = ecx + 0x1;
+                                    } while (ecx < 0x7);
+                                    esp = esp + 0x4;
+                                    asm { fld        qword [esi+0x58] };
+                                    asm { fcomp      qword [qword_4e08c8] };
+                                    asm { fnstsw     ax };
+                                    if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                            eax = 0x4b;
+                                            esi[0x19] = 0x4b;
+                                    }
+                                    else {
+                                            eax = 0x0;
+                                            esi[0x19] = 0x0;
+                                    }
+                            }
+                    }
+                    else {
+                            asm { fld        qword [esi+0x58] };
+                            asm { fcomp      qword [qword_4e08c8] };
+                            asm { fnstsw     ax };
+                            if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                    eax = 0x4b;
+                                    esi[0x19] = 0x4b;
+                            }
+                            else {
+                                    eax = 0x0;
+                                    esi[0x19] = 0x0;
+                            }
+                    }
+            }
+    }
+    else {
+            sub_44cb50();
+            edx = esi[0x1a];
+            eax = edx[0x430];
+            if (eax[0xe9] < 0xa) {
+                    if (*(int8_t *)(*(eax[0x56] + 0x60) + 0x19) != 0x0) {
+                            eax = esi[0x61];
+                            if (eax == 0x0) {
+                                    ecx = 0x0;
+                                    esp = esp - 0x4;
+                                    decomp_var_8 = ebp;
+                                    do {
+                                            eax = *(edx[0x430] + ((!ecx & 0x1) * 0x7 + ecx) * 0x4 + 0x78);
+                                            if (eax != 0x0) {
+                                                    if (eax[0x3a] != 0x3) {
+                                                            eax = esi[0xc5];
+                                                            if (eax == 0x0) {
+                                                                    esi[0x60] = 0x1;
+                                                            }
+                                                    }
+                                            }
+                                            ecx = ecx + 0x1;
+                                    } while (ecx < 0x7);
+                                    esp = esp + 0x4;
+                                    asm { fld        qword [esi+0x58] };
+                                    asm { fcomp      qword [qword_4e08c8] };
+                                    asm { fnstsw     ax };
+                                    if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                            eax = 0x4b;
+                                            esi[0x19] = 0x4b;
+                                    }
+                                    else {
+                                            eax = 0x0;
+                                            esi[0x19] = 0x0;
+                                    }
+                            }
+                            else {
+                                    asm { fld        qword [esi+0x58] };
+                                    asm { fcomp      qword [qword_4e08c8] };
+                                    asm { fnstsw     ax };
+                                    if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                            eax = 0x4b;
+                                            esi[0x19] = 0x4b;
+                                    }
+                                    else {
+                                            eax = 0x0;
+                                            esi[0x19] = 0x0;
+                                    }
+                            }
+                    }
+                    else {
+                            ecx = 0x0;
+                            esp = esp - 0x4;
+                            decomp_var_8 = ebp;
+                            do {
+                                    eax = *(edx[0x430] + ((!ecx & 0x1) * 0x7 + ecx) * 0x4 + 0x78);
+                                    if (eax != 0x0) {
+                                            if (eax[0x3a] != 0x3) {
+                                                    eax = esi[0xc5];
+                                                    if (eax == 0x0) {
+                                                            esi[0x60] = 0x1;
+                                                    }
+                                            }
+                                    }
+                                    ecx = ecx + 0x1;
+                            } while (ecx < 0x7);
+                            esp = esp + 0x4;
+                            asm { fld        qword [esi+0x58] };
+                            asm { fcomp      qword [qword_4e08c8] };
+                            asm { fnstsw     ax };
+                            if ((HIBYTE(eax) & 0x41) == 0x0) {
+                                    eax = 0x4b;
+                                    esi[0x19] = 0x4b;
+                            }
+                            else {
+                                    eax = 0x0;
+                                    esi[0x19] = 0x0;
+                            }
+                    }
+            }
+            else {
+                    asm { fld        qword [esi+0x58] };
+                    asm { fcomp      qword [qword_4e08c8] };
+                    asm { fnstsw     ax };
+                    if ((HIBYTE(eax) & 0x41) == 0x0) {
+                            eax = 0x4b;
+                            esi[0x19] = 0x4b;
+                    }
+                    else {
+                            eax = 0x0;
+                            esi[0x19] = 0x0;
+                    }
+            }
+    }
+    return eax;
+
+
+ASSEMBLY
+0x442f80: push esi
+0x442f81: mov esi, ecx
+0x442f83: mov eax, dword [esi+0x68]
+0x442f86: mov eax, dword [eax+0x10c0]
+0x442f8c: test eax, eax
+0x442f8e: je loc_442f9e
+0x442f90: mov ecx, dword [eax+0x438]
+0x442f96: test ecx, ecx
+0x442f98: jg loc_443028
+0x442f9e: mov ecx, esi
+0x442fa0: call sub_44cb50
+0x442fa5: mov edx, dword [esi+0x68]
+0x442fa8: mov eax, dword [edx+0x10c0]
+0x442fae: cmp dword [eax+0x3a4], 0xa
+0x442fb5: jge loc_443009
+0x442fb7: mov ecx, dword [eax+0x158]
+0x442fbd: mov eax, dword [ecx+0x60]
+0x442fc0: mov cl, byte [eax+0x19]
+0x442fc3: test cl, cl
+0x442fc5: je loc_442fce
+0x442fc7: mov al, byte [esi+0x61]
+0x442fca: test al, al
+0x442fcc: jne loc_443009
+0x442fce: xor ecx, ecx
+0x442fd0: push ebp
+0x442feb: cmp dword [eax+0xe8], 0x3
+0x442ff2: je loc_443002
+0x442ff4: mov al, byte [esi+0xc5]
+0x442ffa: test al, al
+0x442ffc: jne loc_443002
+0x442ffe: mov byte [esi+0x60], 0x1
+0x442fd1: mov ebp, dword [edx+0x10c0]
+0x442fd7: mov eax, ecx
+0x442fd9: not eax
+0x442fdb: and eax, 0x1
+0x442fde: imul eax, eax, 0x7
+0x442fe1: add eax, ecx
+0x442fe3: mov eax, dword [ebp+eax*4+0x78]
+0x442fe7: test eax, eax
+0x442fe9: je loc_443002
+0x443008: pop ebp
+0x443019: mov eax, 0x4b
+0x44301e: mov dword [esi+0x64], eax
+0x443021: pop esi
+0x443022: ret
+0x443023: xor eax, eax
+0x443025: mov dword [esi+0x64], eax
+0x443002: inc ecx
+0x443003: cmp ecx, 0x7
+0x443006: jl loc_442fd1
+0x443009: fld qword [esi+0x58]
+0x44300c: fcomp qword [qword_4e08c8]
+0x443012: fnstsw ax
+0x443014: test ah, 0x41
+0x443017: jne loc_443023
+0x443028: pop esi
+0x443029: ret

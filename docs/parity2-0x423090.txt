@@ -1,0 +1,258 @@
+Evidence ev_d0436e4f30982ca6a31801b2689ffa2cb5cb17ac51df532aeac2782cb8158441
+
+    var_C = *0x0;
+    *0x0 = &var_C;
+    esp = esp - 0x50;
+    asm { fild       dword [esp+0x50+arg_0] };
+    esp = esp - 0xc;
+    esi = ecx;
+    asm { fld        st0 };
+    ebx = 0x0;
+    asm { fmul       qword [esi+0x410] };
+    esp = esp - 0x4;
+    eax = sub_4c1828();
+    asm { fmul       qword [qword_4e0a48+72] };
+    ebp = eax;
+    eax = sub_4c1828();
+    if (eax <= 0x258) {
+            if (eax < 0x96) {
+                    arg_0 = 0x96;
+            }
+            else {
+                    if (eax > 0x258) {
+                            arg_0 = 0x258;
+                    }
+                    else {
+                            arg_0 = eax;
+                    }
+            }
+    }
+    else {
+            arg_0 = 0x258;
+    }
+    edi = sub_4bfd25(0x84);
+    esp = (esp - 0x4) + 0x4;
+    var_3C = edi;
+    eax = 0x0;
+    arg_4 = 0x0;
+    if (edi != 0x0) {
+            eax = sub_47a3c0(&var_1C, 0x4e0a88, ebp);
+            esp = (esp - 0xc) + 0xc;
+            arg_4 = 0x1;
+            var_44 = 0x1;
+            if (eax[0x6] >= 0x10) {
+                    ecx = eax[0x1];
+            }
+            else {
+                    ecx = eax + 0x4;
+            }
+            eax = ecx;
+            var_14 = 0xf;
+            var_28 = 0x0;
+            ebp = eax + 0x1;
+            &var_48 = &var_48;
+            do {
+                    edx = *(int8_t *)eax;
+                    eax = eax + 0x1;
+            } while (edx != 0x0);
+            sub_401512(ecx, eax - ebp);
+            edx = esi[0x3];
+            eax = esi[0x17];
+            ebx = 0x3;
+            esp = esp - 0x24;
+            eax = sub_4469d0(eax, eax[0x451], &var_2C, esi[0x2] + arg_1c, edx + arg_20, arg_18, 0x0, var_48, var_44, decomp_var_40, var_3C, 0x3, var_34, decomp_var_30, var_2C, var_28, decomp_var_24, decomp_var_20, var_1C);
+    }
+    arg_18 = eax;
+    arg_20 = eax;
+    if ((ebx & 0x2) != 0x0) {
+            ebx = ebx & 0xfffffffd;
+            if (var_14 >= 0x10) {
+                    sub_4c1f5d();
+                    esp = (esp - 0x4) + 0x4;
+            }
+    }
+    if ((ebx & 0x1) != 0x0) {
+            if (arg_4 >= 0x10) {
+                    sub_4c1f5d();
+                    esp = (esp - 0x4) + 0x4;
+            }
+            arg_0 = 0x0;
+    }
+    eax = sub_44e270(esi[0x107], arg_0, &arg_20);
+    ebx = eax;
+    sub_41f960(0x1);
+    *ebx[0x1] = ebx;
+    esp = esp - 0x14;
+    sub_453bb0(arg_18);
+    eax = var_34;
+    if (eax > esi[0x114]) {
+            esi[0x114] = eax;
+    }
+    bool_6 = eax <= esi[0x115];
+    ecx = esi[0x102];
+    if (!bool_6) {
+            esi[0x115] = eax;
+    }
+    esi[0x102] = ecx + eax;
+    *0x0 = arg_8;
+    return eax;
+
+
+ASSEMBLY
+0x423090: push 0xffffffff
+0x423092: push 0x4d4b0d
+0x423097: mov eax, dword [fs:0x0]
+0x42309d: push eax
+0x42309e: mov dword [fs:0x0], esp
+0x4230a5: sub esp, 0x44
+0x4230a8: fild dword [esp+0x50+arg_0]
+0x4230ac: push ebx
+0x4230ad: push ebp
+0x4230ae: push esi
+0x4230af: mov esi, ecx
+0x4230b1: fld st0
+0x4230b3: xor ebx, ebx
+0x4230b5: mov dword [esp+0x5c+var_50], ebx
+0x4230b9: fmul qword [esi+0x410]
+0x4230bf: push edi
+0x4230c0: call sub_4c1828
+0x4230c5: fmul qword [qword_4e0a48+72]
+0x4230cb: mov ebp, eax
+0x4230cd: mov dword [esp+0x60+var_4C], ebp
+0x4230d1: call sub_4c1828
+0x4230d6: cmp eax, 0x258
+0x4230db: jg loc_4230f5
+0x4230dd: cmp eax, 0x96
+0x4230e2: jge loc_4230ee
+0x4230e4: mov dword [esp+0x60+arg_0], 0x96
+0x4230ec: jmp loc_423103
+0x423103: push 0x84
+0x423108: call sub_4bfd25
+0x42310d: mov edi, eax
+0x42310f: add esp, 0x4
+0x423112: mov dword [esp+0x54+var_3C], edi
+0x423116: xor eax, eax
+0x423118: cmp edi, eax
+0x42311a: mov dword [esp+0x54+arg_4], eax
+0x42311e: je loc_4231c7
+0x423124: push ebp
+0x423125: lea eax, dword [esp+0x58+var_1C]
+0x423129: push 0x4e0a88
+0x42312e: push eax
+0x42312f: call sub_47a3c0
+0x423134: add esp, 0xc
+0x423137: cmp dword [eax+0x18], 0x10
+0x42313b: mov byte [esp+0x54+arg_4], 0x1
+0x423140: mov dword [esp+0x54+var_44], 0x1
+0x423148: jb loc_42314f
+0x42314a: mov ecx, dword [eax+4]
+0x42314d: jmp loc_423152
+0x423152: mov eax, ecx
+0x423154: mov dword [esp+0x48+var_14], 0xf
+0x42315c: mov dword [esp+0x48+var_18], 0x0
+0x423164: mov byte [esp+0x48+var_28], 0x0
+0x423169: lea ebp, dword [eax+1]
+0x42316c: lea esp, dword [esp+0x48+var_48]
+0x423170: mov dl, byte [eax]
+0x423172: inc eax
+0x423173: test dl, dl
+0x423175: jne loc_423170
+0x423177: sub eax, ebp
+0x423179: push eax
+0x42317a: push ecx
+0x42317b: lea ecx, dword [esp+0x50+var_2C]
+0x42317f: call sub_401512
+0x423184: mov ecx, dword [esp+0x48+arg_18]
+0x423188: mov edx, dword [esi+0xc]
+0x42318b: mov ebp, dword [esp+0x48+arg_20]
+0x42318f: mov eax, dword [esi+0x5c]
+0x423192: push 0x0
+0x423194: push ecx
+0x423195: mov ecx, dword [esi+8]
+0x423198: add edx, ebp
+0x42319a: mov ebp, dword [esp+0x50+arg_1C]
+0x42319e: push edx
+0x42319f: add ecx, ebp
+0x4231a1: push ecx
+0x4231a2: mov ecx, dword [eax+0x1144]
+0x4231a8: lea edx, dword [esp+0x58+var_2C]
+0x4231ac: push edx
+0x4231ad: push ecx
+0x4231ae: mov ebx, 0x3
+0x4231b3: push eax
+0x4231b4: mov ecx, edi
+0x4231b6: mov dword [esp+0x64+arg_10], 0x2
+0x4231be: mov dword [esp+0x64+var_38], ebx
+0x4231c2: call sub_4469d0
+0x4231d6: mov eax, dword [esp+0x48+var_14]
+0x4231da: and ebx, 0xfffffffd
+0x4231dd: cmp eax, 0x10
+0x4231e0: jb loc_4231ef
+0x4231e2: mov eax, dword [esp+0x48+var_28]
+0x4231e6: push eax
+0x4231e7: call j_sub_4c1f5d
+0x4231ec: add esp, 0x4
+0x423211: cmp dword [esp+0x48+arg_4], 0x10
+0x423216: jb loc_423225
+0x423218: mov ecx, dword [esp+0x48+var_C]
+0x42321c: push ecx
+0x42321d: call j_sub_4c1f5d
+0x423222: add esp, 0x4
+0x423283: mov dword [esi+0x450], eax
+0x423297: mov dword [esi+0x454], eax
+0x42329d: add ecx, eax
+0x42329f: pop edi
+0x4232a0: mov dword [esi+0x408], ecx
+0x4232a6: mov ecx, dword [esp+0x44+arg_8]
+0x4232aa: pop esi
+0x4232ab: pop ebp
+0x4232ac: pop ebx
+0x4232ad: mov dword [fs:0x0], ecx
+0x4232b4: add esp, 0x50
+0x4232b7: ret 0xc
+0x423289: cmp eax, dword [esi+0x454]
+0x42328f: mov ecx, dword [esi+0x408]
+0x423295: jle loc_42329d
+0x423225: mov dword [esp+0x48+arg_4], 0xf
+0x42322d: mov dword [esp+0x48+arg_0], 0x0
+0x423235: mov byte [esp+0x48+var_C], 0x0
+0x42323a: mov ebp, dword [esi+0x41c]
+0x423240: mov eax, dword [ebp+4]
+0x423243: lea edi, dword [esi+0x418]
+0x423249: lea edx, dword [esp+0x48+arg_20]
+0x42324d: push edx
+0x42324e: push eax
+0x42324f: push ebp
+0x423250: mov ecx, edi
+0x423252: call sub_44e270
+0x423257: push 0x1
+0x423259: mov ecx, edi
+0x42325b: mov ebx, eax
+0x42325d: call sub_41f960
+0x423262: mov edx, dword [esp+0x48+arg_18]
+0x423266: mov dword [ebp+4], ebx
+0x423269: mov ecx, dword [ebx+4]
+0x42326c: mov dword [ecx], ebx
+0x42326e: mov ecx, dword [esi+0x24]
+0x423271: push edx
+0x423272: call sub_453bb0
+0x423277: mov eax, dword [esp+0x48+var_34]
+0x42327b: cmp eax, dword [esi+0x450]
+0x423281: jle loc_423289
+0x4231ef: mov dword [esp+0x48+var_14], 0xf
+0x4231f7: mov dword [esp+0x48+var_18], 0x0
+0x4231ff: mov byte [esp+0x48+var_28], 0x0
+0x423204: test bl, 0x1
+0x423207: mov dword [esp+0x48+arg_10], 0xffffffff
+0x42320f: je loc_42323a
+0x42314f: lea ecx, dword [eax+4]
+0x4231c7: mov dword [esp+0x48+arg_18], eax
+0x4231cb: test bl, 0x2
+0x4231ce: mov edx, eax
+0x4231d0: mov dword [esp+0x48+arg_20], edx
+0x4231d4: je loc_423204
+0x4230ee: cmp eax, 0x258
+0x4230f3: jle loc_4230ff
+0x4230f5: mov dword [esp+0x60+arg_0], 0x258
+0x4230fd: jmp loc_423103
+0x4230ff: mov dword [esp+0x60+arg_0], eax
