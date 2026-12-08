@@ -81,7 +81,7 @@ async function createWindow() {
 }
 
 app.whenReady().then(async () => {
-  protocol.handle('app', async (request) => {
+  const handleAppRequest = async (request) => {
     try {
       if (!isApplicationUrl(request.url)) return new Response('Not found', { status: 404 });
       const pathname = decodeURIComponent(new URL(request.url).pathname);
@@ -107,7 +107,22 @@ app.whenReady().then(async () => {
     } catch {
       return new Response('Not found', { status: 404 });
     }
-  });
+  };
+  if (app.commandLine.hasSwitch('bookworm-wine-protocol')) {
+    // Wine 11.x can stall in Electron's protocol.handle response bridge.
+    // Its file loader handles ASAR, MIME types and byte ranges without that bridge.
+    protocol.registerFileProtocol('app', (request, callback) => {
+      try {
+        if (!isApplicationUrl(request.url) || !['GET', 'HEAD'].includes(request.method)) return callback({ error: -2 });
+        const pathname = decodeURIComponent(new URL(request.url).pathname);
+        const file = path.resolve(appDirectory, `.${pathname === '/' ? '/index.html' : pathname}`);
+        if (!file.startsWith(`${appDirectory}${path.sep}`)) return callback({ error: -2 });
+        callback({ path: file });
+      } catch { callback({ error: -6 }); }
+    });
+  } else {
+    protocol.handle('app', handleAppRequest);
+  }
   ipcMain.handle('bookworm:set-fullscreen', (event, enabled) => {
     if (!trustedSender(event)) throw new Error('Untrusted sender');
     gameWindow.setFullScreen(Boolean(enabled));

@@ -60,7 +60,7 @@ async function exerciseGame(resumeExpected, tutorialOnly = false) {
   await pause(1400); // Let the original tile-drop transition finish before input.
   const start = window.bookworm.getState();
   if (resumeExpected) {
-    check(start.gameId === resumeExpected.gameId, 'Wrong resumed game');
+    check(start.gameId === resumeExpected.gameId, `Wrong resumed game: ${start.gameId}, expected ${resumeExpected.gameId}`);
     check(start.score === resumeExpected.score, 'Resumed score changed');
     check(start.board.map((tile) => tile.letter).join('') === resumeExpected.letters, 'Resumed board changed');
     return { resumed: true, gameId: start.gameId, score: start.score };
@@ -125,14 +125,15 @@ async function exerciseGame(resumeExpected, tutorialOnly = false) {
 }
 
 async function runDiagnostic(window, reportPath) {
-  const report = { status: 'failed', platform: process.platform, electron: process.versions.electron, chromium: process.versions.chrome };
+  const report = { status: 'failed', createdAtUtc: new Date().toISOString(), appVersion: require('electron').app.getVersion(), platform: process.platform, electron: process.versions.electron, chromium: process.versions.chrome };
   const watchdog = setTimeout(async () => {
-    report.error = 'Desktop diagnostic exceeded 60 seconds';
+    report.error = 'Desktop diagnostic exceeded 110 seconds';
     await fs.writeFile(reportPath, JSON.stringify(report, null, 2));
     require('electron').app.exit(1);
-  }, 60000);
+  }, 110000);
   const evaluate = (source) => window.webContents.executeJavaScript(source, true);
   try {
+    report.scriptSources = await evaluate('[...document.scripts].map(s=>s.src).filter(Boolean)');
     report.fullscreenOnStart = window.isFullScreen();
     if (!report.fullscreenOnStart) throw new Error('Desktop did not start fullscreen');
     report.tutorial = await evaluate(`(${exerciseGame.toString()})(null,true)`);
@@ -224,6 +225,8 @@ async function runDiagnostic(window, reportPath) {
     if (action.mode !== 'action' || !action.fireCount || action.elapsedMs < 13350 || action.elapsedMs > 15500 || action.gameOver) throw new Error('Action mode did not ignite its first automatic fire at the native timing');
     report.actionScreenshot = reportPath.replace(/\.json$/i, '') + '-action.png';
     await fs.writeFile(report.actionScreenshot, (await window.webContents.capturePage()).toPNG());
+    report.extended = {};
+    await require('./extended-smoke.cjs').runExtendedDiagnostic(window, reportPath, exerciseGame, report.extended);
     report.status = 'passed';
   } catch (error) {
     report.error = error.stack || String(error);
@@ -237,4 +240,4 @@ async function runDiagnostic(window, reportPath) {
   return report;
 }
 
-module.exports = { runDiagnostic };
+module.exports = { runDiagnostic, exerciseGame };

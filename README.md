@@ -1,10 +1,10 @@
-# Bookworm Dutch 1.0.0 — archived packaged application
+# Bookworm Dutch 1.0.1 — archived packaged application
 
 This tag preserves the application files shipped in the existing
-`Bookworm-Dutch-1.0.0-win-x64.zip`, extracted from `resources/app.asar`.
+`Bookworm-Dutch-1.0.1-win-x64.zip`, extracted from `resources/app.asar`.
 The packaged `dist/`, `electron/` and `package.json` files are unchanged.
-Every one of the 374 files under `dist/` was verified byte-for-byte against
-`Bookworm-Dutch-1.0.0-web.zip` before this snapshot was committed.
+Every one of the 375 files under `dist/` was verified byte-for-byte against
+`Bookworm-Dutch-1.0.1-web.zip` before this snapshot was committed.
 No build was performed to create this tag.
 
 This is a packaged-application snapshot, not the original development checkout.
@@ -21,7 +21,7 @@ binaries are not included in this Git snapshot.
 `SHA256SUMS` records the SHA-256 hashes of all four existing downloads for this
 version. They were checked against the retained release checksum manifest.
 The extracted `app.asar` SHA-256 is
-`805f0620b33e0369f8c9f77b27efcdc76efdbe5a2a4d4b43b86ce659d902fce4`.
+`343f71889a9ffaf3a1891bf5aab3358212a1b398d48f58513e7e65a2abdc307c`.
 
 The original graphics, music, sounds and Dutch dictionary remain in the packaged
 website. Its unchanged asset manifest includes the original local installation
