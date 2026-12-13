@@ -4,14 +4,14 @@ import {SelectionGesture} from './selection.js';
 import {Renderer,tilePosition} from './renderer.js';
 import {PORTRAIT,usePortrait,boardToPortrait,portraitToBoard,fitStage} from './layout.js';
 import {AudioManager} from './audio.js';
-import {loadLibrary,saveLibrary,addProfile,recordScore} from './storage.js';
+import {loadLibrary,saveLibrary,addProfile,removeProfile,recordScore} from './storage.js';
 import {decorateDialog,drawBook} from './dialog-art.js';
-import {serializeBackup,parseBackup,mergeBackup} from './backup.js';
+import {serializeBackup,parseBackup,mergeBackup,readClassicLibrary} from './backup.js';
 import {importNativeSave,exportNativeSave,importNativeRegistry,exportNativeRegistry} from './native-save.js';
 
 const BASE=import.meta.env.BASE_URL;
 const game=document.querySelector('#game'), controls=document.querySelector('#controls'), layer=document.querySelector('#dialog-layer'), announcer=document.querySelector('#announcer');
-const library=loadLibrary(), audio=new AudioManager(library.settings);
+const library=loadLibrary(undefined,readClassicLibrary), audio=new AudioManager(library.settings);
 const surface=document.createElement('canvas');surface.width=1280;surface.height=960;
 const renderer=new Renderer(surface),display=document.querySelector('#screen'),displayContext=display.getContext('2d');
 let portrait=false,stage={width:640,height:480,scale:1},helpTab=-1,tutorialReturn=null,helpWasFirst=false,scoreData=null,animationUntil=0;
@@ -94,17 +94,18 @@ function newProfile(returnTo=()=>{}){dialog('NIEUWE GEBRUIKER',`<p>Voer een naam
 function showProfiles(){
   dialog('WIE BEN JE?',`<div class="profile-list">${library.profiles.map(p=>`<div class="profile-row"><button data-profile="${esc(p.id)}">${esc(p.name)}${p.id===library.active?' ✓':''}</button><button data-delete="${esc(p.id)}" aria-label="Verwijder ${esc(p.name)}">×</button></div>`).join('')}</div><div class="buttons"><button id="new">Nieuwe gebruiker</button><button id="back">Terug</button></div><div class="export-row"><button id="backup">Bewaren / importeren</button></div>`);
   for(const el of layer.querySelectorAll('[data-profile]'))el.onclick=()=>{library.active=el.dataset.profile;saveLibrary(library);closeDialog();syncControls()};
-  for(const el of layer.querySelectorAll('[data-delete]'))el.onclick=()=>{const p=library.profiles.find(p=>p.id===el.dataset.delete);confirm('WIE VERWIJDEREN?',`Wil je '${p.name}' permanent verwijderen? Zijn opgeslagen spellen worden ook verwijderd.`,()=>{library.profiles=library.profiles.filter(q=>q.id!==p.id);if(library.active===p.id)library.active=library.profiles[0]?.id??null;saveLibrary(library);syncControls();library.profiles.length?showProfiles():newProfile()},showProfiles)};
+  for(const el of layer.querySelectorAll('[data-delete]'))el.onclick=()=>{const p=library.profiles.find(p=>p.id===el.dataset.delete);confirm('WIE VERWIJDEREN?',`Wil je '${p.name}' permanent verwijderen? Zijn opgeslagen spellen worden ook verwijderd.`,()=>{removeProfile(library,p.id);saveLibrary(library);syncControls();library.profiles.length?showProfiles():newProfile()},showProfiles)};
   button('new',()=>newProfile());button('back',closeDialog);button('backup',showBackup);
 }
 function download(data,name,type='application/octet-stream'){
   const url=URL.createObjectURL(new Blob([data],{type})),link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
 }
 function showBackup(){
-  persist();const saves=profile()?.saves??{};
-  dialog('BEWAREN / IMPORTEREN',`<p>Neem je spelers, opgeslagen spellen en scores mee naar een ander apparaat.</p><div class="backup-actions"><button id="export-backup">Back-up bewaren</button><button id="import-backup">Bestand importeren</button><button id="export-registry">Spelers en scores (.reg)</button></div><input id="import-file" type="file" accept=".json,.dat,.reg" hidden><p class="small">Importeer een back-up, een origineel classic.dat / action.dat of een registerbestand met spelers en scores.</p>${Object.keys(saves).length?'<p>Voor het oorspronkelijke spel bewaren:</p><div class="backup-actions">'+['classic','action'].filter(mode=>saves[mode]).map(mode=>`<button id="native-${mode}">${mode==='classic'?'Klassiek':'Actie'} (.dat)</button>`).join('')+'</div>':''}<div class="buttons"><button id="back">TERUG</button></div>`);
+  persist();const saves=profile()?.saves??{},classic=readClassicLibrary();
+  dialog('BEWAREN / IMPORTEREN',`<p>Neem je spelers, opgeslagen spellen en scores mee naar een ander apparaat.</p><div class="backup-actions"><button id="export-backup">Back-up bewaren</button><button id="import-backup">Bestand importeren</button>${classic?'<button id="import-classic">Uit Classic importeren</button>':''}<button id="export-registry">Spelers en scores (.reg)</button></div><input id="import-file" type="file" accept=".json,.dat,.reg" hidden><p class="small">Importeer een back-up, een origineel classic.dat / action.dat of een registerbestand met spelers en scores.</p>${Object.keys(saves).length?'<p>Voor het oorspronkelijke spel bewaren:</p><div class="backup-actions">'+['classic','action'].filter(mode=>saves[mode]).map(mode=>`<button id="native-${mode}">${mode==='classic'?'Klassiek':'Actie'} (.dat)</button>`).join('')+'</div>':''}<div class="buttons"><button id="back">TERUG</button></div>`);
   button('export-backup',()=>download(serializeBackup(library),'Bookworm-back-up.json','application/json'));
   button('export-registry',()=>{try{download(exportNativeRegistry(library),'Bookworm-spelers.reg')}catch(error){toast(error.message)}});
+  button('import-classic',()=>previewImport(classic));
   button('import-backup',()=>layer.querySelector('#import-file').click());
   layer.querySelector('#import-file').onchange=async event=>{const file=event.target.files?.[0];if(!file)return;try{
     if(file.size>10*1024*1024)throw new Error('Dit bestand is te groot. Kies een Bookworm-bestand van maximaal 10 MB.');

@@ -21,7 +21,21 @@ function checkedWord(value){
 export function parseBackup(text,dictionary){
   let data;try{data=JSON.parse(text)}catch{fail()}
   if(data?.format!=='bookworm-dutch-backup'||data.version!==1||data.library?.version!==1)fail();
-  const source=data.library;
+  return validateLibrary(data.library,dictionary);
+}
+
+// The archived JavaScript site stores a library directly, without a backup
+// envelope. Validation restores both modes without doing any word lookups.
+export function readClassicLibrary(storage){
+  try{
+    const source=JSON.parse((storage??localStorage).getItem('bookworm-nl-classic-v1'));
+    if(source?.version!==1)return null;
+    const library=validateLibrary(source,[]);
+    return library.profiles.length||library.scores.length?library:null;
+  }catch{return null}
+}
+
+function validateLibrary(source,dictionary){
   if(!Array.isArray(source.profiles)||source.profiles.length>100||!Array.isArray(source.scores)||source.scores.length>10000)fail();
   const ids=new Set();
   const profiles=source.profiles.map(p=>{

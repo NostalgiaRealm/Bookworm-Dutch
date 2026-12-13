@@ -18,6 +18,12 @@ Click or tap adjacent tiles, then press **VOER IN**, Enter, or the last selected
 
 The original illustrated tutorial appears for new players and at new games until its “Laat dit scherm niet meer zien” option is selected. It remains accessible through **OPTIES → Hulp**.
 
+### Continuing an older game
+
+The original 1.0.1 site and the recompiled game use the same saves. Open the game in the same browser profile and choose your player and mode. Desktop upgrades also reuse their existing saves.
+
+The [separate JavaScript site](https://games.nostalgiarealm.com/bookwormdutch/classic/) keeps its own progress. On the [live recompiled site](https://games.nostalgiarealm.com/bookwormdutch/), an empty library automatically takes a copy of the Classic site's players, saved boards, scores and settings. If you already play both versions, select your player name, **Bewaren / importeren → Uit Classic importeren**, then check the preview and choose **Importeren**. This adds player copies and preserves your current games. Later progress stays separate. The direct Classic import is a website update after the 2.0.0 downloads.
+
 Choose your player name on the menu, then **Bewaren / importeren** to export or import a portable backup. Imports add new player copies and preserve existing saves. The same screen imports the original `classic.dat` / `action.dat` files and Wine or Windows `.reg` profiles/high scores, and exports `.dat` / `.reg` files for the original game. Files are downloaded separately; the port never writes into the original installation. See [native save compatibility](docs/native-save-format.md) for format details and the original format's unsaved random-state limitations.
 
 ## Development and builds

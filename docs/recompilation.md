@@ -31,7 +31,7 @@ The input comes from the owner's reconstructed Dutch runtime image, SHA-256 `e16
 
 ## Verification on December 13, 2026
 
-The website and all 2.0.0 packages contain `index-BUqlNKIx.js` and `bookworm-w4crro4b.wasm`. The Wasm SHA-256 was `625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669`. Regenerating from the verified full image and from a clean source copy produced identical bytes.
+The initial 2.0.0 website and release packages contained `index-BUqlNKIx.js` and `bookworm-w4crro4b.wasm`. The Wasm SHA-256 was `625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669`. Regenerating from the verified full image and from a clean source copy produced identical bytes.
 
 | Check | Result |
 | --- | --- |
@@ -48,6 +48,12 @@ The [2.0.0 checksum manifest](validation-2.0.0/SHA256SUMS) covers the four downl
 Both Linux builds and the Windows package under [Wine 11.15](windows-validation.md) passed gameplay, fullscreen, tutorial, save, backup and high-score checks. The Windows build was tested with the Wine compatibility switches. Native Windows and physical iOS remain unverified.
 
 The [live game](https://games.nostalgiarealm.com/bookwormdutch/) kept its previous origin and path. Both HTML URLs matched the package with the configured nginx social tags, and every asset matched over HTTPS. Chromium loaded the Wasm module and resumed a 1.0.1 Classic save with the same game ID, all 52 letters and 240 points. Submitting another word raised the score to 480. A fresh profile showed the tutorial, scored a word and displayed all 52 tiles in portrait mode.
+
+### Save transfer after the 2.0.0 release
+
+An upgrade from the archived JavaScript 1.0.1 site or Linux desktop app retained both modes, player data, scores and game IDs. Both modes resumed and scored additional words. These upgrades use the original storage key.
+
+The [Classic site](https://games.nostalgiarealm.com/bookwormdutch/classic/) has a separate library. The updated website validates it with the same checks as a portable backup. An empty recompiled library takes a copy, and a populated one offers **Bewaren / importeren → Uit Classic importeren**. Cancelling leaves the current player intact. Confirming creates separate player copies. See [transfer tests](../tests/classic-import.test.js). The archived downloads are unchanged.
 
 ## Recompilation coverage and limits
 
