@@ -1,12 +1,12 @@
 # Bookworm Deluxe — Nederlands
 
-Version 2.0.0 runs the Dutch game's original x86 gameplay code as statically recompiled WebAssembly on websites, Windows and Linux. A JavaScript host handles the canvas, mobile layout, audio, profiles and platform integration. See [what is recompiled](docs/recompilation.md) and [the verification boundaries](docs/parity.md).
+Version 2.0.1 runs the Dutch game's original x86 gameplay code as statically recompiled WebAssembly on websites, Windows and Linux. A JavaScript host handles the canvas, mobile layout, audio, profiles and platform integration. See [what is recompiled](docs/recompilation.md) and [the verification boundaries](docs/parity.md).
 
 The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
 
 ## Play
 
-[Play Bookworm Dutch 2.0.0 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.0.0) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.0.0). All four [release packages](docs/validation-2.0.0/SHA256SUMS) include the recompiled gameplay, original B tile icon and updated mouse and touch controls. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
+[Play Bookworm Dutch 2.0.1 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.0.1) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.0.1). All four [release packages](docs/validation-2.0.1/SHA256SUMS) include the recompiled gameplay, original B tile icon and updated mouse and touch controls. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
 
 - Linux: download the AppImage or extract the Linux archive, then launch it. `./play.sh` also finds local builds in `release/`.
 - Windows: extract the Windows ZIP and run `Bookworm Dutch.exe`. Keep the extracted files together.
@@ -22,13 +22,13 @@ The original illustrated tutorial appears for new players and at new games until
 
 The original 1.0.1 site and the recompiled game use the same saves. Open the game in the same browser profile and choose your player and mode. Desktop upgrades also reuse their existing saves.
 
-The [separate JavaScript site](https://games.nostalgiarealm.com/bookwormdutch/classic/) keeps its own progress. On the [live recompiled site](https://games.nostalgiarealm.com/bookwormdutch/), an empty library automatically takes a copy of the Classic site's players, saved boards, scores and settings. If you already play both versions, select your player name, **Bewaren / importeren → Uit Classic importeren**, then check the preview and choose **Importeren**. This adds player copies and preserves your current games. Later progress stays separate. The direct Classic import is a website update after the 2.0.0 downloads.
+The [separate JavaScript site](https://games.nostalgiarealm.com/bookwormdutch/classic/) keeps its own progress. On the [live recompiled site](https://games.nostalgiarealm.com/bookwormdutch/), an empty library automatically takes a copy of the Classic site's players, saved boards, scores and settings. If you already play both versions, select your player name, **Bewaren / importeren → Uit Classic importeren**, then check the preview and choose **Importeren**. This adds player copies and preserves your current games. Later progress stays separate. Version 2.0.1 includes this transfer in the downloadable web build. Both sites must use the same browser profile and origin. Use a portable backup for a different site, computer or desktop app.
 
 Choose your player name on the menu, then **Bewaren / importeren** to export or import a portable backup. Imports add new player copies and preserve existing saves. The same screen imports the original `classic.dat` / `action.dat` files and Wine or Windows `.reg` profiles/high scores, and exports `.dat` / `.reg` files for the original game. Files are downloaded separately; the port never writes into the original installation. See [native save compatibility](docs/native-save-format.md) for format details and the original format's unsaved random-state limitations.
 
 ## Development and builds
 
-In a 2.0.0 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
+In a 2.0.1 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
 
 ```sh
 npm ci

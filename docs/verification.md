@@ -1,6 +1,6 @@
 # Verification records
 
-See [2.0.0 production and package checks](recompilation.md#verification-on-december-13-2026) for the recompiled release. The following record and [1.0.1 checksums](validation-1.0.1/SHA256SUMS) cover the earlier JavaScript release.
+See [2.0.1 save transfer and package checks](validation-2.0.1/README.md) for the latest release and [2.0.0 production and package checks](recompilation.md#verification-on-december-13-2026) for the initial recompiled release. The following record and [1.0.1 checksums](validation-1.0.1/SHA256SUMS) cover the earlier JavaScript release.
 
 ## 14 October 2026
 

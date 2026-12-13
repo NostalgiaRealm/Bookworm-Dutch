@@ -1,4 +1,4 @@
-# Bookworm Dutch 2.0.0
+# Bookworm Dutch 2.0.1
 
 Version 1 implemented the rules in JavaScript. Version 2 uses static recompilation for gameplay. The build translates the supplied Dutch x86 instructions into WebAssembly. Both the website and Electron load this module before starting the game. There is no JavaScript rules fallback.
 
@@ -49,11 +49,11 @@ Both Linux builds and the Windows package under [Wine 11.15](windows-validation.
 
 The [live game](https://games.nostalgiarealm.com/bookwormdutch/) kept its previous origin and path. Both HTML URLs matched the package with the configured nginx social tags, and every asset matched over HTTPS. Chromium loaded the Wasm module and resumed a 1.0.1 Classic save with the same game ID, all 52 letters and 240 points. Submitting another word raised the score to 480. A fresh profile showed the tutorial, scored a word and displayed all 52 tiles in portrait mode.
 
-### Save transfer after the 2.0.0 release
+### Version 2.0.1 save transfer
 
 An upgrade from the archived JavaScript 1.0.1 site or Linux desktop app retained both modes, player data, scores and game IDs. Both modes resumed and scored additional words. These upgrades use the original storage key.
 
-The [Classic site](https://games.nostalgiarealm.com/bookwormdutch/classic/) has a separate library. The updated website validates it with the same checks as a portable backup. An empty recompiled library takes a copy, and a populated one offers **Bewaren / importeren → Uit Classic importeren**. Cancelling leaves the current player intact. Confirming creates separate player copies. See [transfer tests](../tests/classic-import.test.js). The archived downloads are unchanged.
+The [Classic site](https://games.nostalgiarealm.com/bookwormdutch/classic/) has a separate library. The updated website validates it with the same checks as a portable backup. An empty recompiled library takes a copy, and a populated one offers **Bewaren / importeren → Uit Classic importeren**. Cancelling leaves the current player intact. Confirming creates separate player copies. See [transfer tests](../tests/classic-import.test.js). The [2.0.1 packages](validation-2.0.1/README.md) include this change. The original 2.0.0 downloads remain available.
 
 ## Recompilation coverage and limits
 

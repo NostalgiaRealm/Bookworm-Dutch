@@ -1,5 +1,9 @@
 # Windows validation
 
+## Version 2.0.1
+
+The extracted Windows x64 ZIP passed the [2.0.1 release checks](validation-2.0.1/README.md) under Wine 11.15 using the switches below. Native Windows remains untested.
+
 ## Version 2.0.0
 
 The Windows x64 ZIP passed CRC checks and matched the 72 files in the tested unpacked build. The game launched fullscreen in an isolated Wine 11.15 prefix with the compatibility switches below. The diagnostic passed Classic and Action gameplay, tutorial preferences, all four local score tables, pause, backup and restore, native file interchange, level completion and game over. It round-tripped the 20,695-byte native save exactly. The local report is `desktop-smoke-windows-wine2-release.json`. Native Windows remains untested.

@@ -1,4 +1,4 @@
-# Source parity for version 2.0.0
+# Source parity for version 2.0.1
 
 See [recompiled routines and host responsibilities](recompilation.md). Earlier platform and package reports refer to the version they tested.
 
@@ -15,7 +15,7 @@ This port targets the activated Dutch edition supplied by the owner. The owner e
 | Animation | Recovered Lex sequences/springs/arbitration, feeding/drop physics, native fire-sheet crops and overlay periods, gem glow, scramble/superbonus spin, bonus-panel slides/arrows/glow, burn delays/particles, floating-text fade and staged game-over flash. See [animation evidence](animation-evidence.md). |
 | Mobile | Tap/drag selection, portrait board/tutorial/summary controls, landscape original composition, state-preserving rotation and safe-area handling. Actual Android emulator Chrome and WebKitGTK runtime checks passed, in addition to Electron viewport checks. |
 | Selection | Translated native pointer handlers for inclusive backtracking, click branch repair, deferred tail-click submission, final release hit testing, outside-release clearing, and original invalid-selection sound behavior. See [input evidence](selection-evidence.md). |
-| Desktop/web | The 2.0.0 website, Linux AppImage, unpacked Linux build and Windows build under Wine 11.15 passed gameplay checks. The ZIP and tar contents matched their corresponding build directories. See [release validation](recompilation.md#verification-on-december-13-2026). |
+| Desktop/web | The 2.0.1 website, Linux AppImage, unpacked Linux build and Windows build under Wine 11.15 passed gameplay checks. The ZIP and tar contents matched their corresponding build directories. See [release validation](validation-2.0.1/README.md). |
 
 Remaining boundaries are explicit rather than silently approximated:
 
