@@ -13,7 +13,7 @@ import { BookwormEngine, LETTER_VALUES } from '../src/engine.js';
 const project = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const directory = await mkdtemp(path.join(tmpdir(), 'bookworm-pointer-'));
-const reportPath = path.join(project, 'docs', 'pointer-validation.json');
+const reportPath = process.env.BOOKWORM_POINTER_REPORT || path.join(project, 'docs', 'pointer-validation.json');
 const dictionary = JSON.parse(await readFile(path.join(project, 'public/assets/data/dictionary.json'), 'utf8'));
 assert.ok(dictionary.words.some(w => w.toUpperCase() === 'HET'));
 assert.ok(!dictionary.words.some(w => w.toUpperCase() === 'XXX'));

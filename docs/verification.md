@@ -1,4 +1,8 @@
-# Verification record — 14 October 2026
+# Verification records
+
+See [2.0.0 production and package checks](recompilation.md#verification-on-december-13-2026) for the recompiled release. The following record and [1.0.1 checksums](validation-1.0.1/SHA256SUMS) cover the earlier JavaScript release.
+
+## 14 October 2026
 
 ## Rules, native files and persistence
 

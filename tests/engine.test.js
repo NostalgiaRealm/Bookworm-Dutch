@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {native} from '../src/recomp.js';
 import { BookwormEngine, position, indexAt, neighbors, adjacent, scoreWord, thresholdForLevel, rankIndex, LETTER_VALUES } from '../src/engine.js';
 const dictionary = JSON.parse(fs.readFileSync(new URL('../public/assets/data/dictionary.json', import.meta.url)));
 const tile=(letter,type='normal')=>({letter,type});
@@ -121,6 +122,8 @@ test('serialized state keeps deterministic subsequent gameplay and rejects malfo
   const a=new BookwormEngine({dictionary,seed:42});boardFor(a,'HET');
   const b=new BookwormEngine({dictionary,state:a.serialize()});
   assert.deepEqual(a.submit(),b.submit());assert.deepEqual(a.serialize(),b.serialize());
+  const zero=a.serialize();zero.randomState.words.fill(0);
+  assert.throws(()=>new BookwormEngine({dictionary,state:zero}),/Ongeldig opgeslagen spel/);
   const invalid=a.serialize();invalid.board.pop();assert.throws(()=>new BookwormEngine({dictionary,state:invalid}));
   assert.equal(thresholdForLevel(43),4800000);
 });
@@ -151,11 +154,11 @@ test('action time handling is independent of the render tick size',()=>{
 
 test('action ignition is marked before collapse and follows the original tile',()=>{
   const e=new BookwormEngine({dictionary,mode:'action',seed:125});
-  e.state.board.forEach(t=>{t.type='normal';t.heat=0;});
+  e.state.board.forEach(t=>{t.letter='A';t.type='normal';t.heat=0;});
   e.state.board[1].type='fire';
   const markedId=e.state.board[0].id;
-  const originalRandom=e.randomInt.bind(e);let first=true;
-  e.randomInt=limit=>{if(first){first=false;return 0;}return originalRandom(limit);};
+  // Original MT seed18 first result1687915254 % (7*6285)=3084, column0.
+  e.state.randomState=native.seed(18);
   e.tick(10000);
   assert.equal(e.state.pendingFire.tileId,markedId);
   assert.equal(e.state.board[1].id,markedId);
@@ -166,10 +169,12 @@ test('native action retry retains its weighted remainder when a reward is drawn'
   const e=new BookwormEngine({mode:'action',seed:126});
   e.state.board.forEach(t=>{t.letter='A';t.type='normal';});
   e.state.board[indexAt(1,0)].type='gold';
-  e.randomInt=()=>6286; // A weight6285: first draw lands in column one.
-  e._markActionFire();assert.equal(e.state.pendingFire.tileId,e.state.board[0].id);
+  // Original MT seed5 first result530851887 % (7*6285)=8217, column1.
+  e.state.randomState=native.seed(5);
+  e.state.actionClock=9990;e.tick(10);assert.equal(e.state.pendingFire.tileId,e.state.board[0].id);
   e.state.pendingFire=null;e.state.board[0].type='gold';
-  e._markActionFire();assert.equal(e.state.pendingFire,null);
+  e.state.randomState=native.seed(5);
+  e.state.actionClock=9990;e.tick(10);assert.equal(e.state.pendingFire,null);
 });
 
 test('elapsed time stops on the losing action pulse for every tick size',()=>{
@@ -201,15 +206,15 @@ test('native level transitions advance once per word and restart the action cycl
 
 test('the first refill after advancing a level suppresses the buffer fire',()=>{
   const e=new BookwormEngine({dictionary,seed:130});
-  boardFor(e,'HET');e.state.level=2;e.state.fireBuffer=-4;e.state.lastRefillLevel=1;
+  boardFor(e,'HET',[0,7,15]);e.state.level=2;e.state.fireBuffer=-4;e.state.lastRefillLevel=1;
   assert.equal(e.submit().fireAdded,0);assert.equal(e.state.lastRefillLevel,2);
-  boardFor(e,'HET');assert.equal(e.submit().fireAdded,1);
+  boardFor(e,'HET',[0,7,15]);assert.equal(e.submit().fireAdded,1);
 });
 
 test('a reward resets native burn resistance until the next refill primes it',()=>{
-  const e=new BookwormEngine({dictionary,mode:'action',seed:131});boardFor(e,'BOEKEN');
+  const e=new BookwormEngine({dictionary,mode:'action',seed:108});boardFor(e,'BOEKEN');
   const target=indexAt(6,1);e.state.board[indexAt(6,0)].type='fire';
-  const protectedId=e.state.board[target].id;e._pick=()=>target;
+  const protectedId=e.state.board[target].id;// Seed 108 selects this cell in native 425480.
   assert.equal(e.submit().reward,'gold');assert.equal(e.state.board[target].resistancePending,true);
   e.tick(10000);assert.equal(e.state.board[target].heat,0);assert.equal(e.state.board[target].resistancePending,false);
   e.tick(20000);assert.equal(e.state.board.find(t=>t.id===protectedId).heat,2);

@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 node_modules/
+.venv/
 dist/
 release/
 *.log

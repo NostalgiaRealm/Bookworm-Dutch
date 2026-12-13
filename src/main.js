@@ -90,7 +90,7 @@ function dialog(title,html,{wide=false,onClose=null}={}){
 function closeDialog(){const m=modal;if(m?.book)renderer.setLexTarget(60,210);modal=null;layer.replaceChildren();controls.inert=false;m?.previousFocus?.focus();lastTime=performance.now();m?.onClose?.()}
 function button(id,handler){layer.querySelector('#'+id)?.addEventListener('click',()=>{audio.effect('buttonclick');handler()})}
 function confirm(title,text,yes,no=closeDialog,yesLabel='JA',noLabel='NEE'){dialog(title,`<p>${esc(text).replaceAll('\n','<br>')}</p><div class="buttons"><button id="yes">${esc(yesLabel)}</button><button id="no">${esc(noLabel)}</button></div>`);button('yes',yes);button('no',no)}
-function newProfile(returnTo=()=>{}){dialog('NIEUWE GEBRUIKER',`<p>Voer een naam in om je highscores en lopende spellen te bewaren.</p><form id="profile-form"><label for="player-name">Voer uw naam in:</label><input id="player-name" type="text" maxlength="24" autocomplete="off" required><div class="error" id="name-error" role="alert"></div><div class="buttons"><button type="submit">OK</button>${library.profiles.length?'<button type="button" id="cancel">Annuleer</button>':''}</div></form>`);layer.querySelector('form').onsubmit=e=>{e.preventDefault();try{addProfile(library,layer.querySelector('input').value);saveLibrary(library);closeDialog();syncControls();audio.effect('lex_welcome');returnTo()}catch(error){layer.querySelector('#name-error').textContent=error.message}};button('cancel',showProfiles)}
+function newProfile(returnTo=()=>{}){dialog('NIEUWE GEBRUIKER',`<p>Voer een naam in om je highscores en lopende spellen te bewaren.</p><form id="profile-form"><label for="player-name">Voer uw naam in:</label><input id="player-name" type="text" spellcheck="false" autocorrect="off" autocapitalize="off" maxlength="24" autocomplete="off" required><div class="error" id="name-error" role="alert"></div><div class="buttons"><button type="submit">OK</button>${library.profiles.length?'<button type="button" id="cancel">Annuleer</button>':''}</div></form>`);layer.querySelector('form').onsubmit=e=>{e.preventDefault();try{addProfile(library,layer.querySelector('input').value);saveLibrary(library);closeDialog();syncControls();audio.effect('lex_welcome');returnTo()}catch(error){layer.querySelector('#name-error').textContent=error.message}};button('cancel',showProfiles)}
 function showProfiles(){
   dialog('WIE BEN JE?',`<div class="profile-list">${library.profiles.map(p=>`<div class="profile-row"><button data-profile="${esc(p.id)}">${esc(p.name)}${p.id===library.active?' ✓':''}</button><button data-delete="${esc(p.id)}" aria-label="Verwijder ${esc(p.name)}">×</button></div>`).join('')}</div><div class="buttons"><button id="new">Nieuwe gebruiker</button><button id="back">Terug</button></div><div class="export-row"><button id="backup">Bewaren / importeren</button></div>`);
   for(const el of layer.querySelectorAll('[data-profile]'))el.onclick=()=>{library.active=el.dataset.profile;saveLibrary(library);closeDialog();syncControls()};
@@ -127,7 +127,7 @@ function showBackup(){
   button('back',showProfiles);
 }
 function previewImport(incoming,{native=false,warnings=[]}={}){
-  dialog('IMPORTEREN',`${native?'<label for="import-name">Naam van de speler</label><input id="import-name" type="text" maxlength="24" value="'+esc(incoming.profiles[0].name)+'">':''}<div class="backup-summary">${incoming.profiles.map(p=>`<p><strong>${esc(p.name)}</strong>${Object.entries(p.saves??{}).map(([mode,s])=>`<br>${mode==='classic'?'Klassiek':'Actie'}: ${format(s.score)} punten, level ${s.level}`).join('')}</p>`).join('')}<p>${incoming.scores?.length??0} high scores</p></div><p class="small">Spelers worden als nieuwe kopieën toegevoegd. Bestaande spellen blijven bewaard.</p>${warnings.map(w=>`<p class="small">${esc(w)}</p>`).join('')}<label class="check small"><input id="import-settings" type="checkbox">Instellingen overnemen</label><div class="buttons"><button id="import-confirm">IMPORTEREN</button><button id="back">ANNULEER</button></div>`);
+  dialog('IMPORTEREN',`${native?'<label for="import-name">Naam van de speler</label><input id="import-name" type="text" spellcheck="false" autocorrect="off" autocapitalize="off" maxlength="24" value="'+esc(incoming.profiles[0].name)+'">':''}<div class="backup-summary">${incoming.profiles.map(p=>`<p><strong>${esc(p.name)}</strong>${Object.entries(p.saves??{}).map(([mode,s])=>`<br>${mode==='classic'?'Klassiek':'Actie'}: ${format(s.score)} punten, level ${s.level}`).join('')}</p>`).join('')}<p>${incoming.scores?.length??0} high scores</p></div><p class="small">Spelers worden als nieuwe kopieën toegevoegd. Bestaande spellen blijven bewaard.</p>${warnings.map(w=>`<p class="small">${esc(w)}</p>`).join('')}<label class="check small"><input id="import-settings" type="checkbox">Instellingen overnemen</label><div class="buttons"><button id="import-confirm">IMPORTEREN</button><button id="back">ANNULEER</button></div>`);
   button('import-confirm',()=>{
     if(native){const name=layer.querySelector('#import-name').value.trim();if(!name){layer.querySelector('#import-name').focus();return}incoming.profiles[0].name=name}
     const applySettings=layer.querySelector('#import-settings').checked,merged=structuredClone(library),result=mergeBackup(merged,incoming,{settings:applySettings});if(!saveLibrary(merged)){toast('Er is niet genoeg opslagruimte om dit bestand te importeren. Je bestaande gegevens zijn behouden.');return}Object.assign(library.settings,merged.settings);merged.settings=library.settings;Object.assign(library,merged);audio.update();game.classList.toggle('custom-cursor',library.settings.cursor);if(applySettings)fullscreen(library.settings.fullscreen);closeDialog();syncControls();toast(`${result.profiles} speler(s) en ${result.scores} scores geïmporteerd.`);
@@ -142,14 +142,17 @@ function startGame(mode,resume){
   else{voice(pendingStartVoice);pendingStartVoice=null}
 }
 function canSelect(){return !modal&&engine&&!engine.state.gameOver&&gameTime>=animationUntil&&!pendingLevel;}
-function updateSelection(change,{sound=true}={}){
+function selectionSound(slot){
+  if(slot===13)audio.effect('nextselect');
+  if(slot===15)audio.effect('bonuscomplete');
+}
+function updateSelection(change){
   const before=engine.state.selected.join(',');change();
   if(engine.state.selected.join(',')===before)return;
   const preview=engine.preview();
-  if(sound&&engine.state.selected.length)audio.effect(preview.valid&&engine.state.selected.some(n=>['green','gold','sapphire','diamond'].includes(engine.state.board[n].type))?'bonuscomplete':'nextselect');
   syncTiles();announce(preview.word+(preview.valid?`, ${preview.score} punten`:''));
 }
-function select(i){if(canSelect())updateSelection(()=>engine.select(i));}
+function select(i){if(canSelect())updateSelection(()=>engine.select(i,{onSound:selectionSound}));}
 function afterChange(result){
   const events=result.events??[],animation=(result.removed?.length||events.some(event=>event.type!=='countdown'))?animateBoard(result.removed??[],events):null;syncTiles();persist();
   for(const event of events){if(event.type==='burn')queueSounds([{name:'tileburn',volume:.5,delay:200}]);if(event.type==='fire')audio.effect('flametile',.6);if(event.type==='countdown'){renderer.showCountdown?.(event.seconds);audio.effect('warning');announce(`Vuur alarm! Nog ${event.seconds} seconden.`)}}
@@ -226,14 +229,14 @@ function tileAt(event){const p=point(event);if(!engine)return -1;return engine.s
 function beginPointer(event,pointerId,clickCount=1){
   if(event.button!==0||event.isPrimary===false||screen!=='board'||!canSelect()||drag)return;
   lastInputPoint=point(event);const index=tileAt(event);if(index<0)return;event.preventDefault();
-  drag=new SelectionGesture(engine);drag.pointerId=pointerId;
+  drag=new SelectionGesture(engine,selectionSound);drag.pointerId=pointerId;
   updateSelection(()=>drag.begin(index,clickCount));game.setPointerCapture(pointerId);
 }
 // MouseEvent.detail carries the OS click count; PointerEvent.detail does not.
 let mousePointerId=null;
 game.addEventListener('pointerdown',event=>{
   if(event.button===2&&screen==='board'&&canSelect()){
-    cancelDrag();updateSelection(()=>engine.clearSelection(),{sound:false});return;
+    cancelDrag();updateSelection(()=>engine.clearSelection());return;
   }
   if(event.pointerType==='mouse')mousePointerId=event.pointerId;
   else beginPointer(event,event.pointerId);

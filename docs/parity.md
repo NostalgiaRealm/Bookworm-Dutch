@@ -1,4 +1,6 @@
-# Source parity since release 1.0.1
+# Source parity for version 2.0.0
+
+See [recompiled routines and host responsibilities](recompilation.md). Earlier platform and package reports refer to the version they tested.
 
 This port targets the activated Dutch edition supplied by the owner. The owner explicitly excluded the defunct online score service. Registration/trial restrictions and obsolete update services are outside this activated-game port. No percentage is assigned without an exhaustive synchronized replay.
 
@@ -12,8 +14,8 @@ This port targets the activated Dutch edition supplied by the owner. The owner e
 | Audio | Original selection and bonus-word sound mapping, notes/chomps/falls/flames, reward voices, module music and danger/game-over tracks. Ogg plus MP3 compatibility fallback. Queued gameplay sounds follow the paused visual clock; UI sounds remain responsive. |
 | Animation | Recovered Lex sequences/springs/arbitration, feeding/drop physics, native fire-sheet crops and overlay periods, gem glow, scramble/superbonus spin, bonus-panel slides/arrows/glow, burn delays/particles, floating-text fade and staged game-over flash. See [animation evidence](animation-evidence.md). |
 | Mobile | Tap/drag selection, portrait board/tutorial/summary controls, landscape original composition, state-preserving rotation and safe-area handling. Actual Android emulator Chrome and WebKitGTK runtime checks passed, in addition to Electron viewport checks. |
-| Selection | REA-derived inclusive backtracking, click branch repair, deferred tail-click submission, final release hit testing, outside-release clearing, and original invalid-selection sound behavior. See [input evidence](selection-evidence.md). |
-| Desktop/web | Static web distribution, Linux AppImage/tar and Windows ZIP. Native Linux and Windows executable under Wine tested. Native Windows hardware remains unavailable. |
+| Selection | Translated native pointer handlers for inclusive backtracking, click branch repair, deferred tail-click submission, final release hit testing, outside-release clearing, and original invalid-selection sound behavior. See [input evidence](selection-evidence.md). |
+| Desktop/web | The 2.0.0 website, Linux AppImage, unpacked Linux build and Windows build under Wine 11.15 passed gameplay checks. The ZIP and tar contents matched their corresponding build directories. See [release validation](recompilation.md#verification-on-december-13-2026). |
 
 Remaining boundaries are explicit rather than silently approximated:
 

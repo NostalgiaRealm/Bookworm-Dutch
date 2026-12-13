@@ -1,10 +1,12 @@
 # Bookworm Deluxe — Nederlands
 
-A local JavaScript/Canvas port of the supplied Dutch Bookworm Deluxe installation. It runs as a static website and as a bundled Windows or Linux desktop game. Original graphics, bitmap fonts, Dutch vocabulary, music and sound effects are imported from the installation specified by the project owner, who states they have written permission to create this port.
+Version 2.0.0 runs the Dutch game's original x86 gameplay code as statically recompiled WebAssembly on websites, Windows and Linux. A JavaScript host handles the canvas, mobile layout, audio, profiles and platform integration. See [what is recompiled](docs/recompilation.md) and [the verification boundaries](docs/parity.md).
+
+The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
 
 ## Play
 
-Download versioned desktop and website packages from [GitHub Releases](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases) or [GitLab Releases](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases). The 1.0.1 packages predate the B tile icon and the mouse and touch selection fixes; run or build the source below for those updates.
+[Play Bookworm Dutch 2.0.0 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.0.0) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.0.0). All four [release packages](docs/validation-2.0.0/SHA256SUMS) include the recompiled gameplay, original B tile icon and updated mouse and touch controls. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
 
 - Linux: download the AppImage or extract the Linux archive, then launch it. `./play.sh` also finds local builds in `release/`.
 - Windows: extract the Windows ZIP and run `Bookworm Dutch.exe`. Keep the extracted files together.
@@ -20,7 +22,7 @@ Choose your player name on the menu, then **Bewaren / importeren** to export or 
 
 ## Development and builds
 
-The source is hosted on [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch) and [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch). Clone either repository or extract its source archive, then run these commands from the project folder. Use Node.js 22.12 or later and npm.
+In a 2.0.0 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
 
 ```sh
 npm ci
@@ -28,15 +30,15 @@ npm test
 npm run dev
 ```
 
-The source includes the game runtime assets in `public/assets/`: graphics, bitmap fonts, Dutch dictionary and text, music, and sound effects. No separate asset extraction, Wine setup, or original installation is needed to run it. `npm run dist:all` builds the website ZIP, Linux AppImage and tar archive, and Windows ZIP. See [build instructions](docs/builds.md) for individual commands and desktop diagnostics.
+The source includes the game runtime assets in `public/assets/`: graphics, bitmap fonts, Dutch dictionary and text, music, and sound effects. No separate asset extraction, Wine setup, or original installation is needed to run it. Production builds recompile the game first and require Python 3 with Capstone 5.0.7. Install it with `python3 -m pip install -r tools/recomp/requirements.txt` inside a virtual environment. `npm run dist:all` builds the website ZIP, Linux AppImage and tar archive, and Windows ZIP. See [build instructions](docs/builds.md) for individual commands and desktop diagnostics.
 
 Private raw REA snapshots, the reconstructed native DLL, and workstation captures remain local and are excluded from the public source and game packages. The public technical notes describe the recovered behavior; these private research files are not build or runtime dependencies.
 
 ## Implementation and verification
 
-Both gameplay modes use the original 52-cell board, 176,221-word Dutch dictionary, Qu behavior, letter frequencies/values, score formula, rewards, bonuses, level thresholds, fire resistance, scramble rules and Action timing reconstructed from the installed game with REA. The high-score screen uses the original artwork and four tables. Original selection and feeding sounds are wired to their recovered native events. The renderer uses recovered Lex sequences and tile animation behavior.
+Both gameplay modes use the original 52-cell board, 176,221-word Dutch dictionary, Qu behavior, letter frequencies/values, score formula, rewards, bonuses, level thresholds, fire resistance, scramble rules and Action timing traced with REA and Ghidra. The translated gameplay functions execute on every playthrough. The high-score screen uses the original artwork and four tables. Original selection and feeding sounds are wired to their recovered native events. The renderer uses recovered Lex sequences and tile animation behavior.
 
-Engine, animation and persistence tests cover numerical rules, timing, save/resume and byte-for-byte native save round trips. Runtime diagnostics exercise valid words, original media, reload persistence, fullscreen, tutorial, scores, mobile controls, backups and summary screens. Public notes and selected validation reports are in `docs/`; screenshots and workstation-specific reports remain local. Native Linux, Android Chrome in an emulator, WebKitGTK and the Windows executable under Wine are exercised. A native Windows machine and physical iOS device are not available; see [Windows validation](docs/windows-validation.md).
+Engine, animation and persistence tests cover numerical rules, timing, save/resume and byte-for-byte native save round trips. Runtime diagnostics exercise valid words, original media, reload persistence, fullscreen, tutorial, scores, mobile controls, backups and summary screens. Public notes and selected validation reports are in `docs/`; screenshots and workstation-specific reports remain local. Earlier releases were also tested under Wine. See [version 2 checks](docs/recompilation.md) for the current scope. A native Windows machine and physical iOS device are not available; see [Windows validation](docs/windows-validation.md).
 
 The defunct online score service is deliberately excluded at the owner's request. All four high-score tables work locally. Remaining verification boundaries are documented in [parity notes](docs/parity.md), [rules evidence](docs/rules-evidence.md), and [UI/sound evidence](docs/ui-parity.md). The port is substantially reconstructed from native code, but it is not claimed to be a verified 100% equivalent replacement: every rare animation and native random sequence has not been replayed in lockstep with the original.
 

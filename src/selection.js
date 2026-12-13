@@ -1,34 +1,32 @@
 import {position} from './engine.js';
+import {nativePointerEvent} from './native-input.js';
 
-// Native board handlers: down 423520, drag 423750, up 429970.
-// DOM pointer ownership/capture stays in main.js; this models one gesture.
+// DOM capture stays in main.js. The original Board handlers mutate selection
+// and request submission; the browser controller owns the resulting animation.
 export class SelectionGesture {
-  constructor(engine){this.engine=engine;this.active=false;this.mode='select';}
+  constructor(engine,onSound){this.engine=engine;this.onSound=onSound;this.active=false;this.nativeMode=0;}
+  dispatch(phase,index,clickCount=1){
+    const result=nativePointerEvent(this.engine.state,phase,index,{
+      mode:this.nativeMode,clickCount,dictionary:this.engine.dictionary,
+    });
+    this.nativeMode=result.mode;
+    if(this.onSound)result.sounds.forEach(this.onSound);
+    return result;
+  }
   begin(index,clickCount=1){
     if(!position(index))return false;
-    this.active=true;this.mode='select';
-    const selected=this.engine.state.selected;
-    if(selected.length>1&&(clickCount>1||index===selected.at(-1)))this.mode='submit';
-    else if(clickCount>1&&selected.length)this.engine.clearSelection();
-    else this.engine.select(index);
+    this.active=true;this.nativeMode=this.engine.state.selected.length?1:0;
+    this.dispatch('down',index,clickCount);
     return true;
   }
-  move(index){
-    const selected=this.engine.state.selected;
-    if(!this.active||!position(index)||!selected.length||index===selected.at(-1))return;
-    // Native arms release even if this tile cannot extend the path.
-    this.mode='drag';
-    this.engine.select(index,{drag:true});
-  }
+  move(index){if(this.active)this.dispatch('drag',index);}
   end(index){
     if(!this.active)return 'none';
-    // The native message loop delivers the release coordinates as a final drag.
-    this.move(index);
-    this.active=false;
-    if(!position(index)){this.engine.clearSelection();return 'clear';}
-    if(this.mode==='select'||!this.engine.state.selected.length)return 'none';
+    const result=this.dispatch('up',index);this.active=false;
+    if(!position(index))return 'clear';
+    if(!result.submitRequested)return 'none';
     if(this.engine.preview().valid)return 'submit';
-    return this.mode==='submit'?'reject':'none';
+    return result.submissionMode===3?'reject':'none';
   }
   cancel(){this.active=false;}
 }

@@ -1,5 +1,7 @@
 # Native mouse selection audit
 
+Version 2.0 executes the original handlers and receives their sound IDs in [native-input.js](../src/native-input.js). See the [recompilation guide](recompilation.md). The following notes describe the earlier analysis that informed this integration.
+
 Native-code audit on 2026-10-14; documentation and source tests checked again on 2026-12-04. Target: `Bookworm.runtime.dll`, SHA-256
 `e16a28bf0ea5543e774ed8343e1999dd2d8d0bd9a107f79ddb0de5cff7afdf27`.
 The target was reconstructed from the isolated Wine process's decrypted image; REA classifies it as shipped-artifact evidence. The audit is static analysis, not a recorded native input replay. The resulting source changes are in `src/engine.js`, `src/selection.js` and `src/main.js`. The archived version 1.0.1 build report predates these changes; the pointer validation below exercised Vite source, not rebuilt distribution packages.

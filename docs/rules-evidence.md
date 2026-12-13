@@ -1,5 +1,10 @@
 # Dutch rules reconstruction and engine API
 
+## Version 2.0 execution checks
+
+The [recompilation guide](recompilation.md) describes the translated gameplay paths. Native initial dealing runs bottom first in each column, with random draws for vertical offsets and gaps. In refill, the comparison at `425010` uses the column's **initial** vacancy row. A requested fire can be placed in a column with a single vacancy. With several vacancies there, that column is skipped for fire placement even when the new tile loop reaches the top. The buffer may still replenish. With seed 2 and the first two cells removed from column zero, original x86 and Wasm both draw J at -98 and T at -234, with no new fire and the RNG cursor advancing from 112 to 125. This refines the earlier reconstruction below.
+
+
 The engine in `src/engine.js` implements the Dutch installation's gameplay rules, supported by the sources below. This is an evidence ledger, not a declaration of complete binary equivalence. Automated engine tests verify the port's behavior; they do not substitute for full original-versus-port gameplay replay.
 
 ## Source identity and method

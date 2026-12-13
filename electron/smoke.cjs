@@ -57,7 +57,10 @@ async function exerciseGame(resumeExpected, tutorialOnly = false) {
   }
   await wait(() => window.bookworm.getScreen() === 'board', 'classic board');
   await closeHints();
-  await pause(1400); // Let the original tile-drop transition finish before input.
+  // The initial drop follows the game clock. Slow renderers can advance it
+  // less than 1400 ms in 1400 ms of wall time while loading the dictionary.
+  const enteredAt = window.bookworm.getState().elapsedMs;
+  await wait(() => window.bookworm.getState().elapsedMs - enteredAt >= 1400, 'initial tile drop');
   const start = window.bookworm.getState();
   if (resumeExpected) {
     check(start.gameId === resumeExpected.gameId, `Wrong resumed game: ${start.gameId}, expected ${resumeExpected.gameId}`);

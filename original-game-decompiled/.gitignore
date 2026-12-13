@@ -1,0 +1,8 @@
+# Keep only repeatable tooling and explanatory documents in source control.
+/*
+!/.gitignore
+!/README.md
+!/scripts/
+!/docs/
+/scripts/__pycache__/
+/scripts/*.pyc

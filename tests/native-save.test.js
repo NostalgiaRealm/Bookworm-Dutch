@@ -1,7 +1,8 @@
+import {refillBoard} from '../src/native-board.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {BookwormEngine,indexAt} from '../src/engine.js';
+import {BookwormEngine,indexAt,createRandomState} from '../src/engine.js';
 import {importNativeSave,exportNativeSave,importNativeRegistry,exportNativeRegistry} from '../src/native-save.js';
 const fixture=readFileSync(new URL('./fixtures/native-classic-v3.dat',import.meta.url));
 test('original native v3 fixture imports all52 cells and round trips byte-for-byte',()=>{
@@ -65,8 +66,10 @@ test('native longest word keeps first equal length word and tracks cleared tile 
  assert.equal(e.state.longestWord.word,'EEN');assert.equal(e.state.bestWord.word,'KAS');assert.equal(e.state.stats.tiles,6);assert.equal(e.state.stats.goldCleared,1);assert.equal(e.state.stats.sapphireCleared,1);
 });
 test('native bonus selection consumes rejected full-list draws and has a finite bound',()=>{
- const e=new BookwormEngine({dictionary:[],bonusWords:['BOEK','EEN','KAS'],seed:1});e.state.bonusWord='EEN';const draws=[0,1,2];let calls=0;e.randomInt=limit=>{assert.equal(limit,3);return draws[calls++]};e._chooseBonus();assert.equal(e.state.bonusWord,'KAS');assert.equal(calls,3);
- const small=new BookwormEngine({dictionary:[],bonusWords:['TE'],seed:1});let attempts=0;small.randomInt=()=>{attempts++;return 0};small._chooseBonus();assert.equal(attempts,1);assert.equal(small.state.bonusWord,'');
+ // Native MT seed14 yields indices0,1,2 modulo3. Reject the wrong length,
+ // reject the previous bonus, then accept KAS; all three draws must be consumed.
+ const e=new BookwormEngine({dictionary:[],bonusWords:['BOEK','EEN','KAS'],seed:1});e.state.bonusWord='EEN';e.state.randomState=createRandomState(14);e._chooseBonus();assert.equal(e.state.bonusWord,'KAS');assert.equal(e.state.randomState.index,3);
+ const small=new BookwormEngine({dictionary:[],bonusWords:['TE'],seed:1});small.state.randomState=createRandomState(14);small._chooseBonus();assert.equal(small.state.randomState.index,1);assert.equal(small.state.bonusWord,'');
 });
 test('Wine str(7) score lists keep decimal digits immediately after NUL escapes',()=>{
  const r=importNativeRegistry(String.raw`WINE REGISTRY Version 2
@@ -74,9 +77,14 @@ test('Wine str(7) score lists keep decimal digits immediately after NUL escapes'
 "Classic"=str(7):"Speler\01234\0\0"
 `);assert.equal(r.scores[0].name,'Speler');assert.equal(r.scores[0].score,1234);
 });
-test('refill consumes native column/gap draws, generates bottom first and rerolls fire letters',()=>{
- const e=new BookwormEngine({seed:2}),removed=new Set([e.state.board[0].id,e.state.board[1].id]);let calls=[];e.randomInt=limit=>{calls.push(limit);return limit===20?1:0};let letters=['A','B','C'];e._letter=()=>letters.shift();e._collapse(removed,1);
- assert.equal(e.state.board[1].letter,'A');assert.equal(e.state.board[0].letter,'C');assert.equal(e.state.board[0].type,'fire');assert.equal(e.state.board[1].spawnY,-64);assert.equal(e.state.board[0].spawnY,-121);assert.deepEqual(calls,[64,20,80,80,64,64,64,64,64,64]);
+test('two vacancies in one column use native bottom-first gaps without spawning a fire',()=>{
+ const e=new BookwormEngine({seed:2}),s=e.state;
+ s.fireBuffer=-1;
+ const start=s.randomState.index;
+ const result=refillBoard(e,new Set([s.board[0].id,s.board[1].id]));
+ // Independent x86 execution of 424e30, comparison at 425010 uses the initial vacancy row.
+ assert.deepEqual(s.board.slice(0,2).map(t=>[t.letter,t.type,t.spawnY]),[['T','normal',-234],['J','normal',-98]]);
+ assert.equal(result.fireAdded,0);assert.equal(s.fireBuffer,4.25);assert.equal(s.randomState.index-start,13);
 });
 test('the first bonus appears after a word in level two',()=>{
  const e=new BookwormEngine({dictionary:['EEN'],bonusWords:['HET'],seed:4});const word=()=>{[...'EEN'].forEach((letter,i)=>Object.assign(e.state.board[i],{letter,type:'normal'}));e.selectPath([0,1,2]);e.submit()};e.state.score=2990;word();assert.equal(e.state.level,2);assert.equal(e.state.bonusWord,'');word();assert.equal(e.state.bonusWord,'HET');

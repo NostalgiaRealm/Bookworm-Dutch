@@ -1,5 +1,7 @@
 # UI and sound reconstruction evidence
 
+Version 2 receives selection sample IDs from the translated original widget callbacks. The JavaScript audio host plays slot 13 as `nextselect` and slot 15 as `bonuscomplete`. The [input checks](../tests/native-input.test.js) exercise the ordinary, fire and reward cases. The platform adaptations below remain in the host.
+
 The source is the Dutch installed game identified in `rules-evidence.md`. REA inspected `Bookworm.runtime.dll`, reconstructed from the isolated Wine process's already decrypted image. This is static analysis of runtime-derived code, supported by original screenshots, not a claim that all presentation behavior has been dynamically replayed.
 
 REA snapshots: `ui-sound-analysis.rea.json` (reusable analysis) and `ui-sound-evidence.rea.json` (40 recorded observations). The renderer and animation ledger provide the later animation investigation separately.
