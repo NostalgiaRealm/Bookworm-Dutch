@@ -1,5 +1,7 @@
 # Bookworm Deluxe — Nederlands
 
+**Full functional parity testing against the original has not been run.** Neither the recompiled game nor the separate JavaScript site is 100% checked. Earlier checks covered parts of the game only. See [the limits of those checks](docs/parity.md).
+
 Version 2.0.1 runs the Dutch game's original x86 gameplay code as statically recompiled WebAssembly on websites, Windows and Linux. A JavaScript host handles the canvas, mobile layout, audio, profiles and platform integration. See [what is recompiled](docs/recompilation.md) and [the verification boundaries](docs/parity.md).
 
 The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
