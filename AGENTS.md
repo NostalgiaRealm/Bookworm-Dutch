@@ -2,6 +2,14 @@
 
 This is the Dutch Classic and Action word game for the browser and Electron on Windows and Linux. Version 2.0.1 runs statically recompiled Dutch x86 gameplay in WebAssembly. JavaScript hosts the platform UI, game clock, persistence and animation. Read [the recompilation guide](docs/recompilation.md) before changing any native boundary. The canvas renderer uses imported original artwork and fonts, and word lookup uses the Dutch dictionary shipped with the project. Local profiles hold progress and four high-score tables. The online score service was intentionally excluded.
 
+## Public source builds and independent hosting
+
+For each release, verify a fresh clone of the public GitHub tag can build a playable browser export and personal Windows, Linux and macOS packages using its documented public inputs. Keep the GitLab mirror equivalent. Include the required runtime assets, dependency locks, packaging configuration and restoration steps. Check large inputs by hash. Document any missing public inputs or unverified platforms. Keep personal packaging independent of maintainer credentials, signing and upload steps.
+
+Document how to serve the complete browser export on a separate website. Record the output directory, base path and required MIME types, HTTPS, ranges, headers and cache settings. Test the export from a separate origin with a clean profile through a real gameplay action with sound and save/reopen where supported. Verify the same files are served without depending on the maintainer’s site or original CD. Link the build commands, hosting steps and evidence from README.md and the release notes.
+
+Record the recompiled edition and the archived Classic website separately. Preserve the Classic build input and document the exact published source tag or archive that supplies it. [Shared porting rule](/home/rick/Documents/Work/Ports/preferences/source-builds-and-self-hosting.md)
+
 ## Standing rules for port changes
 
 Fix every bug you find in the port, including defects inherited from the original game. Correct behavior takes priority over reproducing a native bug. Cover visual glitches, audio, video and synchronization problems, input, gameplay, saves, crashes, deadlocks and softlocks. Preserve intended mechanics and keep the original files unchanged.
