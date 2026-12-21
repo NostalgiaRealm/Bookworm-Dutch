@@ -1,6 +1,6 @@
 # Verification records
 
-The [2.1.1 release checks](validation-2.1.1/README.md) cover the restored button sound, both web editions, desktop packages and updates from 2.1.0.
+The [2.1.1 release checks](validation-2.1.1/README.md) cover the restored button sound, both web editions, desktop packages and updates from 2.1.0. The [publication report](validation-2.1.1/publication.md) records all 14 public download checks and independent builds from both tagged repositories.
 
 The [2.1.0 verification report](validation-2.1.0/README.md) covers gameplay, save safety, browser upgrades, Android and desktop tests. The [publication report](validation-2.1.0/publication.md) records independent builds from both public repositories, release download checks and the website deployment.
 

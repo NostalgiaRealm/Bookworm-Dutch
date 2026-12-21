@@ -1,6 +1,6 @@
 # Bookworm Dutch 2.1.1 verification
 
-This release restores the short click on a valid **Voer in** press in both games. [Release notes](notes.md) · [Checksums](SHA256SUMS) · [Build guide](../builds.md) · [Hosting guide](../hosting.md)
+This release restores the short click on a valid **Voer in** press in both games. [Release notes](notes.md) · [Publication and independent builds](publication.md) · [Checksums](SHA256SUMS) · [Build guide](../builds.md) · [Hosting guide](../hosting.md)
 
 ## Sound
 
