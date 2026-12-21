@@ -37,3 +37,7 @@ Each newly built web ZIP was extracted and served over a separate local HTTPS or
 | GitHub | Classic site | ENE, 120 | NEE, 240 |
 | GitLab | Recompiled | ARE, 150 | IAT, 300 |
 | GitLab | Classic site | OEI, 120 | ENE, 240 |
+
+## Native save downloads
+
+[Eight additional checks](../native-reader-210.md#browser-downloads-after-a-move) exercised Classic and Action modes in each edition on both the extracted ZIP and the public site. Every unchanged download matched its edited input. After submitting HET, all eight downloads restored 5,020 points and the expected 52 tiles in the original Dutch x86 reader. These tests cover the browser controls and native deserialization. The original Windows installation was unavailable for a menu replay.

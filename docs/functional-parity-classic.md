@@ -6,6 +6,10 @@ This report covers `/bookwormdutch/classic/`. The site runs the [preserved JavaS
 
 The [final browser runs](validation-2.1.0/final-browser.json) reached level-up and a natural loss at 7,860 points with a new Classic player. QUILT, SKIEN and MATRIXEN were among the scored words. Qu, bonuses, gem use, fire, shuffle, score entry, retry and Action were exercised. An additional word after a browser restart brought the replacement board to 270 points. Chromium's highest sampled JS heap was 56.6 MiB. The shorter touch run reached 240 on its resumed board. Firefox, WebKit and the /classic/ route at a separate HTTPS root also passed. See the [phone results](validation-2.1.0/android.md) for the emulator run and the landscape rendering change.
 
+## Native save transfers
+
+The [native file checks](native-reader-210.md#browser-downloads-after-a-move) passed in both modes on the packaged and public Classic site. The edited saves survived an unchanged download, resumed after reload and scored 810 points for HET. The Dutch x86 reader restored both changed boards from the new downloads. The original Windows menus remain unverified.
+
 ## Player checks on the first 2.1.0 candidate
 
 The [input driver](../scripts/play-player.mjs) searched a copy of the board for words and played through the controls. It could start new games through the menu to find Qu. The game used its own boards and clock throughout. The [browser results](validation-2.1.0/browser.json) include four Classic runs, each with a fresh profile and a browser restart.

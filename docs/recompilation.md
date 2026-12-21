@@ -45,7 +45,7 @@ The initial 2.0.0 website and release packages contained `index-BUqlNKIx.js` and
 
 The [2.0.0 checksum manifest](validation-2.0.0/SHA256SUMS) covers the four downloads. The web ZIP matched all 377 files in `dist/`. The Windows ZIP and Linux tar archive each matched all 72 files in the respective unpacked build. Both ZIPs passed CRC checks. The AppImage and both unpacked desktop builds contained identical `app.asar` archives. Every bundled file from `dist/` and `electron/` matched the local build.
 
-Both Linux builds and the Windows package under [Wine 11.15](windows-validation.md) passed gameplay, fullscreen, tutorial, save, backup and high-score checks. The Windows build was tested with the Wine compatibility switches. Native Windows and physical iOS remain unverified.
+Both Linux builds and the Windows package under [Wine 11.15](windows-validation.md) passed gameplay, fullscreen, tutorial, save, backup and high-score checks. The Windows build was tested with the Wine compatibility switches. The 2.0.0 checks did not cover native Windows or physical iOS. The [2.1.0 checks](validation-2.1.0/desktop.md#native-windows-and-macos-results) later covered native Windows and both Mac architectures.
 
 The [live game](https://games.nostalgiarealm.com/bookwormdutch/) kept its previous origin and path. Both HTML URLs matched the package with the configured nginx social tags, and every asset matched over HTTPS. Chromium loaded the Wasm module and resumed a 1.0.1 Classic save with the same game ID, all 52 letters and 240 points. Submitting another word raised the score to 480. A fresh profile showed the tutorial, scored a word and displayed all 52 tiles in portrait mode.
 

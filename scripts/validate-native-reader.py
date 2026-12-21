@@ -4,6 +4,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import struct
+import sys
+from tempfile import TemporaryDirectory
 import subprocess
 
 from capstone import Cs, CS_ARCH_X86, CS_MODE_32
@@ -55,7 +57,7 @@ def checked(path, expected):
     return data
 
 
-def run(image, payload, mode):
+def run(image, payload, mode, played=None):
     cpu = Uc(UC_ARCH_X86, UC_MODE_32)
     rw = UC_PROT_READ | UC_PROT_WRITE
     cpu.mem_map(0, 0x1000, rw)  # MSVC exception-list head at fs:[0].
@@ -189,7 +191,29 @@ def run(image, payload, mode):
                selected=word(board + 0x218), bonus=word(board + 0x2fc),
                best=word(total + 0x38), longest=word(total + 0x58),
                actionTicks=get(board + 0x3a8))
-    if mode == 'fixture':
+    if played is not None:
+        # Compare actual x86 objects with the browser's saved state, independently
+        # of the port's .dat importer. The native format stores whole seconds.
+        require(played['mode'] == mode, 'Saved mode mismatch')
+        require(cpu.mem_read(rng, 2496) == struct.pack('<624I', *played['randomState']['words']),
+                'RNG words differ from browser save')
+        level_seconds = int(played['levelElapsedMs'] // 1000)
+        expected = dict(mode=int(mode == 'action'), score=played['score'], level=played['level'],
+                        elapsed=int((played['elapsedMs'] - played['levelElapsedMs']) // 1000) + level_seconds,
+                        levelTime=level_seconds, selected='', bonus=played['bonusWord'],
+                        best=played['bestWord']['word'], longest=played['longestWord']['word'],
+                        actionTicks=1000 - int(played['actionClock'] // 10))
+        require(got == expected, f'Played state mismatch {got} vs {expected}')
+        require(not path and not played['selected'] and played['score'] > 4210, 'Word not submitted')
+        require(get(total + 0xc) == played['stats']['words'] == 10, 'Word counter mismatch')
+        types = ['normal', 'green', 'gold', 'fire', 'sapphire', 'diamond']
+        require(len(played['board']) == len(tiles) == 52, 'Unexpected board length')
+        for (x, y), address in tiles.items():
+            pos = (0, 7, 15, 22, 30, 37, 45)[x] + y - (1 if x % 2 == 0 else 0)
+            tile = played['board'][pos]
+            require(get(address + 0xe8) == types.index(tile['type']), f'Type differs at {pos}')
+            require(cpu.mem_read(address + 0xa4, 1)[0] == ord(tile['letter']), f'Letter differs at {pos}')
+    elif mode == 'fixture':
         reference = dict(mode=0, score=0, level=1, elapsed=6, levelTime=6, selected='KEDE',
                          bonus='', best='', longest='', actionTicks=1000)
         require(got == reference and len(path) == 4, f'Fixture mismatch {got}')
@@ -214,6 +238,20 @@ if __name__ == '__main__':
     pe = pefile.PE(data=checked(IMAGE, IMAGE_HASH), fast_load=True)
     image = pe.get_memory_mapped_image()
     print(json.dumps(run(image, checked(FIXTURE, FIXTURE_HASH), 'fixture')))
-    for mode in ('classic', 'action'):
-        edited = subprocess.check_output(['node', '--input-type=module', '-e', EDIT, mode], cwd=ROOT)
-        print(json.dumps(run(image, edited, mode)))
+    with TemporaryDirectory(prefix='bookworm-native-') as name:
+        work = Path(name)
+        for mode in ('classic', 'action'):
+            edited = subprocess.check_output(['node', '--input-type=module', '-e', EDIT, mode], cwd=ROOT)
+            print(json.dumps(run(image, edited, mode)), flush=True)
+            (work / f'{mode}.dat').write_bytes(edited)
+        if len(sys.argv) > 1:
+            if len(sys.argv) != 2:
+                raise SystemExit('Pass an extracted website directory or --live')
+            site = '--live' if sys.argv[1] == '--live' else str(Path(sys.argv[1]).resolve(strict=True))
+            subprocess.run(['node', 'scripts/check-native-download.mjs', name, site], cwd=ROOT, check=True)
+            for edition in ('recomp', 'classic'):
+                for mode in ('classic', 'action'):
+                    key = f'{edition}-{mode}'
+                    played = json.loads((work / f'{key}.json').read_text())
+                    payload = (work / f'played-{key}.dat').read_bytes()
+                    print(json.dumps(dict(edition=edition, **run(image, payload, mode, played))))
