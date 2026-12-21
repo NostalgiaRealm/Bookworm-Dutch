@@ -2,13 +2,15 @@
 
 Tested on 21 December 2026. The release includes the Dutch recompiled game and the earlier JavaScript game at a separate web address. Classic mode refers to turn-based play in either game.
 
+The [publication report](publication.md) links both releases and records the independent builds from GitHub and GitLab, checks of all 14 downloads and the website deployment.
+
 ## Results and scope
 
 - The [recompiled edition](../functional-parity.md) and [Classic website](../functional-parity-classic.md) each reached level-up, a natural loss and high-score entry, followed by a new game and relaunch. Other modes and settings had shorter tests. Rare ranks and every random draw were outside the test.
 - [Final browser checks](final-browser.json) and the [earlier baseline and regression checks](browser.json) record input, playable audio, scores, resumes, sampled heap and request limits. Chromium, Firefox and WebKit used isolated profiles. The separate [Android report](android.md) covers Chrome on an emulator. These results cannot establish physical iOS or Safari performance.
 - [Staging](staging.json) records browser and HTTPS server responses for the old and new games. Each edition had a clean launch, a returning player and an old tab left running. The check compared the loaded script body with its SHA-256 on disk. It required another scored word in **each** mode after reopening both saved boards. It also checked automatic and explicit Classic import in a separate profile.
-- [Desktop checks](desktop.md) cover Linux and Windows under Wine, including visible startup and offline save restoration. The macOS downloads have ad-hoc signatures. They are not notarized or signed with a Developer ID.
-- [The native reader check](../native-reader-210.md) executed original Dutch x86 instructions on two edited exports. The original installed game was unavailable for a menu-level replay.
+- [Desktop checks](desktop.md) covered offline startup and save restoration on Linux and Windows under Wine. [Native runners](desktop.md#native-windows-and-macos-results) on Windows, Intel Mac and Apple silicon also verified fullscreen, scoring and a second word after restart. The macOS downloads have ad hoc signatures and lack Apple notarization and Developer ID signing.
+- [The native reader check](../native-reader-210.md) ran the original Dutch x86 save reader on the original fixture, two edited saves and eight downloads after gameplay on the packaged and live websites. The original installation was unavailable for a menu replay.
 - The [archive hashes](SHA256SUMS) identify the six downloadable packages. The [build guide](../builds.md) includes setup, browser builds, desktop packaging and checks. The [hosting guide](../hosting.md) describes the two web routes and rollback.
 
 ## Previous versions and hosting
