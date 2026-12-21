@@ -1,0 +1,197 @@
+{
+  "zip": [
+    {
+      "classic": false,
+      "touch": false,
+      "word": "GAY",
+      "score": 390,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "up2",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": false,
+      "touch": true,
+      "word": "OFF",
+      "score": 300,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": false,
+      "word": "ACH",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": true,
+      "word": "CEL",
+      "score": 300,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    }
+  ],
+  "live": [
+    {
+      "classic": false,
+      "touch": false,
+      "word": "TUL",
+      "score": 300,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": false,
+      "touch": true,
+      "word": "ACH",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": false,
+      "word": "CRU",
+      "score": 360,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": true,
+      "word": "WET",
+      "score": 270,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    }
+  ]
+}

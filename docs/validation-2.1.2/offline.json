@@ -1,0 +1,194 @@
+[
+  {
+    "archive": "Bookworm-Dutch-2.1.2-linux-x64.tar.gz",
+    "version": "2.1.2",
+    "sha256": "35d762d0913834b9308246773c64a62abb85c435c6cec46ac137c9013f2aaa64",
+    "startedUtc": "2026-12-21T13:37:50.198082+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "command": [
+      "<temporary>/bookworm-dutch"
+    ],
+    "interfaces": [
+      "lo"
+    ],
+    "fresh": {
+      "titleMatches": 2,
+      "boardDelta": 15.116,
+      "selectionDelta": 67.474,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2208.8,
+      "status": "passed"
+    },
+    "restart": {
+      "titleMatches": 2,
+      "boardDelta": 15.116,
+      "selectionDelta": 67.474,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1562.1,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.2-linux-x86_64.AppImage",
+    "version": "2.1.2",
+    "sha256": "1813665b053e0631d970f6ea9f36f01bc8f79fc87d2b9796d2acf6c73272db4d",
+    "startedUtc": "2026-12-21T13:38:17.067290+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "command": [
+      "<temporary>/Bookworm-Dutch-2.1.2-linux-x86_64.AppImage",
+      "--appimage-extract-and-run"
+    ],
+    "interfaces": [
+      "lo"
+    ],
+    "fresh": {
+      "titleMatches": 2,
+      "boardDelta": 15.116,
+      "selectionDelta": 64.461,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2218.2,
+      "status": "passed"
+    },
+    "restart": {
+      "titleMatches": 2,
+      "boardDelta": 15.116,
+      "selectionDelta": 64.461,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1562.6,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.2-win-x64.zip",
+    "version": "2.1.2",
+    "sha256": "2e55e3b7f66e7bd679f3ade0593cbb65d3b31631cc4856bebcd73909312618bc",
+    "startedUtc": "2026-12-21T13:38:42.980066+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "wine": "wine-11.23",
+    "command": [
+      "wine",
+      "<temporary>/Bookworm Dutch.exe"
+    ],
+    "interfaces": [
+      "lo"
+    ],
+    "fresh": {
+      "titleMatches": 2,
+      "boardDelta": 14.183,
+      "selectionDelta": 70.184,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1944.9,
+      "status": "passed"
+    },
+    "restart": {
+      "titleMatches": 2,
+      "boardDelta": 14.183,
+      "selectionDelta": 70.184,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1312.6,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.2-win-x64.zip",
+    "version": "2.1.2",
+    "sha256": "2e55e3b7f66e7bd679f3ade0593cbb65d3b31631cc4856bebcd73909312618bc",
+    "startedUtc": "2026-12-21T13:39:20.954667+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "wine": "wine-11.23",
+    "command": [
+      "wine",
+      "<temporary>/Bookworm Dutch.exe"
+    ],
+    "interfaces": [
+      "lo"
+    ],
+    "fresh": {
+      "titleMatches": 2,
+      "boardDelta": 14.183,
+      "selectionDelta": 69.928,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2006.5,
+      "status": "passed"
+    },
+    "restart": {
+      "titleMatches": 2,
+      "boardDelta": 14.183,
+      "selectionDelta": 69.928,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1323.0,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.2-win-x64.zip",
+    "version": "2.1.2",
+    "sha256": "2e55e3b7f66e7bd679f3ade0593cbb65d3b31631cc4856bebcd73909312618bc",
+    "startedUtc": "2026-12-21T13:39:55.977658+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "wine": "wine-11.23",
+    "command": [
+      "wine",
+      "<temporary>/Bookworm Dutch.exe"
+    ],
+    "interfaces": [
+      "lo"
+    ],
+    "fresh": {
+      "titleMatches": 2,
+      "boardDelta": 14.183,
+      "selectionDelta": 66.75,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1891.9,
+      "status": "passed"
+    },
+    "restart": {
+      "titleMatches": 2,
+      "boardDelta": 14.183,
+      "selectionDelta": 66.75,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1293.4,
+      "status": "passed"
+    }
+  }
+]

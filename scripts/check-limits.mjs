@@ -83,6 +83,8 @@ try {
         await page.waitForTimeout(650);
         log.transition=host.trace.length-before;
         const game=await p.state();
+        // A newly drawn special tile can trigger a hint after the word animation.
+        if (await page.locator('#no-hints').isVisible()) await p.press('#okay');
         await p.leave();
         assert.equal((await p.library()).profiles[0].saves.classic.score,game.score);
         if(test==='limited') {

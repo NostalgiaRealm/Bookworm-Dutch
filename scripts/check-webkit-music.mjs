@@ -1,4 +1,5 @@
 // Usage: node scripts/check-webkit-music.mjs <extracted combined web ZIP> [--intro]
+// Use --live in place of the directory to verify both public routes.
 // BOOKWORM_WEBKIT optionally supplies a local Playwright WebKit executable.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -7,7 +8,8 @@ import {Player, boardFingerprint} from './play-player.mjs';
 import {serve} from './qa-host.mjs';
 
 const root = process.argv[2];
-assert.ok(root && !root.startsWith('--'), 'Pass the directory containing both editions');
+const live = root === '--live';
+assert.ok(root && (live || !root.startsWith('--')), 'Pass the combined web directory or --live');
 const {music} = JSON.parse(readFileSync(new URL('../public/assets/manifest.json', import.meta.url)));
 
 // Observe the actual music gain after volume control. A playing flag or the
@@ -52,7 +54,7 @@ function observeSongs() {
 }
 
 async function check(browser, url, classic) {
-  const context = await browser.newContext({ignoreHTTPSErrors:true, viewport:{width:1024,height:768}});
+  const context = await browser.newContext({ignoreHTTPSErrors:!live, viewport:{width:1024,height:768}});
   const report = {edition:classic ? 'classic' : 'recompiled', tracks:[], errors:[]};
   try {
     await context.addInitScript(observeSongs);
@@ -115,11 +117,12 @@ async function check(browser, url, classic) {
   }
 }
 
-const host = await serve(null, root);
+const host = live ? null : await serve(null, root);
+const base = live ? 'https://games.nostalgiarealm.com/bookwormdutch/' : host.url;
 try {
   const browser = await webkit.launch({executablePath:process.env.BOOKWORM_WEBKIT});
   try {
-    await check(browser, host.url, false);
-    await check(browser, host.url + 'classic/', true);
+    await check(browser, base, false);
+    await check(browser, base + 'classic/', true);
   } finally { await browser.close(); }
-} finally { host.close(); }
+} finally { host?.close(); }

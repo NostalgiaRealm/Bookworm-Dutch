@@ -1,16 +1,16 @@
 # Bookworm Deluxe — Nederlands
 
-Version **2.1.1** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
+Version **2.1.2** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
 
-**New in 2.1.1** — Pressing **Voer in** for a valid word plays the original button click again. Releasing it plays the word sound and rising notes. The fix applies to the recompiled game and Classic. See the [sound checks](docs/validation-2.1.1/sound.json).
+**New in 2.1.2** — Music could go silent when switching from the menu to the board in WebKit. Both web editions now play music through Web Audio on WebKit. The [playback report](docs/webkit-music.md) compares recorded output before and after the fix.
 
-Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.1/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
+Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.2/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
 
 The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
 
 ## Play
 
-[Play Bookworm Dutch 2.1.1 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.1.1) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.1.1). All six [release packages](docs/validation-2.1.1/SHA256SUMS) include the recompiled game and original B tile icon. The web ZIP includes both editions. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
+[Play Bookworm Dutch 2.1.2 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.1.2) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.1.2). All six [release packages](docs/validation-2.1.2/SHA256SUMS) include the recompiled game and original B tile icon. The web ZIP includes both editions. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
 
 - Linux: download the AppImage or extract the Linux archive, then launch it. `./play.sh` also finds local builds in `release/`.
 - Windows: extract the Windows ZIP and run `Bookworm Dutch.exe`. Keep the extracted files together.
@@ -37,7 +37,7 @@ Choose your player name on the menu, then **Bewaren / importeren** to export or 
 
 ## Development and builds
 
-In a 2.1.1 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
+In a 2.1.2 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
 
 ```sh
 npm ci
@@ -51,6 +51,8 @@ The source includes the game runtime assets in `public/assets/`: graphics, bitma
 The [reviewed research export](original-game-decompiled/README.md) contains aggregate Ghidra inspection pseudocode, disassembly and evidence tables. The captured process image, analysis database, private logs, raw REA data and workstation captures remain local. The packages use only the runtime.
 
 ## Implementation and verification
+
+The [WebKit music fix](docs/webkit-music.md) in version 2.1.2 uses Web Audio for music in both editions on WebKit. The report includes recorded output comparisons and instructions for checking track changes, volume and saved games.
 
 Both gameplay modes use the original 52-cell board, 176,221-word Dutch dictionary, Qu behavior, letter frequencies/values, score formula, rewards, bonuses, level thresholds, fire resistance, scramble rules and Action timing traced with REA and Ghidra. The translated gameplay functions execute on every playthrough. The high-score screen uses the original artwork and four tables. Original selection and feeding sounds are wired to their recovered native events. The renderer uses recovered Lex sequences and tile animation behavior.
 

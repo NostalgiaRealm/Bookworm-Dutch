@@ -10,7 +10,7 @@ A plain page changing from one audio blob to another reproduced the problem with
 
 ## Fix
 
-Both editions use [the same audio manager](../src/audio.js). On WebKit, music now uses the existing unlocked AudioContext, a dedicated gain for music and a buffer source for the active song. The menu intro hands over to its loop, board and danger tracks repeat, and game-over tracks play once. Pause freezes the context clock. Music and effects retain separate volume controls. Other browser engines and Electron continue to use media elements for music.
+Both editions use [the same audio manager](../src/audio.js). On WebKit, music now uses the existing unlocked AudioContext, a dedicated gain for music and a buffer source for the active song. The menu intro hands over to its loop, board and danger tracks repeat, and game-over tracks play once. Pause freezes the context clock. Music and effects retain separate volume controls. Regular desktop Chromium, Android Chrome, Firefox and Electron continue to use media elements for music. Playwright’s headless Chromium reports `HeadlessChrome/` in its user agent and also uses the Web Audio path in this build.
 
 The download queue still validates the original files. A failed Ogg decode can use the shipped MP3. Switching tracks stops and disconnects the previous song. Each request checks that it is still current after downloads and decodes, so stale callbacks cannot start the wrong track. Decoding runs serially. The effects cache never holds decoded songs. At 44.1 kHz the longest stereo buffer occupies about 67 MiB. Decoding can add startup delay, and peak process memory can be higher.
 
@@ -51,6 +51,7 @@ From a source checkout with the [build requirements](builds.md) and Playwright W
 npm test
 node scripts/check-webkit-music.mjs path/to/extracted-web-build
 node scripts/check-webkit-music.mjs path/to/extracted-web-build --intro
+node scripts/check-webkit-music.mjs --live
 ```
 
-The test uses a local HTTPS origin and temporary profiles. Set `BOOKWORM_WEBKIT` to an alternate Playwright WebKit executable if needed. These runs did not use physical Apple devices or Safari on macOS.
+The directory commands use a local HTTPS origin. The last command checks the two public game URLs. Each test uses temporary profiles. Set `BOOKWORM_WEBKIT` to an alternate Playwright WebKit executable if needed. These runs did not use physical Apple devices or Safari on macOS.

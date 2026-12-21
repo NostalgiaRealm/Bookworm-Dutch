@@ -1,0 +1,44 @@
+{
+  "recomp": {
+    "status": "passed",
+    "audio": [
+      {
+        "peak": 2.3179965019226074,
+        "connections": 80,
+        "music": true,
+        "seconds": 5.264887,
+        "path": "media"
+      },
+      {
+        "peak": 1.1575021743774414,
+        "connections": 16,
+        "music": true,
+        "seconds": 1.248937,
+        "path": "media"
+      }
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "classic": {
+    "status": "passed",
+    "audio": [
+      {
+        "peak": 1.1802548170089722,
+        "connections": 78,
+        "music": true,
+        "seconds": 6.344068,
+        "path": "media"
+      },
+      {
+        "peak": 0.9539560079574585,
+        "connections": 14,
+        "music": true,
+        "seconds": 0.990836,
+        "path": "media"
+      }
+    ],
+    "errors": [],
+    "warnings": []
+  }
+}

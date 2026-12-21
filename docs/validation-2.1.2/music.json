@@ -1,0 +1,246 @@
+{
+  "zip": [
+    {
+      "edition": "recompiled",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.006937058642506599,
+          "volume": 0.5,
+          "seconds": 3.0389115646258507
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.09087312966585159,
+          "volume": 1,
+          "seconds": 3.5207256235827664
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "volume": 1,
+          "seconds": 0.6356462585034022
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.3347098231315613,
+          "volume": 1,
+          "seconds": 2.002721088435374
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.01918438822031021,
+          "volume": 1,
+          "seconds": 3.0243990929705213
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    },
+    {
+      "edition": "classic",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.023800866678357124,
+          "volume": 0.5,
+          "seconds": 3.0069841269841273
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.04691602289676666,
+          "volume": 1,
+          "seconds": 3.549750566893424
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.19540756940841675,
+          "volume": 1,
+          "seconds": 0.6037188208616779
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.3347098231315613,
+          "volume": 1,
+          "seconds": 2.002721088435374
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.04760173335671425,
+          "volume": 1,
+          "seconds": 3.006984126984127
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    }
+  ],
+  "live": [
+    {
+      "edition": "recompiled",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.023800866678357124,
+          "volume": 0.5,
+          "seconds": 3.009886621315193
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.29467955231666565,
+          "volume": 1,
+          "seconds": 3.66875283446712
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "volume": 1,
+          "seconds": 0.6356462585034013
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.5197716951370239,
+          "volume": 1,
+          "seconds": 2.0259410430839004
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.010863934643566608,
+          "volume": 1,
+          "seconds": 3.0476190476190474
+        }
+      ],
+      "errors": [],
+      "scores": [
+        150,
+        300
+      ]
+    },
+    {
+      "edition": "classic",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.008273365907371044,
+          "volume": 0.5,
+          "seconds": 3.036009070294784
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.13595420122146606,
+          "volume": 1,
+          "seconds": 3.5265306122448976
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "volume": 1,
+          "seconds": 0.6327437641723339
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.3347098231315613,
+          "volume": 1,
+          "seconds": 2.008526077097505
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.01654673181474209,
+          "volume": 1,
+          "seconds": 3.0360090702947846
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    }
+  ]
+}

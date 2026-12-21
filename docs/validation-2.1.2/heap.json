@@ -1,0 +1,468 @@
+{
+  "recomp": {
+    "input": "mouse",
+    "peak": {
+      "event": "word",
+      "used": 80579711,
+      "allocated": 92687447,
+      "limit": 4294967296
+    },
+    "samples": [
+      {
+        "event": "title",
+        "used": 64482508,
+        "allocated": 68228000,
+        "limit": 4294967296
+      },
+      {
+        "event": "tutorial",
+        "used": 72631742,
+        "allocated": 80273546,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 64867465,
+        "allocated": 70492621,
+        "limit": 4294967296
+      },
+      {
+        "event": "options",
+        "used": 60581824,
+        "allocated": 71564300,
+        "limit": 4294967296
+      },
+      {
+        "event": "windowed",
+        "used": 65885638,
+        "allocated": 73753926,
+        "limit": 4294967296
+      },
+      {
+        "event": "fullscreen",
+        "used": 60997726,
+        "allocated": 74802502,
+        "limit": 4294967296
+      },
+      {
+        "event": "windowed",
+        "used": 62678106,
+        "allocated": 74802502,
+        "limit": 4294967296
+      },
+      {
+        "event": "resize",
+        "used": 65287701,
+        "allocated": 75064657,
+        "limit": 4294967296
+      },
+      {
+        "event": "invalid",
+        "used": 62530043,
+        "allocated": 76271323,
+        "limit": 4294967296
+      },
+      {
+        "event": "qu",
+        "used": 64532169,
+        "allocated": 76271365,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 67233635,
+        "allocated": 76282827,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 65136387,
+        "allocated": 76830283,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 64429799,
+        "allocated": 76807031,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 62897140,
+        "allocated": 76818776,
+        "limit": 4294967296
+      },
+      {
+        "event": "level-up",
+        "used": 66401382,
+        "allocated": 77343194,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 61860555,
+        "allocated": 78380367,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 66046276,
+        "allocated": 78392520,
+        "limit": 4294967296
+      },
+      {
+        "event": "level-up",
+        "used": 61404570,
+        "allocated": 78392598,
+        "limit": 4294967296
+      },
+      {
+        "event": "shuffle",
+        "used": 61557653,
+        "allocated": 77581573,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 62094123,
+        "allocated": 78224095,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 62454240,
+        "allocated": 77974128,
+        "limit": 4294967296
+      },
+      {
+        "event": "game-over",
+        "used": 66311774,
+        "allocated": 79157806,
+        "limit": 4294967296
+      },
+      {
+        "event": "scores",
+        "used": 62520319,
+        "allocated": 79462435,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 65097323,
+        "allocated": 82100051,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 69240383,
+        "allocated": 83517587,
+        "limit": 4294967296
+      },
+      {
+        "event": "retry",
+        "used": 69671651,
+        "allocated": 83517587,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 75846716,
+        "allocated": 91247308,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 80579711,
+        "allocated": 92687447,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 66299195,
+        "allocated": 81508263,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 69889118,
+        "allocated": 81531346,
+        "limit": 4294967296
+      },
+      {
+        "event": "title",
+        "used": 64337137,
+        "allocated": 67988949,
+        "limit": 4294967296
+      },
+      {
+        "event": "scores",
+        "used": 69311566,
+        "allocated": 73109666,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 73540069,
+        "allocated": 80884749,
+        "limit": 4294967296
+      },
+      {
+        "event": "resume",
+        "used": 74531037,
+        "allocated": 80884749,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 78706128,
+        "allocated": 84422656,
+        "limit": 4294967296
+      }
+    ]
+  },
+  "classic": {
+    "input": "touch",
+    "peak": {
+      "event": "word",
+      "used": 50953468,
+      "allocated": 55142000,
+      "limit": 4294967296
+    },
+    "samples": [
+      {
+        "event": "title",
+        "used": 30193619,
+        "allocated": 34172791,
+        "limit": 4294967296
+      },
+      {
+        "event": "tutorial",
+        "used": 45206645,
+        "allocated": 52673825,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 47667161,
+        "allocated": 53230013,
+        "limit": 4294967296
+      },
+      {
+        "event": "options",
+        "used": 43797422,
+        "allocated": 55610934,
+        "limit": 4294967296
+      },
+      {
+        "event": "windowed",
+        "used": 37951250,
+        "allocated": 53377226,
+        "limit": 4294967296
+      },
+      {
+        "event": "fullscreen",
+        "used": 39503906,
+        "allocated": 53398690,
+        "limit": 4294967296
+      },
+      {
+        "event": "windowed",
+        "used": 40811698,
+        "allocated": 53398690,
+        "limit": 4294967296
+      },
+      {
+        "event": "resize",
+        "used": 43088006,
+        "allocated": 53398942,
+        "limit": 4294967296
+      },
+      {
+        "event": "invalid",
+        "used": 30000425,
+        "allocated": 42086749,
+        "limit": 4294967296
+      },
+      {
+        "event": "resize",
+        "used": 27390702,
+        "allocated": 42065098,
+        "limit": 4294967296
+      },
+      {
+        "event": "invalid",
+        "used": 31372336,
+        "allocated": 42065288,
+        "limit": 4294967296
+      },
+      {
+        "event": "resize",
+        "used": 32656396,
+        "allocated": 42065288,
+        "limit": 4294967296
+      },
+      {
+        "event": "qu",
+        "used": 27390183,
+        "allocated": 42065323,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 30245099,
+        "allocated": 42338271,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 29308135,
+        "allocated": 42622139,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 29530653,
+        "allocated": 42338261,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 27118015,
+        "allocated": 43660227,
+        "limit": 4294967296
+      },
+      {
+        "event": "level-up",
+        "used": 26775789,
+        "allocated": 43375553,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 29383203,
+        "allocated": 43387643,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 27034239,
+        "allocated": 43399359,
+        "limit": 4294967296
+      },
+      {
+        "event": "level-up",
+        "used": 29594151,
+        "allocated": 43399359,
+        "limit": 4294967296
+      },
+      {
+        "event": "shuffle",
+        "used": 29679508,
+        "allocated": 43650004,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 29604715,
+        "allocated": 44175099,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 30574237,
+        "allocated": 44031349,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 29374432,
+        "allocated": 45079872,
+        "limit": 4294967296
+      },
+      {
+        "event": "game-over",
+        "used": 27132964,
+        "allocated": 44951364,
+        "limit": 4294967296
+      },
+      {
+        "event": "scores",
+        "used": 30854162,
+        "allocated": 45518830,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 35953170,
+        "allocated": 52308974,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 38873293,
+        "allocated": 52320309,
+        "limit": 4294967296
+      },
+      {
+        "event": "retry",
+        "used": 39258821,
+        "allocated": 52320309,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 41933926,
+        "allocated": 56284506,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 45123190,
+        "allocated": 56568162,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 31711462,
+        "allocated": 48610354,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 34477281,
+        "allocated": 48632129,
+        "limit": 4294967296
+      },
+      {
+        "event": "title",
+        "used": 30308164,
+        "allocated": 34456780,
+        "limit": 4294967296
+      },
+      {
+        "event": "scores",
+        "used": 35526261,
+        "allocated": 39315361,
+        "limit": 4294967296
+      },
+      {
+        "event": "board",
+        "used": 45862864,
+        "allocated": 52782332,
+        "limit": 4294967296
+      },
+      {
+        "event": "resume",
+        "used": 46678420,
+        "allocated": 52782332,
+        "limit": 4294967296
+      },
+      {
+        "event": "word",
+        "used": 50953468,
+        "allocated": 55142000,
+        "limit": 4294967296
+      }
+    ]
+  }
+}

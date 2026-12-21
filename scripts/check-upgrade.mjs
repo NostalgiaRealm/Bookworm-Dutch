@@ -3,6 +3,7 @@
  * classic/) and the extracted combined candidate web ZIP as the arguments.
  * The live test additionally needs an explicit local deployment script.
  */
+import {audioProbe} from './qa-audio.mjs';
 import {chromium} from 'playwright';
 import {serve,hash} from './qa-host.mjs';
 import {Player,boardFingerprint} from './play-player.mjs';
@@ -25,23 +26,11 @@ function code(root,classic) {
   return {bundle,hash:hash(readFileSync(join(root,classic?'classic':'','assets',bundle)))};
 }
 async function inspect(ctx,run) {
-  await ctx.addInitScript(()=>{
-    window.upgradeSound={music:0, effects:0};
-    const play=HTMLMediaElement.prototype.play;
-    HTMLMediaElement.prototype.play=function(...args){
-      this.addEventListener('timeupdate',()=>{if(!this.muted && this.currentTime>0 && this.volume>0)window.upgradeSound.music=Math.max(window.upgradeSound.music,this.currentTime)});
-      return play.apply(this,args);
-    };
-    const start=AudioBufferSourceNode.prototype.start;
-    AudioBufferSourceNode.prototype.start=function(...args){
-      const ret=start.apply(this,args);
-      if(this.buffer?.duration && this.context.state==='running')window.upgradeSound.effects++;
-      return ret;
-    };
-  });
+  await ctx.addInitScript(audioProbe);
   const page=ctx.pages()[0], cdp=await ctx.newCDPSession(page);
   await cdp.send('Network.enable');
   const sent=new Map(), log={version:ctx.browser()?.version(),http:[],audio:[]};
+  log.userAgent=await page.evaluate(()=>navigator.userAgent);
   run.launches.push(log);
   cdp.on('Network.requestWillBeSent',({requestId,request})=>{
     if(!/^https?:/.test(request.url))return;
@@ -94,8 +83,8 @@ async function close(t){
 }
 async function sound(t) {
   try {
-    await t.page.waitForFunction(()=>window.upgradeSound.music>0 && window.upgradeSound.effects>0);
-  } finally { t.log.audio.push(await t.page.evaluate(()=>window.upgradeSound)); }
+    await t.page.waitForFunction(()=>window.routeAudio.seconds>0 && window.routeAudio.peak>0);
+  } finally { t.log.audio.push(await t.page.evaluate(()=>window.routeAudio)); }
 }
 async function setup(classic,profile) {
   const run={classic,profile,launches:[]};data.tests.push(run);

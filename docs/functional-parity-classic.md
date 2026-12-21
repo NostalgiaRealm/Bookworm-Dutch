@@ -8,6 +8,8 @@ On the Classic JavaScript edition, start Classic mode from the menu in WPE WebKi
 
 The [WebKit tests](webkit-music.md) also checked volume, the return to menu music, Action mode and a restored Classic board. The focused run continued from 120 to 270 points after reload.
 
+The [2.1.2 web ZIP and public music checks](validation-2.1.2/music.json) verified the Classic track, mute and restore, menu, Action music and resumed play. The [staged upgrade](validation-2.1.2/staging.json) and [public upgrade](validation-2.1.2/live.json) from 2.1.1 passed. After restarting and playing one more word in each mode, public Classic / Action scores were 420 / 270 for the returning player and 420 / 300 for the old tab. The [release report](validation-2.1.2/README.md) includes clean starts, Classic import and the separate platform checks.
+
 ## 2.1.1 submit sound and upgrade
 
 Select three normal tiles that form a word, then press and release **Voer in**. The [original Dutch button](validation-2.1.0/original-game.md#submit-sound) clicked on press. The 2.1.0 control omitted that click. In 2.1.1 the enabled button clicks once on press, then submits on release. The [Chromium sound checks](validation-2.1.1/sound.json) reproduced the missing click in 2.1.0 and confirmed the sequence with a mouse and portrait touch in this edition, both in the ZIP and live. Each restored the letters and score after reopening.

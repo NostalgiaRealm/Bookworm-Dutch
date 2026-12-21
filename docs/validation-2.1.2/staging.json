@@ -1,0 +1,4511 @@
+{
+  "started": "2026-12-21T13:36:46.957Z",
+  "switched": "2026-12-21T13:36:57.485Z",
+  "base": "https://127.0.0.1:38767/bookwormdutch/",
+  "live": false,
+  "result": "passed",
+  "errors": [],
+  "validators": [
+    {
+      "name": "assets/music/action.ogg",
+      "start": 0,
+      "end": 4095,
+      "ifRange": null,
+      "code": 206,
+      "length": 4096,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "range": "bytes 0-4095/2000079",
+      "hash": "f7eec1d35d6bfd4d9196794c38ca9a871c755efec1e08d7f02a37a685169251e"
+    },
+    {
+      "name": "index.html",
+      "start": 0,
+      "end": 15,
+      "ifRange": null,
+      "code": 206,
+      "length": 16,
+      "etag": "\"384735ae298aa76f5ca5-0\"",
+      "range": "bytes 0-15/1812",
+      "hash": "335fca8574f060eea24ebcdae6b78f32414f5de03da1084fd0e73d710768e3a9"
+    },
+    {
+      "name": "assets/music/action.ogg",
+      "start": 8192,
+      "end": 12287,
+      "ifRange": "\"315722d889fd805a6c6c-0\"",
+      "code": 206,
+      "length": 4096,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "range": "bytes 8192-12287/2000079",
+      "hash": "da0dea217bb168f2f7c4b24790643f5e1e24a365543a44ae2c26c3ec47f64514"
+    },
+    {
+      "name": "index.html",
+      "start": 0,
+      "end": 15,
+      "ifRange": "\"384735ae298aa76f5ca5-0\"",
+      "code": 200,
+      "length": 1812,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "range": null,
+      "hash": "8c4cdc45906c6219d6d5799988691b3005523b8828604a9cfc8353b8117d239d"
+    },
+    {
+      "name": "assets/music/action.ogg",
+      "start": 16384,
+      "end": 20479,
+      "ifRange": "\"315722d889fd805a6c6c-0\"",
+      "code": 200,
+      "length": 2000079,
+      "etag": "\"315722d889fd805a6c6c-1\"",
+      "range": null,
+      "hash": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "name": "assets/music/action.ogg",
+      "start": 16384,
+      "end": 20479,
+      "ifRange": "\"315722d889fd805a6c6c-1\"",
+      "code": 206,
+      "length": 4096,
+      "etag": "\"315722d889fd805a6c6c-1\"",
+      "range": "bytes 16384-20479/2000079",
+      "hash": "ac9a97c424881db1b75c56046f142a09e160891e97cf31f3d7df68f493e934a4"
+    }
+  ],
+  "browserTransferNotes": "CDP encodedTransfer includes headers as reported. Decoded counts body bytes. The browser may show status 200 for a 304 revalidation. Wire status is included when available. Request details are limited to documents, code, packs, music and ranges.",
+  "tests": [
+    {
+      "classic": false,
+      "profile": "return",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "ENE",
+        "path": [
+          23,
+          31,
+          38
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "next": {
+        "word": "REN",
+        "path": [
+          43,
+          42,
+          41
+        ],
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "action": {
+        "word": "EEN",
+        "path": [
+          51,
+          44,
+          36
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "action",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "restartedMoves": [
+        {
+          "word": "ARA",
+          "path": [
+            42,
+            41,
+            49
+          ],
+          "score": 420,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        {
+          "word": "INS",
+          "path": [
+            45,
+            46,
+            47
+          ],
+          "score": 270,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "action",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      ],
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.003792643547058,
+              "connections": 25,
+              "music": true,
+              "seconds": 1.376804,
+              "path": "media"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f",
+          "script": "index-DlwLS-3P.js",
+          "expectedSha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f",
+          "wireCounts": {
+            "200": 7,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"384735ae298aa76f5ca5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 2102
+            },
+            {
+              "url": "/bookwormdutch/assets/index-DlwLS-3P.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"4cf597733318da913d6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 168250,
+              "decoded": 168250,
+              "encodedTransfer": 168533
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 82128
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 593278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.0009568929672241,
+              "connections": 26,
+              "music": true,
+              "seconds": 0.928,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "script": "index-BKT0farG.js",
+          "expectedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "wireCounts": {
+            "200": 3,
+            "304": 7
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"8c4cdc45906c6219d6d5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "wireStatus": 200,
+              "decoded": 1812,
+              "encodedTransfer": 2102
+            },
+            {
+              "url": "/bookwormdutch/assets/index-BKT0farG.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 169154,
+              "decoded": 169154,
+              "encodedTransfer": 169437
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 270
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 2000357
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.8750049471855164,
+              "connections": 18,
+              "music": true,
+              "seconds": 1.056,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8750049471855164,
+              "connections": 32,
+              "music": true,
+              "seconds": 1.184,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8750049471855164,
+              "connections": 32,
+              "music": true,
+              "seconds": 1.184,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "script": "index-BKT0farG.js",
+          "expectedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "wireCounts": {
+            "304": 9,
+            "unknown": 1
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"8c4cdc45906c6219d6d5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/index-BKT0farG.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 169154,
+              "decoded": 169154,
+              "encodedTransfer": 269
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 270
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classic": false,
+      "profile": "open",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "OEI",
+        "path": [
+          20,
+          27,
+          26
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "next": {
+        "word": "EEN",
+        "path": [
+          33,
+          25,
+          24
+        ],
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "action": {
+        "word": "OEI",
+        "path": [
+          44,
+          51,
+          43
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "action",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "restartedMoves": [
+        {
+          "word": "ASE",
+          "path": [
+            32,
+            33,
+            41
+          ],
+          "score": 390,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        {
+          "word": "AAN",
+          "path": [
+            21,
+            13,
+            5
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "action",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      ],
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.003792643547058,
+              "connections": 23,
+              "music": true,
+              "seconds": 1.274843,
+              "path": "media"
+            },
+            {
+              "peak": 1.003792643547058,
+              "connections": 49,
+              "music": true,
+              "seconds": 14.80295,
+              "path": "media"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f",
+          "script": "index-DlwLS-3P.js",
+          "expectedSha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f",
+          "wireCounts": {
+            "200": 8,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"384735ae298aa76f5ca5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 2102
+            },
+            {
+              "url": "/bookwormdutch/assets/index-DlwLS-3P.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"4cf597733318da913d6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 168250,
+              "decoded": 168250,
+              "encodedTransfer": 168533
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 82128
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 593278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            },
+            {
+              "url": "/bookwormdutch/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 2000357
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.8083435893058777,
+              "connections": 15,
+              "music": true,
+              "seconds": 0.6826666666666668,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8083435893058777,
+              "connections": 30,
+              "music": true,
+              "seconds": 1.0346666666666668,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8083435893058777,
+              "connections": 30,
+              "music": true,
+              "seconds": 1.12,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "script": "index-BKT0farG.js",
+          "expectedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "wireCounts": {
+            "200": 2,
+            "304": 7,
+            "unknown": 1
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"8c4cdc45906c6219d6d5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 2102
+            },
+            {
+              "url": "/bookwormdutch/assets/index-BKT0farG.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 169154,
+              "decoded": 169154,
+              "encodedTransfer": 169437
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 270
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classic": true,
+      "profile": "return",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "IER",
+        "path": [
+          50,
+          49,
+          42
+        ],
+        "score": 150,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "next": {
+        "word": "EIS",
+        "path": [
+          44,
+          43,
+          35
+        ],
+        "score": 300,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "action": {
+        "word": "EEN",
+        "path": [
+          20,
+          12,
+          5
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "action",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "restartedMoves": [
+        {
+          "word": "EED",
+          "path": [
+            37,
+            45,
+            46
+          ],
+          "score": 450,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        {
+          "word": "EEN",
+          "path": [
+            37,
+            30,
+            22
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "action",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      ],
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.8886699676513672,
+              "connections": 23,
+              "music": true,
+              "seconds": 1.011338,
+              "path": "media"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "2db5abad6557592a040910b951ffc73768510f775c85679e5c1a039610ed6503",
+          "script": "index-Dp58QlrJ.js",
+          "expectedSha256": "2db5abad6557592a040910b951ffc73768510f775c85679e5c1a039610ed6503",
+          "wireCounts": {
+            "200": 6,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5432883fe23f87f196d4-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 2125
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-Dp58QlrJ.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"2db5abad6557592a0409-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 158391,
+              "decoded": 158391,
+              "encodedTransfer": 158674
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 591400
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.9151134490966797,
+              "connections": 26,
+              "music": true,
+              "seconds": 0.8960000000000001,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "script": "index-B6HkzXN2.js",
+          "expectedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "wireCounts": {
+            "200": 3,
+            "304": 6
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"e8476a0c1ee758cebf61-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 2125
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5466176226b9003f5843-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 159295,
+              "decoded": 159295,
+              "encodedTransfer": 159578
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 2000357
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.9539560079574585,
+              "connections": 16,
+              "music": true,
+              "seconds": 0.7146666666666668,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.9539560079574585,
+              "connections": 31,
+              "music": true,
+              "seconds": 0.8533333333333333,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.9539560079574585,
+              "connections": 31,
+              "music": true,
+              "seconds": 0.9600000000000002,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "script": "index-B6HkzXN2.js",
+          "expectedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "wireCounts": {
+            "304": 7,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"e8476a0c1ee758cebf61-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5466176226b9003f5843-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 159295,
+              "decoded": 159295,
+              "encodedTransfer": 269
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classic": true,
+      "profile": "open",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "OEI",
+        "path": [
+          10,
+          9,
+          8
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "next": {
+        "word": "ASE",
+        "path": [
+          33,
+          34,
+          41
+        ],
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "action": {
+        "word": "NEE",
+        "path": [
+          46,
+          39,
+          32
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "action",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "restartedMoves": [
+        {
+          "word": "NAT",
+          "path": [
+            50,
+            49,
+            41
+          ],
+          "score": 420,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        {
+          "word": "ARE",
+          "path": [
+            50,
+            49,
+            48
+          ],
+          "score": 270,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "action",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      ],
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.0037925243377686,
+              "connections": 24,
+              "music": true,
+              "seconds": 1.002939,
+              "path": "media"
+            },
+            {
+              "peak": 1.0037925243377686,
+              "connections": 48,
+              "music": true,
+              "seconds": 21.715306,
+              "path": "media"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "2db5abad6557592a040910b951ffc73768510f775c85679e5c1a039610ed6503",
+          "script": "index-Dp58QlrJ.js",
+          "expectedSha256": "2db5abad6557592a040910b951ffc73768510f775c85679e5c1a039610ed6503",
+          "wireCounts": {
+            "200": 7,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5432883fe23f87f196d4-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 2125
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-Dp58QlrJ.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"2db5abad6557592a0409-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 158391,
+              "decoded": 158391,
+              "encodedTransfer": 158674
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 591400
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 2000357
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.8238970041275024,
+              "connections": 17,
+              "music": true,
+              "seconds": 0.7253333333333333,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8238970041275024,
+              "connections": 31,
+              "music": true,
+              "seconds": 0.832,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8238970041275024,
+              "connections": 31,
+              "music": true,
+              "seconds": 0.8746666666666667,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "script": "index-B6HkzXN2.js",
+          "expectedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "wireCounts": {
+            "200": 1,
+            "unknown": 1,
+            "304": 7
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"e8476a0c1ee758cebf61-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 2125
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5466176226b9003f5843-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 159295,
+              "decoded": 159295,
+              "encodedTransfer": 159578
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classic": false,
+      "profile": "clean",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "AAN",
+        "path": [
+          21,
+          13,
+          12
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "next": {
+        "word": "NEE",
+        "path": [
+          17,
+          18,
+          11
+        ],
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "action": {
+        "word": "AAI",
+        "path": [
+          12,
+          19,
+          11
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "action",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "restartedMoves": [
+        {
+          "word": "ARE",
+          "path": [
+            49,
+            41,
+            40
+          ],
+          "score": 390,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        {
+          "word": "DIE",
+          "path": [
+            35,
+            27,
+            20
+          ],
+          "score": 270,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "action",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      ],
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.0066816806793213,
+              "connections": 27,
+              "music": true,
+              "seconds": 1.3013333333333335,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 1.0066816806793213,
+              "connections": 51,
+              "music": true,
+              "seconds": 2.6026666666666665,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "script": "index-BKT0farG.js",
+          "expectedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "wireCounts": {
+            "200": 8,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"8c4cdc45906c6219d6d5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 2102
+            },
+            {
+              "url": "/bookwormdutch/assets/index-BKT0farG.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 169154,
+              "decoded": 169154,
+              "encodedTransfer": 169437
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 82128
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 593278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            },
+            {
+              "url": "/bookwormdutch/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 2000357
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.8246896862983704,
+              "connections": 18,
+              "music": true,
+              "seconds": 0.8959999999999999,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8246896862983704,
+              "connections": 33,
+              "music": true,
+              "seconds": 1.0026666666666666,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8246896862983704,
+              "connections": 33,
+              "music": true,
+              "seconds": 1.0666666666666664,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "script": "index-BKT0farG.js",
+          "expectedSha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf",
+          "wireCounts": {
+            "304": 6,
+            "unknown": 4
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"8c4cdc45906c6219d6d5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/index-BKT0farG.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 169154,
+              "decoded": 169154,
+              "encodedTransfer": 269
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 270
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classic": true,
+      "profile": "clean",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "NEE",
+        "path": [
+          4,
+          3,
+          11
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "next": {
+        "word": "ENE",
+        "path": [
+          29,
+          28,
+          35
+        ],
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "action": {
+        "word": "EEN",
+        "path": [
+          15,
+          8,
+          9
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "action",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "restartedMoves": [
+        {
+          "word": "NEE",
+          "path": [
+            32,
+            24,
+            23
+          ],
+          "score": 360,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        {
+          "word": "ION",
+          "path": [
+            11,
+            4,
+            3
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "action",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      ],
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.009145736694336,
+              "connections": 23,
+              "music": true,
+              "seconds": 1.024,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 1.009145736694336,
+              "connections": 49,
+              "music": true,
+              "seconds": 2.3146666666666667,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "script": "index-B6HkzXN2.js",
+          "expectedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "wireCounts": {
+            "200": 7,
+            "unknown": 2
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"e8476a0c1ee758cebf61-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 2125
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5466176226b9003f5843-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 159295,
+              "decoded": 159295,
+              "encodedTransfer": 159578
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 591400
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 2000357
+            }
+          ]
+        },
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 0.8033533096313477,
+              "connections": 16,
+              "music": true,
+              "seconds": 0.7253333333333333,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8083435893058777,
+              "connections": 29,
+              "music": true,
+              "seconds": 0.8746666666666667,
+              "path": "Web Audio"
+            },
+            {
+              "peak": 0.8083435893058777,
+              "connections": 29,
+              "music": true,
+              "seconds": 0.9813333333333332,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "script": "index-B6HkzXN2.js",
+          "expectedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "wireCounts": {
+            "304": 9
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"e8476a0c1ee758cebf61-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5466176226b9003f5843-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 159295,
+              "decoded": 159295,
+              "encodedTransfer": 269
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 278
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 263
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/action.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 304,
+              "status": 200,
+              "cache": false,
+              "etag": "\"315722d889fd805a6c6c-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 2000079,
+              "decoded": 2000079,
+              "encodedTransfer": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "classic": true,
+      "profile": "import",
+      "settings": {
+        "music": 0.5,
+        "sound": 0.79,
+        "fullscreen": true,
+        "cursor": false,
+        "hints": true
+      },
+      "result": "passed",
+      "first": {
+        "word": "OEI",
+        "path": [
+          48,
+          47,
+          39
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "launches": [
+        {
+          "version": "145.0.7632.6",
+          "audio": [
+            {
+              "peak": 1.0120348930358887,
+              "connections": 25,
+              "music": true,
+              "seconds": 1.2053333333333334,
+              "path": "Web Audio"
+            }
+          ],
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+          "receivedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "script": "index-B6HkzXN2.js",
+          "expectedSha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab",
+          "wireCounts": {
+            "200": 14,
+            "unknown": 3
+          },
+          "http": [
+            {
+              "url": "/bookwormdutch/classic/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"e8476a0c1ee758cebf61-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1835,
+              "decoded": 1835,
+              "encodedTransfer": 2125
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"5466176226b9003f5843-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 159295,
+              "decoded": 159295,
+              "encodedTransfer": 159578
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 591108,
+              "decoded": 591108,
+              "encodedTransfer": 591400
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/classic/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            },
+            {
+              "url": "/bookwormdutch/",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"8c4cdc45906c6219d6d5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1812,
+              "decoded": 1812,
+              "encodedTransfer": 2102
+            },
+            {
+              "url": "/bookwormdutch/assets/index-BKT0farG.js",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 169154,
+              "decoded": 169154,
+              "encodedTransfer": 169437
+            },
+            {
+              "url": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"625e2eac11c65d11f51b-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 81845,
+              "decoded": 81845,
+              "encodedTransfer": 82128
+            },
+            {
+              "url": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"47d6484a9dec603ea29a-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 592986,
+              "decoded": 592986,
+              "encodedTransfer": 593278
+            },
+            {
+              "url": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6973219947a29da3d484-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4612949,
+              "decoded": 4612949,
+              "encodedTransfer": 4613242
+            },
+            {
+              "url": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"d7798351e6b653999604-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 621961,
+              "decoded": 621961,
+              "encodedTransfer": 622253
+            },
+            {
+              "url": "/bookwormdutch/assets/music/menu.ogg",
+              "range": null,
+              "ifRange": null,
+              "status": 200,
+              "cache": false,
+              "etag": "\"7982d3678395952b09b5-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 1789208,
+              "decoded": 1789208,
+              "encodedTransfer": 1789486
+            },
+            {
+              "url": "/bookwormdutch/assets/music/classic.ogg",
+              "range": null,
+              "ifRange": null,
+              "wireStatus": 200,
+              "status": 200,
+              "cache": false,
+              "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+              "lastModified": "Sun, 01 Nov 2026 00:00:00 GMT",
+              "contentRange": null,
+              "expected": 4962906,
+              "decoded": 4962906,
+              "encodedTransfer": 4963184
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "serverStatus": {
+    "200": 90,
+    "206": 4,
+    "304": 66
+  },
+  "serverTrace": [
+    {
+      "path": "/bookwormdutch/",
+      "current": false,
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"384735ae298aa76f5ca5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "384735ae298aa76f5ca535c2889c399085fc7fed12847d38601bed33fcafb886"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-DlwLS-3P.js",
+      "current": false,
+      "code": 200,
+      "bytes": 168250,
+      "etag": "\"4cf597733318da913d6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": false,
+      "code": 200,
+      "bytes": 81845,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 592986,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "47d6484a9dec603ea29a0e75090b65d7d873932fce13a86fb989b2ee0ba7a43c"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": false,
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"384735ae298aa76f5ca5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "384735ae298aa76f5ca535c2889c399085fc7fed12847d38601bed33fcafb886"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-DlwLS-3P.js",
+      "current": false,
+      "code": 200,
+      "bytes": 168250,
+      "etag": "\"4cf597733318da913d6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": false,
+      "code": 200,
+      "bytes": 81845,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 592986,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "47d6484a9dec603ea29a0e75090b65d7d873932fce13a86fb989b2ee0ba7a43c"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": false,
+      "code": 200,
+      "bytes": 1835,
+      "etag": "\"5432883fe23f87f196d4-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "5432883fe23f87f196d4c478acdab6373ddaa217acf9a7a56cbc4de3a7e32660"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-Dp58QlrJ.js",
+      "current": false,
+      "code": 200,
+      "bytes": 158391,
+      "etag": "\"2db5abad6557592a0409-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "2db5abad6557592a040910b951ffc73768510f775c85679e5c1a039610ed6503"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 591108,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "f73fcf2b4b0e6efc78bacc5d89455007c1b5d2fe2dd889296645f713b1a19971"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": false,
+      "code": 200,
+      "bytes": 1835,
+      "etag": "\"5432883fe23f87f196d4-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "5432883fe23f87f196d4c478acdab6373ddaa217acf9a7a56cbc4de3a7e32660"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-Dp58QlrJ.js",
+      "current": false,
+      "code": 200,
+      "bytes": 158391,
+      "etag": "\"2db5abad6557592a0409-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "2db5abad6557592a040910b951ffc73768510f775c85679e5c1a039610ed6503"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 591108,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "f73fcf2b4b0e6efc78bacc5d89455007c1b5d2fe2dd889296645f713b1a19971"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": false,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": false,
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"384735ae298aa76f5ca5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "384735ae298aa76f5ca535c2889c399085fc7fed12847d38601bed33fcafb886"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-DlwLS-3P.js",
+      "current": false,
+      "code": 200,
+      "bytes": 168250,
+      "etag": "\"4cf597733318da913d6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "4cf597733318da913d6c7eb4dd34ac34b4d65f8c45d181d42e369d596c26d21f"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": false,
+      "code": 200,
+      "bytes": 81845,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": false,
+      "range": "bytes=0-4095",
+      "code": 206,
+      "bytes": 4096,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "contentRange": "bytes 0-4095/2000079",
+      "sha256": "f7eec1d35d6bfd4d9196794c38ca9a871c755efec1e08d7f02a37a685169251e"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": false,
+      "code": 200,
+      "bytes": 592986,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "47d6484a9dec603ea29a0e75090b65d7d873932fce13a86fb989b2ee0ba7a43c"
+    },
+    {
+      "path": "/bookwormdutch/index.html",
+      "current": false,
+      "range": "bytes=0-15",
+      "code": 206,
+      "bytes": 16,
+      "etag": "\"384735ae298aa76f5ca5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "contentRange": "bytes 0-15/1812",
+      "sha256": "335fca8574f060eea24ebcdae6b78f32414f5de03da1084fd0e73d710768e3a9"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "range": "bytes=8192-12287",
+      "ifRange": "\"315722d889fd805a6c6c-0\"",
+      "code": 206,
+      "bytes": 4096,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "contentRange": "bytes 8192-12287/2000079",
+      "sha256": "da0dea217bb168f2f7c4b24790643f5e1e24a365543a44ae2c26c3ec47f64514"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/index.html",
+      "current": true,
+      "range": "bytes=0-15",
+      "ifRange": "\"384735ae298aa76f5ca5-0\"",
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "8c4cdc45906c6219d6d5799988691b3005523b8828604a9cfc8353b8117d239d"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "range": "bytes=16384-20479",
+      "ifRange": "\"315722d889fd805a6c6c-0\"",
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-1\"",
+      "modified": "Mon, 02 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "range": "bytes=16384-20479",
+      "ifRange": "\"315722d889fd805a6c6c-1\"",
+      "code": 206,
+      "bytes": 4096,
+      "etag": "\"315722d889fd805a6c6c-1\"",
+      "modified": "Mon, 02 Nov 2026 00:00:00 GMT",
+      "contentRange": "bytes 16384-20479/2000079",
+      "sha256": "ac9a97c424881db1b75c56046f142a09e160891e97cf31f3d7df68f493e934a4"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": true,
+      "ifNoneMatch": "\"384735ae298aa76f5ca5-0\"",
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "8c4cdc45906c6219d6d5799988691b3005523b8828604a9cfc8353b8117d239d"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-BKT0farG.js",
+      "current": true,
+      "code": 200,
+      "bytes": 169154,
+      "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": true,
+      "ifNoneMatch": "\"625e2eac11c65d11f51b-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": true,
+      "ifNoneMatch": "\"47d6484a9dec603ea29a-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": true,
+      "ifNoneMatch": "\"8c4cdc45906c6219d6d5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-BKT0farG.js",
+      "current": true,
+      "ifNoneMatch": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": true,
+      "ifNoneMatch": "\"625e2eac11c65d11f51b-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": true,
+      "ifNoneMatch": "\"47d6484a9dec603ea29a-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "ifNoneMatch": "\"315722d889fd805a6c6c-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": true,
+      "ifNoneMatch": "\"384735ae298aa76f5ca5-0\"",
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "8c4cdc45906c6219d6d5799988691b3005523b8828604a9cfc8353b8117d239d"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-BKT0farG.js",
+      "current": true,
+      "code": 200,
+      "bytes": 169154,
+      "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": true,
+      "ifNoneMatch": "\"625e2eac11c65d11f51b-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": true,
+      "ifNoneMatch": "\"47d6484a9dec603ea29a-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "ifNoneMatch": "\"315722d889fd805a6c6c-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": true,
+      "ifNoneMatch": "\"5432883fe23f87f196d4-0\"",
+      "code": 200,
+      "bytes": 1835,
+      "etag": "\"e8476a0c1ee758cebf61-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e8476a0c1ee758cebf613a1b0357ca84093d8b4e75b9cf182c82bd81d16e1264"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+      "current": true,
+      "code": 200,
+      "bytes": 159295,
+      "etag": "\"5466176226b9003f5843-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": true,
+      "ifNoneMatch": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/action.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": true,
+      "ifNoneMatch": "\"e8476a0c1ee758cebf61-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"e8476a0c1ee758cebf61-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+      "current": true,
+      "ifNoneMatch": "\"5466176226b9003f5843-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"5466176226b9003f5843-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": true,
+      "ifNoneMatch": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/action.ogg",
+      "current": true,
+      "ifNoneMatch": "\"315722d889fd805a6c6c-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/action.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": true,
+      "ifNoneMatch": "\"5432883fe23f87f196d4-0\"",
+      "code": 200,
+      "bytes": 1835,
+      "etag": "\"e8476a0c1ee758cebf61-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e8476a0c1ee758cebf613a1b0357ca84093d8b4e75b9cf182c82bd81d16e1264"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+      "current": true,
+      "code": 200,
+      "bytes": 159295,
+      "etag": "\"5466176226b9003f5843-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": true,
+      "ifNoneMatch": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/action.ogg",
+      "current": true,
+      "ifNoneMatch": "\"315722d889fd805a6c6c-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": true,
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "8c4cdc45906c6219d6d5799988691b3005523b8828604a9cfc8353b8117d239d"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-BKT0farG.js",
+      "current": true,
+      "code": 200,
+      "bytes": 169154,
+      "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": true,
+      "code": 200,
+      "bytes": 81845,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 592986,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "47d6484a9dec603ea29a0e75090b65d7d873932fce13a86fb989b2ee0ba7a43c"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": true,
+      "ifNoneMatch": "\"8c4cdc45906c6219d6d5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-BKT0farG.js",
+      "current": true,
+      "ifNoneMatch": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": true,
+      "ifNoneMatch": "\"625e2eac11c65d11f51b-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": true,
+      "ifNoneMatch": "\"47d6484a9dec603ea29a-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/action.ogg",
+      "current": true,
+      "ifNoneMatch": "\"315722d889fd805a6c6c-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": true,
+      "code": 200,
+      "bytes": 1835,
+      "etag": "\"e8476a0c1ee758cebf61-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e8476a0c1ee758cebf613a1b0357ca84093d8b4e75b9cf182c82bd81d16e1264"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+      "current": true,
+      "code": 200,
+      "bytes": 159295,
+      "etag": "\"5466176226b9003f5843-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 591108,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "f73fcf2b4b0e6efc78bacc5d89455007c1b5d2fe2dd889296645f713b1a19971"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/action.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 2000079,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "315722d889fd805a6c6cda61490890488945fe97a281d9ffa6b246cf72f3a3ed"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": true,
+      "ifNoneMatch": "\"e8476a0c1ee758cebf61-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"e8476a0c1ee758cebf61-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+      "current": true,
+      "ifNoneMatch": "\"5466176226b9003f5843-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"5466176226b9003f5843-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": true,
+      "ifNoneMatch": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "ifNoneMatch": "\"6973219947a29da3d484-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "ifNoneMatch": "\"d7798351e6b653999604-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": true,
+      "ifNoneMatch": "\"7982d3678395952b09b5-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": true,
+      "ifNoneMatch": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/action.ogg",
+      "current": true,
+      "ifNoneMatch": "\"315722d889fd805a6c6c-0\"",
+      "code": 304,
+      "bytes": 0,
+      "etag": "\"315722d889fd805a6c6c-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/bookwormdutch/classic/",
+      "current": true,
+      "code": 200,
+      "bytes": 1835,
+      "etag": "\"e8476a0c1ee758cebf61-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "e8476a0c1ee758cebf613a1b0357ca84093d8b4e75b9cf182c82bd81d16e1264"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/index-B6HkzXN2.js",
+      "current": true,
+      "code": 200,
+      "bytes": 159295,
+      "etag": "\"5466176226b9003f5843-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "5466176226b9003f5843860648fefacd3769a798494012099bd54ae58df866ab"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/data-f73fcf2b4b0e6efc.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 591108,
+      "etag": "\"f73fcf2b4b0e6efc78ba-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "f73fcf2b4b0e6efc78bacc5d89455007c1b5d2fe2dd889296645f713b1a19971"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/menu.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/classic/assets/music/classic.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    },
+    {
+      "path": "/bookwormdutch/",
+      "current": true,
+      "code": 200,
+      "bytes": 1812,
+      "etag": "\"8c4cdc45906c6219d6d5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "8c4cdc45906c6219d6d5799988691b3005523b8828604a9cfc8353b8117d239d"
+    },
+    {
+      "path": "/bookwormdutch/assets/index-BKT0farG.js",
+      "current": true,
+      "code": 200,
+      "bytes": 169154,
+      "etag": "\"d5aa9dba6a94d6bc1ba7-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d5aa9dba6a94d6bc1ba750a0cc16f49fed4e4c24be52069a59e1982ac6be91bf"
+    },
+    {
+      "path": "/bookwormdutch/assets/bookworm-w4crro4b.wasm",
+      "current": true,
+      "code": 200,
+      "bytes": 81845,
+      "etag": "\"625e2eac11c65d11f51b-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "625e2eac11c65d11f51b664aca044ba63cd8477b91841512540cd1760ed0a669"
+    },
+    {
+      "path": "/bookwormdutch/assets/data-47d6484a9dec603e.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 592986,
+      "etag": "\"47d6484a9dec603ea29a-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "47d6484a9dec603ea29a0e75090b65d7d873932fce13a86fb989b2ee0ba7a43c"
+    },
+    {
+      "path": "/bookwormdutch/assets/graphics-6973219947a29da3.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 4612949,
+      "etag": "\"6973219947a29da3d484-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6973219947a29da3d484702c1570efc1a6fdbdb7ed64a729f1c050672cf8d91d"
+    },
+    {
+      "path": "/bookwormdutch/assets/sounds-ogg-d7798351e6b65399.bin",
+      "current": true,
+      "code": 200,
+      "bytes": 621961,
+      "etag": "\"d7798351e6b653999604-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "d7798351e6b6539996042f58f48a0c42f851a859d0e37d8f7d71eeaf00cbf7ba"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/menu.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 1789208,
+      "etag": "\"7982d3678395952b09b5-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "7982d3678395952b09b5a52e59eddca74ac03e40a45a0665372120026f721051"
+    },
+    {
+      "path": "/bookwormdutch/assets/music/classic.ogg",
+      "current": true,
+      "code": 200,
+      "bytes": 4962906,
+      "etag": "\"6d38a71dcc3ad1c6ac5f-0\"",
+      "modified": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "sha256": "6d38a71dcc3ad1c6ac5fb096b357e7f4f5582c996b9e753226957791c14dc262"
+    }
+  ]
+}

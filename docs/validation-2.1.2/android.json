@@ -1,0 +1,760 @@
+{
+  "version": "2.1.2",
+  "web": {
+    "name": "Bookworm-Dutch-2.1.2-web.zip",
+    "bytes": 75069398,
+    "sha256": "f100454c1782796a4d03915f148e996cca4926f35eac6a67315ffd0bb84eedea"
+  },
+  "recompiled": {
+    "status": "passed",
+    "started": "2026-12-21T13:40:05.764Z",
+    "edition": "recomp",
+    "chrome": "158.0.8127.125",
+    "errors": [],
+    "device": {
+      "model": "sdk_gphone64_x86_64",
+      "android": "16",
+      "abi": "x86_64",
+      "size": "Physical size: 1080x2400",
+      "density": "Physical density: 420"
+    },
+    "layouts": [
+      {
+        "label": "portrait",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "portrait-options",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "screen": "portrait-primary",
+        "count": 8,
+        "tiles": 0,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "landscape-options",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "screen": "landscape-primary",
+        "count": 8,
+        "tiles": 0,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "landscape",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "screen": "landscape-primary",
+        "count": 56,
+        "tiles": 52,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "portrait-return",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      }
+    ],
+    "fullscreen": {
+      "supported": true,
+      "states": [
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": false,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        }
+      ]
+    },
+    "events": [
+      {
+        "type": "title",
+        "phase": "cold"
+      },
+      {
+        "type": "repeat-profile-touch",
+        "phase": "cold"
+      },
+      {
+        "type": "tutorial",
+        "phase": "cold",
+        "mode": "classic"
+      },
+      {
+        "type": "board",
+        "phase": "cold",
+        "mode": "classic",
+        "score": 0
+      },
+      {
+        "type": "options",
+        "phase": "cold",
+        "volume": 79
+      },
+      {
+        "type": "shuffle",
+        "phase": "cold",
+        "fire": 1
+      },
+      {
+        "type": "invalid",
+        "phase": "layout",
+        "word": "VKF",
+        "backtrack": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "invalid",
+        "phase": "layout",
+        "word": "VKF",
+        "backtrack": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "invalid",
+        "phase": "layout",
+        "word": "VKF",
+        "backtrack": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "phase": "layout",
+        "mode": "classic",
+        "word": "EEN",
+        "score": 120,
+        "level": 1,
+        "points": 120,
+        "fire": 1,
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ]
+      }
+    ],
+    "saved": {
+      "score": 120,
+      "moves": 1
+    }
+  },
+  "classic": {
+    "status": "passed",
+    "started": "2026-12-21T13:37:13.400Z",
+    "edition": "classic",
+    "chrome": "158.0.8127.125",
+    "errors": [],
+    "device": {
+      "model": "sdk_gphone64_x86_64",
+      "android": "16",
+      "abi": "x86_64",
+      "size": "Physical size: 1080x2400",
+      "density": "Physical density: 420"
+    },
+    "layouts": [
+      {
+        "label": "portrait",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "portrait-options",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "screen": "portrait-primary",
+        "count": 8,
+        "tiles": 0,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "landscape-options",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "screen": "landscape-primary",
+        "count": 8,
+        "tiles": 0,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "landscape",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "screen": "landscape-primary",
+        "count": 56,
+        "tiles": 52,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      },
+      {
+        "label": "portrait-return",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "blocked": [],
+        "clipped": [],
+        "overlaps": []
+      }
+    ],
+    "fullscreen": {
+      "supported": true,
+      "states": [
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": false,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        }
+      ]
+    },
+    "events": [
+      {
+        "type": "title",
+        "phase": "cold"
+      },
+      {
+        "type": "tutorial",
+        "phase": "cold",
+        "mode": "classic"
+      },
+      {
+        "type": "board",
+        "phase": "cold",
+        "mode": "classic",
+        "score": 0
+      },
+      {
+        "type": "options",
+        "phase": "cold",
+        "volume": 79
+      },
+      {
+        "type": "shuffle",
+        "phase": "cold",
+        "fire": 1
+      },
+      {
+        "type": "invalid",
+        "phase": "layout",
+        "word": "OBS",
+        "backtrack": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "invalid",
+        "phase": "layout",
+        "word": "OBS",
+        "backtrack": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "invalid",
+        "phase": "layout",
+        "word": "OBS",
+        "backtrack": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "phase": "layout",
+        "mode": "classic",
+        "word": "PESACH",
+        "score": 1020,
+        "level": 1,
+        "points": 1020,
+        "fire": 0,
+        "used": [
+          "normal",
+          "normal",
+          "fire",
+          "normal",
+          "normal",
+          "normal"
+        ]
+      }
+    ],
+    "saved": {
+      "score": 1020,
+      "moves": 1
+    }
+  },
+  "touchRecompiled": {
+    "status": "passed",
+    "started": "2026-12-21T13:38:02.781Z",
+    "edition": "recomp",
+    "chrome": "158.0.8127.125",
+    "errors": [],
+    "device": {
+      "model": "sdk_gphone64_x86_64",
+      "android": "16",
+      "abi": "x86_64",
+      "size": "Physical size: 1080x2400",
+      "density": "Physical density: 420"
+    },
+    "test": {
+      "view": {
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary"
+      },
+      "word": "CUP",
+      "empty": {
+        "down": [],
+        "up": [
+          "bad.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 0,
+        "moveDelta": 0
+      },
+      "selected": [
+        "nextselect.ogg",
+        "nextselect.ogg",
+        "nextselect.ogg"
+      ],
+      "valid": {
+        "down": [
+          "buttonclick.ogg"
+        ],
+        "up": [
+          "wordcomplete.ogg",
+          "up1.ogg",
+          "chomp.ogg",
+          "piece_hit.ogg",
+          "up2.ogg",
+          "piece_hit.ogg",
+          "up3.ogg",
+          "piece_hit.ogg",
+          "piece_hit.ogg",
+          "chomp.ogg",
+          "chomp.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 390,
+        "moveDelta": 1
+      },
+      "resumedScore": 390,
+      "continued": {
+        "word": "NON",
+        "score": 510
+      },
+      "saveKey": "bookworm-nl-v1"
+    },
+    "music": [
+      {
+        "scene": "first menu",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.324604,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.833567
+      },
+      {
+        "scene": "Classic board",
+        "name": "classic.ogg",
+        "started": 0,
+        "position": 1.611009,
+        "volume": 0.5,
+        "muted": false,
+        "loop": true,
+        "laterPosition": 2.085725
+      },
+      {
+        "scene": "return to menu",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.042373,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.507175
+      },
+      {
+        "scene": "menu on reload",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.080587,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.364076
+      },
+      {
+        "scene": "resumed board",
+        "name": "classic.ogg",
+        "started": 0,
+        "position": 0.089377,
+        "volume": 0.5,
+        "muted": false,
+        "loop": true,
+        "laterPosition": 0.45504
+      },
+      {
+        "scene": "menu after second word",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.07138,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.537483
+      },
+      {
+        "scene": "Action board",
+        "name": "action.ogg",
+        "started": 0,
+        "position": 0.394074,
+        "volume": 0.5,
+        "muted": false,
+        "loop": true,
+        "laterPosition": 0.871393
+      }
+    ]
+  },
+  "touchClassic": {
+    "status": "passed",
+    "started": "2026-12-21T13:38:36.166Z",
+    "edition": "classic",
+    "chrome": "158.0.8127.125",
+    "errors": [],
+    "device": {
+      "model": "sdk_gphone64_x86_64",
+      "android": "16",
+      "abi": "x86_64",
+      "size": "Physical size: 1080x2400",
+      "density": "Physical density: 420"
+    },
+    "test": {
+      "view": {
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary"
+      },
+      "word": "HEM",
+      "empty": {
+        "down": [],
+        "up": [
+          "bad.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 0,
+        "moveDelta": 0
+      },
+      "selected": [
+        "nextselect.ogg",
+        "nextselect.ogg",
+        "nextselect.ogg"
+      ],
+      "valid": {
+        "down": [
+          "buttonclick.ogg"
+        ],
+        "up": [
+          "wordcomplete.ogg",
+          "up1.ogg",
+          "up2.ogg",
+          "up3.ogg",
+          "piece_hit.ogg",
+          "piece_hit.ogg",
+          "piece_hit.ogg",
+          "piece_hit.ogg",
+          "chomp.ogg",
+          "chomp.ogg",
+          "chomp.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 270,
+        "moveDelta": 1
+      },
+      "resumedScore": 270,
+      "continued": {
+        "word": "ION",
+        "score": 390
+      },
+      "saveKey": "bookworm-nl-classic-v1"
+    },
+    "music": [
+      {
+        "scene": "first menu",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.153815,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.629412
+      },
+      {
+        "scene": "Classic board",
+        "name": "classic.ogg",
+        "started": 0.00653,
+        "position": 1.747134,
+        "volume": 0.5,
+        "muted": false,
+        "loop": true,
+        "laterPosition": 2.24018
+      },
+      {
+        "scene": "return to menu",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.070267,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.5443
+      },
+      {
+        "scene": "menu on reload",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.057023,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.424416
+      },
+      {
+        "scene": "resumed board",
+        "name": "classic.ogg",
+        "started": 0,
+        "position": 0.074646,
+        "volume": 0.5,
+        "muted": false,
+        "loop": true,
+        "laterPosition": 0.535542
+      },
+      {
+        "scene": "menu after second word",
+        "name": "menu.ogg",
+        "started": 0,
+        "position": 0.058398,
+        "volume": 0.5,
+        "muted": false,
+        "loop": false,
+        "laterPosition": 0.476725
+      },
+      {
+        "scene": "Action board",
+        "name": "action.ogg",
+        "started": 0,
+        "position": 0.41512,
+        "volume": 0.5,
+        "muted": false,
+        "loop": true,
+        "laterPosition": 0.896041
+      }
+    ]
+  },
+  "emulatorCrashLogBytes": 0
+}
