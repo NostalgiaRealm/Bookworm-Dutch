@@ -13,7 +13,7 @@ import assert from 'node:assert/strict';
 
 const [previous,current,deploy] = process.argv.slice(2);
 const live=!!deploy;
-const dir=resolve('release/qa210',live?'live':'staging');
+const dir=resolve(process.env.BOOKWORM_QA_DIR||'release/qa211',live?'live':'staging');
 mkdirSync(dir,{recursive:true});
 const host = live?null:await serve(previous,current);
 const base = live?'https://games.nostalgiarealm.com/bookwormdutch/':host.url;

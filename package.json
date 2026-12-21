@@ -2,7 +2,7 @@
   "name": "bookworm-dutch",
   "productName": "Bookworm Dutch",
   "desktopName": "bookworm-dutch.desktop",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "private": true,
   "description": "Dutch Bookworm Deluxe static recompilation for web, Windows, Linux and macOS",
   "author": "Bookworm Dutch port contributors",

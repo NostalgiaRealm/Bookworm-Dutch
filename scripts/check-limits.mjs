@@ -1,14 +1,14 @@
 import {chromium} from 'playwright';
 import {serve,hash} from './qa-host.mjs';
 import {Player} from './play-player.mjs';
-import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {existsSync,readFileSync,mkdirSync,writeFileSync} from 'node:fs';
 import {join,resolve} from 'node:path';
 import assert from 'node:assert/strict';
 
 const classic=process.argv.includes('--classic');
 const baseline=process.argv.includes('--baseline');
 const label=(classic?'classic':'recomp')+(baseline?'-before':'');
-const folder=resolve(process.argv[2]), out=resolve('release/qa210/limits',label);
+const folder=resolve(process.argv[2]), out=resolve(process.env.BOOKWORM_QA_DIR||'release/qa211','limits',label);
 mkdirSync(out,{recursive:true});
 let policy='normal', windowStart=0, requests=0;
 const seen=new Set(), reports=[];
@@ -31,6 +31,8 @@ function refuse(path) {
   }
 }
 const host=await serve(null,folder,{refuse});
+// Accept both the combined web ZIP and a standalone dist-classic build.
+const url=classic && existsSync(join(folder,'classic','index.html'))?host.url+'classic/':host.url;
 const browser=await chromium.launch();
 try {
   for(const test of (baseline?['normal','limited']:['normal','limited','denied'])) {
@@ -44,19 +46,20 @@ try {
     page.on('pageerror',err=>errors.push(err.message));
     page.on('response',res=>{
       if(!res.url().startsWith(host.url)||res.status()!==200)return;
-      const path=res.url().slice(host.url.length)||'index.html';
+      const relative=res.url().slice(host.url.length);
+      const path=relative==='' || relative.endsWith('/') ? relative+'index.html' : relative;
       received.push(res.body().then(b=>({path,actual:hash(b),expected:hash(readFileSync(join(folder,path)))})).catch(e=>({path,error:e.message})));
     });
     try {
       if(baseline && test==='limited'){
-        await page.goto(host.url,{waitUntil:'domcontentloaded'});
+        await page.goto(url,{waitUntil:'domcontentloaded'});
         await page.waitForTimeout(1700);
         assert.equal(await page.locator('#control-start').count(),0);
         assert.ok(host.trace.slice(start).some(t=>t.code===429));
         log.reproduced=true;
       } else {
         if(test==='denied') {
-          await page.goto(host.url,{waitUntil:'commit'});
+          await page.goto(url,{waitUntil:'commit'});
           const retry=page.locator('#download-status button');
           await retry.waitFor({timeout:26000});
           log.retry=await page.locator('#download-status').innerText();
@@ -66,7 +69,7 @@ try {
           await retry.click();
           await page.locator('#control-start').waitFor();
         } else {
-          await p.start(host.url);
+          await p.start(url);
         }
         log.cold=host.trace.length-start;
         await p.press('#control-start');
