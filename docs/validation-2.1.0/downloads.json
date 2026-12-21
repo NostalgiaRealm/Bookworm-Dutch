@@ -1,0 +1,78 @@
+{
+  "commit": "abc2f3749aa46fc1e92df0c7f675446a4cb08d9f",
+  "tag": "v2.1.0",
+  "github": {
+    "Bookworm-Dutch-2.1.0-linux-x64.tar.gz": {
+      "sha256": "d757eedfa123b3bbf8f83a62cfbab9b41a4dc249bacf6a805c2f6e69b5942a25",
+      "bytes": 156216310,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/Bookworm-Dutch-2.1.0-linux-x64.tar.gz"
+    },
+    "Bookworm-Dutch-2.1.0-linux-x86_64.AppImage": {
+      "sha256": "4a5dc573e8cc9a5b9c002752da8ec4f8f2f9595a16b467752e5ce370c18da2fd",
+      "bytes": 154535876,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/Bookworm-Dutch-2.1.0-linux-x86_64.AppImage"
+    },
+    "Bookworm-Dutch-2.1.0-mac-arm64.zip": {
+      "sha256": "3d04d997b1bbb0bb838ae857f498522808222c85c23f3f2ecf9c8e6b818699b2",
+      "bytes": 165568195,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/Bookworm-Dutch-2.1.0-mac-arm64.zip"
+    },
+    "Bookworm-Dutch-2.1.0-mac-x64.zip": {
+      "sha256": "9380da4781d1bb5d61eccf20e963d2caf2452d059c9fce184c6d56272743597b",
+      "bytes": 171216614,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/Bookworm-Dutch-2.1.0-mac-x64.zip"
+    },
+    "Bookworm-Dutch-2.1.0-web.zip": {
+      "sha256": "e577c292d835c52bc7bd753ded1f3de4555eb4db2ee1de57c135aad8f2b26d32",
+      "bytes": 75068634,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/Bookworm-Dutch-2.1.0-web.zip"
+    },
+    "Bookworm-Dutch-2.1.0-win-x64.zip": {
+      "sha256": "542b317c306dd4d5395d5c934a4f272ac8b8683d41655ac888bb328ef5965177",
+      "bytes": 190466658,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/Bookworm-Dutch-2.1.0-win-x64.zip"
+    },
+    "SHA256SUMS": {
+      "sha256": "a3ed25177b9cc24a4414c9e8b6a7958f001ee25b6310de8aef5fdc91dfc02b94",
+      "bytes": 607,
+      "url": "https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/download/v2.1.0/SHA256SUMS"
+    }
+  },
+  "gitlab": {
+    "Bookworm-Dutch-2.1.0-linux-x64.tar.gz": {
+      "sha256": "d757eedfa123b3bbf8f83a62cfbab9b41a4dc249bacf6a805c2f6e69b5942a25",
+      "bytes": 156216310,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/Bookworm-Dutch-2.1.0-linux-x64.tar.gz"
+    },
+    "Bookworm-Dutch-2.1.0-linux-x86_64.AppImage": {
+      "sha256": "4a5dc573e8cc9a5b9c002752da8ec4f8f2f9595a16b467752e5ce370c18da2fd",
+      "bytes": 154535876,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/Bookworm-Dutch-2.1.0-linux-x86_64.AppImage"
+    },
+    "Bookworm-Dutch-2.1.0-mac-arm64.zip": {
+      "sha256": "3d04d997b1bbb0bb838ae857f498522808222c85c23f3f2ecf9c8e6b818699b2",
+      "bytes": 165568195,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/Bookworm-Dutch-2.1.0-mac-arm64.zip"
+    },
+    "Bookworm-Dutch-2.1.0-mac-x64.zip": {
+      "sha256": "9380da4781d1bb5d61eccf20e963d2caf2452d059c9fce184c6d56272743597b",
+      "bytes": 171216614,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/Bookworm-Dutch-2.1.0-mac-x64.zip"
+    },
+    "Bookworm-Dutch-2.1.0-web.zip": {
+      "sha256": "e577c292d835c52bc7bd753ded1f3de4555eb4db2ee1de57c135aad8f2b26d32",
+      "bytes": 75068634,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/Bookworm-Dutch-2.1.0-web.zip"
+    },
+    "Bookworm-Dutch-2.1.0-win-x64.zip": {
+      "sha256": "542b317c306dd4d5395d5c934a4f272ac8b8683d41655ac888bb328ef5965177",
+      "bytes": 190466658,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/Bookworm-Dutch-2.1.0-win-x64.zip"
+    },
+    "SHA256SUMS": {
+      "sha256": "a3ed25177b9cc24a4414c9e8b6a7958f001ee25b6310de8aef5fdc91dfc02b94",
+      "bytes": 607,
+      "url": "https://gitlab.com/api/v4/projects/90048580/packages/generic/bookworm-dutch/v2.1.0/SHA256SUMS"
+    }
+  }
+}

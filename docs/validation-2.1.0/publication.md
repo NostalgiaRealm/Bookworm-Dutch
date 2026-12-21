@@ -11,3 +11,29 @@ The [checksums](SHA256SUMS) cover Windows x64, Linux x64 in two formats, macOS f
 ## Website
 
 [Bookworm Dutch](https://games.nostalgiarealm.com/bookwormdutch/) and [Classic](https://games.nostalgiarealm.com/bookwormdutch/classic/) were switched after a [same-origin rehearsal](staging.json). Both previous HTML entry points and their assets were preserved in `bw210-20261221-090528/before` on the host. All 753 files matched the deployment. The [live results](README.md#public-switch) include both closed and running older browsers, a fresh start and Classic import. The existing [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) links reach the two verified addresses.
+
+## Verification after publication
+
+Both services returned 2.1.0 as their latest public release. The six packages and SHA256SUMS were downloaded without signing in from each release. All 14 downloads matched the local sizes and SHA-256 digests. The [download log](downloads.json) includes the URLs and digests. The release notes matched on each service after accounting for host-specific source links.
+
+Each fresh public clone was outside the development checkout. Both used the tagged lockfile, the same compiler and regular dependency caches. Commands ran from each clone's root with the documented toolchain in place.
+
+```sh
+npm ci --no-fund --no-audit --prefer-offline
+node scripts/verify-inputs.mjs
+npm run check:recomp
+npm test
+npm run dist:all
+npm run verify:release
+```
+
+All 119 tests passed on each clone. Both recreated all six packages. The two web trees matched the release file for file. All four desktop targets contained the same application archive as the release, SHA-256 `af89b2c5b6be8d8d1408392b2a3276be05f98b2717fb138e36efaaf6da17b3fe`. The verification covers the installed contents. Rebuilding can change ZIP timestamps, packaging metadata and signatures.
+
+Each newly built web ZIP was extracted and served over a separate local HTTPS origin. A fresh persistent Chromium profile per edition played a word, closed, reopened the same board and scored another word. The test required advancing unmuted music, a decoded effect playing on a running audio context, no script errors and no external HTTP dependencies.
+
+| Source | Edition | First score | After browser restart |
+| --- | --- | --- | --- |
+| GitHub | Recompiled | NEE, 120 | TEE, 270 |
+| GitHub | Classic site | ENE, 120 | NEE, 240 |
+| GitLab | Recompiled | ARE, 150 | IAT, 300 |
+| GitLab | Classic site | OEI, 120 | ENE, 240 |
