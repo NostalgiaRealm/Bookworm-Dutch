@@ -1,6 +1,6 @@
 # Bookworm Dutch 2.1.2 verification
 
-[Release notes](notes.md) · [SHA-256 checksums](SHA256SUMS) · [Build guide](../builds.md) · [Hosting guide](../hosting.md)
+[Release notes](notes.md) · [Public downloads and independent builds](publication.md) · [SHA-256 checksums](SHA256SUMS) · [Build guide](../builds.md) · [Hosting guide](../hosting.md)
 
 ## Music and effects
 
