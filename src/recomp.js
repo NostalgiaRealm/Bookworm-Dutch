@@ -1,3 +1,4 @@
+import {wasmBytes} from './download.js';
 // The same module runs in Electron, browsers (including a subdirectory) and Node tests.
 const source = new URL('./generated/bookworm.wasm', import.meta.url);
 async function readModule(url) {
@@ -5,9 +6,7 @@ async function readModule(url) {
     const fs = 'node:fs/promises';
     return (await import(/* @vite-ignore */ fs)).readFile(url);
   }
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`Bookworm WebAssembly: HTTP ${response.status}`);
-  return response.arrayBuffer();
+  return wasmBytes(url);
 }
 
 const hooks = new Map(), calls = new Map();

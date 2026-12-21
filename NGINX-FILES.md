@@ -1,17 +1,12 @@
-# Files to copy to the nginx server
+# Bookworm Dutch 2.1.0
 
-Copy these items from the project's `dist/` folder into your nginx website's configured document root:
-
-- `index.html`
-- The entire `assets/` folder, including the generated `bookworm-*.wasm` file and all subfolders.
-
-Keep this structure on the server:
+Copy the contents of `release/Bookworm-Dutch-2.1.0-web.zip` to the website directory.
 
 ```text
-<nginx document root>/
+bookwormdutch/
 ├── index.html
-└── assets/
-    └── all files and subfolders from dist/assets/
+├── assets/           (all files and subfolders)
+└── classic/
+    ├── index.html
+    └── assets/       (all files and subfolders)
 ```
-
-Copy the contents of `dist/`, not the enclosing `dist` folder. No other project files or folders are needed.

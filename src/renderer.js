@@ -1,5 +1,5 @@
 import {BonusPanel,LexSpring,glowPhases,spinFrame,floatingAlpha,particleState} from './native-animation.js';
-const BASE=import.meta.env?.BASE_URL??'/';
+import {readJSON, imageURL} from './download.js';
 // Native Lex table 0x4e2c30; duration units are two 10ms updates.
 const LEX_SEQUENCES=[
   [["lex_slurp_1",2],["lex_slurp_2",2],["lex_slurp_3",2],["lex_slurp_4",2],["lex_slurp_5",2],["lex_slurp_6",2],["lex_slurp_7",2],["lex_slurp_8",2]],
@@ -45,7 +45,7 @@ export function tilePosition(i){let c=6;while(OFFSETS[c]>i)c--;return {column:c,
 export class Renderer{
   constructor(canvas){this.canvas=canvas;this.ctx=canvas.getContext('2d');this.images={};this.fonts={};this.tintCache=new Map();this.animations=new Map();this.particles=[];this.lastBoard=new Map();this.message=null;this.reaction=null;this.lastFrameTime=null;this.burning=[];this.fedTiles=[];this.previousTiles=new Map();this.feeding=null;this.blinkUntil=0;this.lexTickTime=null;this.countdownMessages=[];this.clock=null;this.lexSpring=new LexSpring();this.lexHover=false;this.lexGlow=0;this.sweatStartTick=0;this.lexDanger=false;this.spin=null;this.visualEpoch=0;this.gameOverTransition=null;this.nativeParticles=[];this.bonusPanel=new BonusPanel()}
   setTime(time){this.clock=time;return this;}
-  resetGame(){this.animations.clear();this.particles=[];this.lastBoard.clear();this.previousTiles.clear();this.message=null;this.reaction=null;this.lastFrameTime=null;this.burning=[];this.fedTiles=[];this.feeding=null;this.blinkUntil=0;this.lexTickTime=this.now();this.countdownMessages=[];this.lexSpring=new LexSpring();this.lexSpring.time=this.now();this.lexHover=false;this.lexGlow=0;this.sweatStartTick=0;this.lexDanger=false;this.spin=null;this.visualEpoch=this.now();this.gameOverTransition=null;this.nativeParticles=[];this.hoverShown=false;this.hoverStarted=null;this.hoverDelay=0;this.animationDuration=0;this.bonusPanel=new BonusPanel();}
+  resetGame(){this.strips=null;this.lastStrips=null;this.animations.clear();this.particles=[];this.lastBoard.clear();this.previousTiles.clear();this.message=null;this.reaction=null;this.lastFrameTime=null;this.burning=[];this.fedTiles=[];this.feeding=null;this.blinkUntil=0;this.lexTickTime=this.now();this.countdownMessages=[];this.lexSpring=new LexSpring();this.lexSpring.time=this.now();this.lexHover=false;this.lexGlow=0;this.sweatStartTick=0;this.lexDanger=false;this.spin=null;this.visualEpoch=this.now();this.gameOverTransition=null;this.nativeParticles=[];this.hoverShown=false;this.hoverStarted=null;this.hoverDelay=0;this.animationDuration=0;this.bonusPanel=new BonusPanel();}
   now(){return this.clock??performance.now();}
   setLexTarget(x=60,y=210){this.lexSpring.target(x,y);}
   setLexHover(hover){if(hover&&!this.lexHover){this.hoverStarted=this.now();this.hoverDelay=this.hoverShown?750:0;}this.lexHover=!!hover;}
@@ -74,9 +74,25 @@ export class Renderer{
     return 1600;
   }
   async load(){
-    const [manifest,metrics]=await Promise.all([fetch(BASE+'assets/manifest.json').then(r=>r.json()),fetch(BASE+'assets/fonts/metrics.json').then(r=>r.json())]);
-    this.manifest=manifest;this.fonts=metrics;
-    await Promise.all([...Object.entries(manifest.images).map(([k,v])=>[k,v.url]),...Object.entries(metrics).map(([k,v])=>['font:'+k,v.image])].map(async([key,path])=>{const image=new Image();image.src=BASE+path;await image.decode();this.images[key]=image}));
+    const [manifest,metrics] = await Promise.all([readJSON('manifest.json'),readJSON('fonts/metrics.json')]);
+    this.manifest = manifest;
+    this.fonts = metrics;
+    const sheets = [...Object.entries(manifest.images).map(([k,v])=>[k,v.url]),
+      ...Object.entries(metrics).map(([k,v])=>['font:'+k,v.image])];
+    // Bound the number of simultaneous decoders on memory-constrained phones.
+    const decode = async () => {
+      while (sheets.length) {
+        const [key,path] = sheets.shift();
+        const image = new Image();
+        const url = await imageURL(path.slice('assets/'.length));
+        try {
+          image.src = url;
+          await image.decode();
+          this.images[key] = image;
+        } finally { URL.revokeObjectURL(url); }
+      }
+    };
+    await Promise.all(Array.from({length:6}, decode));
   }
   tinted(key,color){const id=key+color;if(this.tintCache.has(id))return this.tintCache.get(id);const img=this.images[key];if(!img)return null;const out=document.createElement('canvas');out.width=img.width;out.height=img.height;const c=out.getContext('2d');c.drawImage(img,0,0);c.globalCompositeOperation=key==='font:CourierFinalDraft20Bold'?'multiply':'source-in';c.fillStyle=color;c.fillRect(0,0,out.width,out.height);if(key==='font:CourierFinalDraft20Bold'){c.globalCompositeOperation='destination-in';c.drawImage(img,0,0);}this.tintCache.set(id,out);return out}
   image(name,x,y,w,h){const image=this.images[name];if(image)this.ctx.drawImage(image,x,y,w??image.width,h??image.height)}
@@ -236,6 +252,72 @@ export class Renderer{
     c.drawImage(a,0,phase.fire1*57,28,57,x+28,y,28,57);c.drawImage(a,28,phase.fire1*57,28,57,x,y,28,57);c.restore();
   }
   additive(name,x,y,alpha=1,w,h){this.ctx.save();this.ctx.globalCompositeOperation='lighter';this.ctx.globalAlpha=alpha;this.image(name,x,y,w,h);this.ctx.restore()}
+  tileFace(ctx,tile,x,y,selected,scorched){
+      const type=scorched?'_charred':tile.type==='normal'?'':('_'+tile.type),gem=tile.type==='diamond'||tile.type==='sapphire';
+      ctx.save();if(gem&&!scorched)ctx.globalAlpha=176/255;
+      ctx.drawImage(this.images['tile'+type+(selected&&!scorched?'_hilite':'')],0,0,57,57,x,y,57,57);ctx.restore();
+      const char=tile.letter==='QU'?'Q':tile.letter;
+      const letters=this.tinted('font_tile_letters',scorched?'#b0b0b0':selected?(tile.type==='gold'?'#b0b0b0':'#ffffff'):'#000000');
+      if(char.length===1&&letters){const n=char.charCodeAt(0)-65;ctx.drawImage(letters,0,n*59,59,59,x,y,59,59)}
+      const value=tile.value??this.letterValues?.[char]??1;
+      if(value>0){const digits=this.images.font_tile_digits;ctx.drawImage(digits,0,Math.min(9,value)*15,15,15,x+39,y+38,15,15)}
+  }
+  tileGlow(board,i,p,x,y,time,scorched,gem){
+      const tile=board[i];
+      const phase=glowPhases(time-this.visualEpoch);
+      if(!scorched&&tile.type==='green')this.additive('tile_green_glow',x-7,y-7,phase.green);
+      if(!scorched&&(tile.type==='gold'||gem))this.additive('tile_gold_glow',x-11,y-11,phase.gold);
+      if(!scorched&&tile.type==='fire')this.fireEffects(x,y,time-this.visualEpoch);
+      else if(!scorched&&p.row>0&&board[i-1]?.type==='fire'&&tile.heat>0)this.additive('tile_fire_glow',x-7,y-7,phase.fire*phase.fire);
+      if(!scorched&&gem)this.additive('tile_gemhilite',x,y);
+  }
+  // Draw stationary faces once at the current backing resolution.
+  // End each strip before an animated tile so additive glows remain behind
+  // later letters, exactly as in the direct, moving-board path.
+  stationary(board,time){
+    const scale=this.canvas.width/640;
+    let cache=this.strips;
+    if(!cache || cache.scale!==scale || !board.every((t,i)=>{
+      const old=cache.tiles[i];
+      return old && t.id===old.id && t.type===old.type && t.letter===old.letter &&
+        t.value===old.value && t.heat===old.heat;
+    })){
+      const tiles=board.map(t=>({...t}));
+      cache=this.strips={tiles,scale,parts:[]};
+      for(let i=0;i<tiles.length;){
+        const p=tilePosition(i);
+        const plain=k=>tiles[k].type==='normal' && !(tiles[k].heat>0);
+        if(!plain(i)){
+          cache.parts.push({i,p});
+          i++;
+          continue;
+        }
+        let end=i+1;
+        while(end<tiles.length && tilePosition(end).column===p.column && plain(end))end++;
+        const strip=document.createElement('canvas');
+        strip.width=59*scale;
+        strip.height=((end-i)*57+2)*scale;
+        const ctx=strip.getContext('2d');
+        ctx.scale(scale,scale);
+        for(let k=i;k<end;k++)this.tileFace(ctx,tiles[k],0,(k-i)*57,false,false);
+        cache.parts.push({p,strip});
+        i=end;
+      }
+    }
+    for(const {p,strip,i} of cache.parts){
+      if(strip)this.ctx.drawImage(strip,p.x,p.y,59,strip.height/scale);
+      else {
+        const tile=board[i];
+        this.tileFace(this.ctx,tile,p.x,p.y,false,false);
+        this.tileGlow(board,i,p,p.x,p.y,time,false,tile.type==='diamond'||tile.type==='sapphire');
+      }
+    }
+    if(this.lastStrips!==cache){
+      this.lastBoard=new Map(cache.tiles.map((t,i)=>[t.id,tilePosition(i)]));
+      this.previousTiles=new Map(cache.tiles.map(t=>[t.id,t]));
+      this.lastStrips=cache;
+    }
+  }
   board(state,preview,time,highlight=''){
     this.setTime(time);const death=this.gameOverTransition,scorched=state.gameOver&&!!death&&time>=death.charAt;this.begin();this.image(scorched?'backdrop_board_scorched':'backdrop_board',0,0);
     this.text(state.score.toLocaleString('en-US'),109,30,{font:'GoldScore',align:'center',maxWidth:190});
@@ -252,34 +334,29 @@ export class Renderer{
     if(panel.y<480){this.image('backdrop_bonus',10,panel.y);if(panel.word)this.text(panel.word,112,panel.y+25,{font:'CourierFinalDraft20Bold',color:'#d8c22e',align:'center',maxWidth:194});
       if(panel.glow>0&&!state.gameOver){const wave=Math.cos((panel.tick%48)/48*-6.28318)*2.5;this.ctx.save();this.ctx.globalAlpha=Math.min(1,panel.glow);this.image('bonusarrow_left',Math.trunc(4+wave),panel.y);this.image('bonusarrow_right',Math.trunc(200-wave),panel.y);this.image('bonusarrow_top',100,Math.trunc(panel.y-38+wave));this.ctx.restore();}}
 
-    const boardPositions=new Map();
-    for(let i=0;i<state.board.length;i++){
-      let tile=state.board[i];const p=tilePosition(i);boardPositions.set(tile.id,p);let {x,y}=p;
-      const anim=this.animations.get(tile.id);if(anim){const ticks=Math.max(0,Math.floor((time-anim.time)/10));x=anim.fromX;y=Math.min(p.y,anim.fromY+(anim.velocity??0)*ticks+.1*ticks*(ticks+1));if(time-anim.time>=anim.duration){x=p.x;y=p.y;this.animations.delete(tile.id)}}
-      const selected=state.selected.includes(i),match=highlight&&tile.letter.startsWith(highlight);
-      // Native even columns include an unused row0 above the visible seven tiles.
-      const spin=this.spin&&tile.type!=='fire'?spinFrame(time-this.spin.time,p.column,p.row+(p.column%2?0:1)):0;
-      if(this.spin&&time-this.spin.time<1000&&spin<=0)tile=this.spin.old.get(tile.id)??tile;
-      if(this.spin&&time-this.spin.time<1000&&spin>0&&spin<8){this.ctx.drawImage(this.images.tile_spin_fx,0,(spin-1)*57,57,57,x,y,57,57);continue;}
-      const type=scorched?'_charred':tile.type==='normal'?'':('_'+tile.type),gem=tile.type==='diamond'||tile.type==='sapphire';
-      this.ctx.save();if(gem&&!scorched)this.ctx.globalAlpha=176/255;
-      this.ctx.drawImage(this.images['tile'+type+(selected&&!scorched?'_hilite':'')],0,0,57,57,x,y,57,57);this.ctx.restore();
-      const char=tile.letter==='QU'?'Q':tile.letter;
-      const letters=this.tinted('font_tile_letters',scorched?'#b0b0b0':selected?(tile.type==='gold'?'#b0b0b0':'#ffffff'):'#000000');
-      if(char.length===1&&letters){const n=char.charCodeAt(0)-65;this.ctx.drawImage(letters,0,n*59,59,59,x,y,59,59)}
-      const value=tile.value??this.letterValues?.[char]??1;
-      if(value>0){const digits=this.images.font_tile_digits;this.ctx.drawImage(digits,0,Math.min(9,value)*15,15,15,x+39,y+38,15,15)}
-      if(match){this.ctx.strokeStyle='#ecff2f';this.ctx.lineWidth=3;this.ctx.strokeRect(x+3,y+3,51,51);this.ctx.fillStyle='#faff0033';this.ctx.fillRect(x+3,y+3,51,51)}
-      const phase=glowPhases(time-this.visualEpoch);
-      if(!scorched&&tile.type==='green')this.additive('tile_green_glow',x-7,y-7,phase.green);
-      if(!scorched&&(tile.type==='gold'||gem))this.additive('tile_gold_glow',x-11,y-11,phase.gold);
-      if(!scorched&&tile.type==='fire')this.fireEffects(x,y,time-this.visualEpoch);
-      else if(!scorched&&p.row>0&&state.board[i-1]?.type==='fire'&&tile.heat>0)this.additive('tile_fire_glow',x-7,y-7,phase.fire*phase.fire);
-      if(!scorched&&gem)this.additive('tile_gemhilite',x,y);
+    if(!scorched && !highlight && !state.selected.length && !this.animations.size &&
+        (!this.spin || time-this.spin.time>=1000)){
+      this.stationary(state.board,time);
+    }else{
+      this.lastStrips=null;
+      const boardPositions=new Map();
+      for(let i=0;i<state.board.length;i++){
+        let tile=state.board[i];const p=tilePosition(i);boardPositions.set(tile.id,p);let {x,y}=p;
+        const anim=this.animations.get(tile.id);if(anim){const ticks=Math.max(0,Math.floor((time-anim.time)/10));x=anim.fromX;y=Math.min(p.y,anim.fromY+(anim.velocity??0)*ticks+.1*ticks*(ticks+1));if(time-anim.time>=anim.duration){x=p.x;y=p.y;this.animations.delete(tile.id)}}
+        const selected=state.selected.includes(i),match=highlight&&tile.letter.startsWith(highlight);
+        // Native even columns include an unused row0 above the visible seven tiles.
+        const spin=this.spin&&tile.type!=='fire'?spinFrame(time-this.spin.time,p.column,p.row+(p.column%2?0:1)):0;
+        if(this.spin&&time-this.spin.time<1000&&spin<=0)tile=this.spin.old.get(tile.id)??tile;
+        if(this.spin&&time-this.spin.time<1000&&spin>0&&spin<8){this.ctx.drawImage(this.images.tile_spin_fx,0,(spin-1)*57,57,57,x,y,57,57);continue;}
+        const gem=tile.type==='diamond'||tile.type==='sapphire';
+        this.tileFace(this.ctx,tile,x,y,selected,scorched);
+        if(match){this.ctx.strokeStyle='#ecff2f';this.ctx.lineWidth=3;this.ctx.strokeRect(x+3,y+3,51,51);this.ctx.fillStyle='#faff0033';this.ctx.fillRect(x+3,y+3,51,51)}
+        this.tileGlow(state.board,i,p,x,y,time,scorched,gem);
 
+      }
+      this.lastBoard=boardPositions;
+      this.previousTiles=new Map(state.board.map(t=>[t.id,{...t}]));
     }
-    this.lastBoard=boardPositions;
-    this.previousTiles=new Map(state.board.map(t=>[t.id,{...t}]));
     for(let j=1;j<state.selected.length;j++){
       const a=tilePosition(state.selected[j-1]),b=tilePosition(state.selected[j]),x=(a.x+b.x)/2+28,y=(a.y+b.y)/2+28;
       const up=b.y<a.y,rect=b.x===a.x?(up?[29,0,20,24]:[29,61,20,22]):b.x<a.x?(up?[0,15,20,20]:[0,50,21,20]):(up?[54,15,21,20]:[54,50,21,21]);

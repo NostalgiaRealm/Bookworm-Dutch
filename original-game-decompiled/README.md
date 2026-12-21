@@ -1,6 +1,6 @@
 # Complete gameplay-image decompilation corpus
 
-This local research corpus analyzes the entire retained Dutch Bookworm gameplay
+This research corpus analyzes the entire retained Dutch Bookworm gameplay
 PE image with Ghidra. It is generated inspection pseudocode, not the developers'
 original source and not a buildable C/C++ reconstruction. Version 2.0 uses the export to identify function entries during capture. The website and Electron load the resulting Wasm without the original image or analysis files.
 
@@ -71,10 +71,9 @@ Hopper entry observations are covered, including observations inside a larger
 Ghidra function. The corpus contains 279,865 decoded instructions, 1,974 strings,
 and 91,655 references. See [the coverage record](docs/coverage.md).
 
-Only this README, explanatory documents and repeatable scripts are eligible for
-source control. `.gitignore` keeps original bytes, analysis databases, dumps,
-exports, logs and local manifests private. Regenerating this analysis corpus requires the matching
-privately retained input image and a local Ghidra installation.
+The [reviewed export](reviewed/) includes the aggregate [pseudocode](reviewed/full_decompilation.c), [disassembly](reviewed/assembly.tsv), [function index](reviewed/functions.tsv), calls, references, coverage and failure ledgers. Per-function paths in the index refer to the full local research tree. Look up an address in the aggregate files for the corresponding public entry. The [inventory](reviewed/SHA256SUMS) can be checked with `node scripts/verify-inputs.mjs` from the repository root.
+
+The 2.1.0 review retained 13 byte-identical aggregate text outputs and removed the absolute input path from the summary. The export can be reproduced from the matching local research results with `python3 original-game-decompiled/scripts/reviewed-export.py`. The process image contains writable runtime data. It, raw REA snapshots, workstation paths, original installation, analysis databases, private logs and duplicate per-function files stay outside the public release. Runtime builds do not need any of them.
 
 ## Coverage limits
 
@@ -87,5 +86,4 @@ an exhaustive catalog proves runtime reachability or 100% parity with the port.
 
 Scope is this supplied gameplay image, including its linked engine/runtime code.
 The encrypted wrapper, third-party Windows libraries, installer and game media
-are not silently counted as decompiled modules. This corpus and its raw artifacts
-remain local; this task does not publish or package them.
+are not silently counted as decompiled modules. The research export is excluded from all playable packages.

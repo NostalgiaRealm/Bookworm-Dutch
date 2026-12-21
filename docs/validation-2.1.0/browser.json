@@ -1,0 +1,732 @@
+{
+  "release": "2.1.0",
+  "scope": "First 2.1.0 release candidate on loopback before the score-label, deferred cue and Android rendering refinements. Playwright persistent profiles. Touch is simulated in desktop Chromium.",
+  "routes": {
+    "recomp": "/bookwormdutch/",
+    "classic": "/bookwormdutch/classic/"
+  },
+  "method": {
+    "gameplay": "scripts/play-route.mjs with scripts/play-player.mjs. Each run uses a new profile and reopens it after saving both modes.",
+    "restartChecks": [
+      "active player and name",
+      "hints and tutorial preferences",
+      "sound level",
+      "score table",
+      "Classic and Action board fingerprints",
+      "no write to the other edition"
+    ],
+    "audio": "Each session needed nonzero Web Audio output and an advancing unmuted music clock.",
+    "heap": "Chromium performance.memory samples at recorded events. These omit other process memory and can miss peaks between events.",
+    "saveSafety": "scripts/check-save-safety.mjs with isolated storage, including damaged fixtures.",
+    "limits": "scripts/check-limits.mjs on a local server. Counts include retries. The cold count ends at the title, the transition count starts after player creation and ends after the first word. The old limited run passes when the loading failure is reproduced."
+  },
+  "runs": [
+    {
+      "edition": "recomp",
+      "bundle": "index-Jm4XLQWP.js",
+      "browser": "chromium",
+      "version": "145.0.7632.6",
+      "input": "mouse",
+      "scope": "full",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:38:45.918Z",
+      "durationMs": 39350,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "FDA"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "DRIELEDIGE",
+        "RIJPTE",
+        "KIEKT",
+        "WOERD",
+        "VAR",
+        "DAME",
+        "NOK",
+        "ION",
+        "REN"
+      ],
+      "actionWords": [
+        "OOI",
+        "ERA",
+        "DAN"
+      ],
+      "coverage": {
+        "levelUp": true,
+        "quWord": false,
+        "gem": true,
+        "gemUsed": true,
+        "bonus": true,
+        "fire": true,
+        "shuffle": true
+      },
+      "levelUpScores": [
+        4040,
+        7040
+      ],
+      "bonusPoints": {
+        "VAR": 1000
+      },
+      "gameOverScore": 7860,
+      "highScoreCheckedAgainAfterRestart": true,
+      "newGameAfterLoss": true,
+      "restart": {
+        "classicScore": 150,
+        "actionScore": 420,
+        "nextClassicWord": "NES",
+        "nextClassicScore": 300
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 1.10265,
+          "musicSeconds": 15.053
+        },
+        {
+          "effectPeak": 0.91511,
+          "musicSeconds": 0.649
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0,
+      "jsHeapBytes": {
+        "highestSample": 126814358,
+        "at": "resize",
+        "limit": 4294967296,
+        "samples": 52
+      }
+    },
+    {
+      "edition": "recomp",
+      "bundle": "index-Jm4XLQWP.js",
+      "browser": "chromium",
+      "version": "145.0.7632.6",
+      "input": "touch",
+      "scope": "full",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:34:34.649Z",
+      "durationMs": 61703,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "390x844",
+        "844x390",
+        "390x844"
+      ],
+      "rejectedWords": [
+        "KII",
+        "KII"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "QUO",
+        "CAFE",
+        "HEERSEN",
+        "DELFT",
+        "SJEIK",
+        "OPREK",
+        "NAM",
+        "DORS",
+        "DAG",
+        "ENE",
+        "OOT"
+      ],
+      "actionWords": [
+        "IER",
+        "NOR",
+        "AIR"
+      ],
+      "coverage": {
+        "qu": true,
+        "levelUp": true,
+        "quWord": true,
+        "accentWord": "café",
+        "gem": true,
+        "gemUsed": true,
+        "bonus": true,
+        "fire": true,
+        "shuffle": true
+      },
+      "levelUpScores": [
+        3430
+      ],
+      "bonusPoints": {
+        "NAM": 1000
+      },
+      "gameOverScore": 6640,
+      "highScoreCheckedAgainAfterRestart": true,
+      "newGameAfterLoss": true,
+      "restart": {
+        "classicScore": 150,
+        "actionScore": 450,
+        "nextClassicWord": "ARA",
+        "nextClassicScore": 300
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 1.10265,
+          "musicSeconds": 18.205
+        },
+        {
+          "effectPeak": 0.82469,
+          "musicSeconds": 0.655
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0,
+      "jsHeapBytes": {
+        "highestSample": 130190053,
+        "at": "resize",
+        "limit": 4294967296,
+        "samples": 53
+      }
+    },
+    {
+      "edition": "recomp",
+      "bundle": "index-Jm4XLQWP.js",
+      "browser": "Chrome",
+      "version": "159.0.8154.112",
+      "input": "mouse",
+      "scope": "smoke",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:38:36.342Z",
+      "durationMs": 9305,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "EAF"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "ION"
+      ],
+      "actionWords": [
+        "OEI",
+        "ION",
+        "ERA"
+      ],
+      "restart": {
+        "classicScore": 120,
+        "actionScore": 390,
+        "nextClassicWord": "AAN",
+        "nextClassicScore": 240
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 0.88277,
+          "musicSeconds": 3.018
+        },
+        {
+          "effectPeak": 0.80834,
+          "musicSeconds": 0.647
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0,
+      "jsHeapBytes": {
+        "highestSample": 52036346,
+        "at": "word",
+        "limit": 4395630592,
+        "samples": 18
+      }
+    },
+    {
+      "edition": "recomp",
+      "bundle": "index-Jm4XLQWP.js",
+      "browser": "firefox",
+      "version": "146.0.1",
+      "input": "mouse",
+      "scope": "smoke",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:35:47.363Z",
+      "durationMs": 10960,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "ONI"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "AAI"
+      ],
+      "actionWords": [
+        "ENE",
+        "NIS",
+        "REN"
+      ],
+      "restart": {
+        "classicScore": 120,
+        "actionScore": 420,
+        "nextClassicWord": "NEE",
+        "nextClassicScore": 240
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 0.89412,
+          "musicSeconds": 3.044
+        },
+        {
+          "effectPeak": 0.91506,
+          "musicSeconds": 0.789
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0
+    },
+    {
+      "edition": "recomp",
+      "bundle": "index-Jm4XLQWP.js",
+      "browser": "webkit",
+      "version": "26.0",
+      "input": "mouse",
+      "scope": "smoke",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:37:45.614Z",
+      "durationMs": 16466,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "STW"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "NEE"
+      ],
+      "actionWords": [
+        "ENE",
+        "IAT",
+        "AIR"
+      ],
+      "restart": {
+        "classicScore": 120,
+        "actionScore": 420,
+        "nextClassicWord": "AAS",
+        "nextClassicScore": 270
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 0.86907,
+          "musicSeconds": 5.398
+        },
+        {
+          "effectPeak": 0.80203,
+          "musicSeconds": 0.704
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0
+    },
+    {
+      "edition": "classic",
+      "bundle": "index-Bj1hypyh.js",
+      "browser": "chromium",
+      "version": "145.0.7632.6",
+      "input": "mouse",
+      "scope": "full",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:39:25.843Z",
+      "durationMs": 35594,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "TMR"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "QUO",
+        "KREUKELIGE",
+        "DELG",
+        "WAM",
+        "POT",
+        "GIL",
+        "OIR",
+        "OEI",
+        "EEN"
+      ],
+      "actionWords": [
+        "OEI",
+        "EEN",
+        "NAR"
+      ],
+      "coverage": {
+        "qu": true,
+        "levelUp": true,
+        "quWord": true,
+        "gem": true,
+        "gemUsed": true,
+        "bonus": true,
+        "fire": true,
+        "shuffle": true
+      },
+      "levelUpScores": [
+        3880
+      ],
+      "bonusPoints": {
+        "POT": 1000
+      },
+      "gameOverScore": 6490,
+      "highScoreCheckedAgainAfterRestart": true,
+      "newGameAfterLoss": true,
+      "restart": {
+        "classicScore": 120,
+        "actionScore": 390,
+        "nextClassicWord": "ENE",
+        "nextClassicScore": 240
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 1.19042,
+          "musicSeconds": 12.111
+        },
+        {
+          "effectPeak": 0.80834,
+          "musicSeconds": 0.633
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0,
+      "jsHeapBytes": {
+        "highestSample": 59704140,
+        "at": "word",
+        "limit": 4294967296,
+        "samples": 51
+      }
+    },
+    {
+      "edition": "classic",
+      "bundle": "index-Bj1hypyh.js",
+      "browser": "chromium",
+      "version": "145.0.7632.6",
+      "input": "touch",
+      "scope": "smoke",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:40:01.877Z",
+      "durationMs": 15979,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "390x844",
+        "844x390",
+        "390x844"
+      ],
+      "rejectedWords": [
+        "PKG",
+        "PKG"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "NEE"
+      ],
+      "actionWords": [
+        "ION",
+        "DEO",
+        "OIR"
+      ],
+      "restart": {
+        "classicScore": 120,
+        "actionScore": 420,
+        "nextClassicWord": "ERE",
+        "nextClassicScore": 270
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 0.88467,
+          "musicSeconds": 6.776
+        },
+        {
+          "effectPeak": 0.91511,
+          "musicSeconds": 0.944
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0,
+      "jsHeapBytes": {
+        "highestSample": 57665896,
+        "at": "windowed",
+        "limit": 4294967296,
+        "samples": 21
+      }
+    },
+    {
+      "edition": "classic",
+      "bundle": "index-Bj1hypyh.js",
+      "browser": "firefox",
+      "version": "146.0.1",
+      "input": "mouse",
+      "scope": "smoke",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:38:02.413Z",
+      "durationMs": 10830,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "EIT"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "NEE"
+      ],
+      "actionWords": [
+        "ENE",
+        "OEI",
+        "OOI"
+      ],
+      "restart": {
+        "classicScore": 120,
+        "actionScore": 360,
+        "nextClassicWord": "ARE",
+        "nextClassicScore": 270
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 0.8757,
+          "musicSeconds": 3.035
+        },
+        {
+          "effectPeak": 0.80575,
+          "musicSeconds": 0.784
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0
+    },
+    {
+      "edition": "classic",
+      "bundle": "index-Bj1hypyh.js",
+      "browser": "webkit",
+      "version": "26.0",
+      "input": "mouse",
+      "scope": "smoke",
+      "status": "passed",
+      "startedUTC": "2026-12-21T08:38:13.531Z",
+      "durationMs": 22356,
+      "dictionaryEntries": 176221,
+      "firstTutorial": true,
+      "optionsVolume": 79,
+      "fullscreenRoundTrip": true,
+      "viewportsWith52SeparateTiles": [
+        "960x640"
+      ],
+      "rejectedWords": [
+        "FRO"
+      ],
+      "feedback": "Dat woord staat niet in het woordenboek.",
+      "acceptedClassicWordsBeforeRestart": [
+        "DAN"
+      ],
+      "actionWords": [
+        "DEN",
+        "AAN",
+        "NIS"
+      ],
+      "restart": {
+        "classicScore": 150,
+        "actionScore": 420,
+        "nextClassicWord": "TOE",
+        "nextClassicScore": 300
+      },
+      "audioBySession": [
+        {
+          "effectPeak": 1.15191,
+          "musicSeconds": 5.333
+        },
+        {
+          "effectPeak": 0.80203,
+          "musicSeconds": 0.398
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "failedRequests": 0
+    }
+  ],
+  "saveSafety": {
+    "recomp": {
+      "staleClosePreserved": true,
+      "resumedAfterClose": true,
+      "concurrentSettingsPreserved": true,
+      "failedResumePreserved": true,
+      "replacedOnConfirmationAndResumed": true,
+      "unreadableLibraryPreserved": true,
+      "downloadedExactBytesAndReset": true,
+      "browser": "145.0.7632.6"
+    },
+    "classic": {
+      "staleClosePreserved": true,
+      "resumedAfterClose": true,
+      "concurrentSettingsPreserved": true,
+      "failedResumePreserved": true,
+      "replacedOnConfirmationAndResumed": true,
+      "unreadableLibraryPreserved": true,
+      "downloadedExactBytesAndReset": true,
+      "browser": "145.0.7632.6"
+    }
+  },
+  "limits": {
+    "recomp": {
+      "previous-normal": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 211,
+          "206": 3
+        },
+        "coldRequests": 188,
+        "transitionRequests": 3,
+        "verifiedBodies": 211,
+        "savedWord": "AAN",
+        "savedScore": 120
+      },
+      "previous-limited": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 3,
+          "429": 1
+        },
+        "loadingFailureReproduced": true,
+        "pageErrors": [
+          "Bookworm WebAssembly: HTTP 429"
+        ]
+      },
+      "normal": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 9
+        },
+        "coldRequests": 6,
+        "transitionRequests": 1,
+        "verifiedBodies": 9,
+        "savedWord": "DOE",
+        "savedScore": 150
+      },
+      "limited": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 9,
+          "429": 5,
+          "503": 1
+        },
+        "coldRequests": 8,
+        "transitionRequests": 6,
+        "verifiedBodies": 9,
+        "savedWord": "ENE",
+        "savedScore": 120
+      },
+      "denied": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 9,
+          "429": 7
+        },
+        "coldRequests": 13,
+        "transitionRequests": 1,
+        "verifiedBodies": 9,
+        "savedWord": "EEN",
+        "savedScore": 120,
+        "manualRetry": "Laden van bookworm.wasm mislukt (HTTP 429). Opnieuw proberen"
+      }
+    },
+    "classic": {
+      "previous-normal": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 210,
+          "206": 3
+        },
+        "coldRequests": 187,
+        "transitionRequests": 3,
+        "verifiedBodies": 210,
+        "savedWord": "OEI",
+        "savedScore": 120
+      },
+      "previous-limited": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 5,
+          "429": 2
+        },
+        "loadingFailureReproduced": true,
+        "pageErrors": []
+      },
+      "normal": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 8
+        },
+        "coldRequests": 5,
+        "transitionRequests": 1,
+        "verifiedBodies": 8,
+        "savedWord": "ONS",
+        "savedScore": 150
+      },
+      "limited": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 8,
+          "429": 4,
+          "503": 1
+        },
+        "coldRequests": 6,
+        "transitionRequests": 6,
+        "verifiedBodies": 8,
+        "savedWord": "DOE",
+        "savedScore": 150
+      },
+      "denied": {
+        "status": "passed",
+        "httpResponses": {
+          "200": 8,
+          "429": 7
+        },
+        "coldRequests": 12,
+        "transitionRequests": 1,
+        "verifiedBodies": 8,
+        "savedWord": "OEI",
+        "savedScore": 120,
+        "manualRetry": "Laden van assets/data-47d6484a9dec603e.bin mislukt (HTTP 429). Opnieuw proberen"
+      }
+    }
+  }
+}

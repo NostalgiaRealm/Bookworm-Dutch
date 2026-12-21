@@ -21,3 +21,6 @@ Thumbs.db
 /docs/validation-1.0.0/*.json
 .env
 .env.*
+
+dist-classic/
+/parity-job

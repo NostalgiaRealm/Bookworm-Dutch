@@ -70,9 +70,14 @@ test('release coordinates apply the final drag hit even without a preceding move
 });
 
 test('release over a nonneighbor arms a quiet drag without changing the path',()=>{
-  const {engine,gesture}=setup();engine.selectPath([0,1]);gesture.begin(1);
-  assert.equal(gesture.end(51),'none');assert.deepEqual(engine.state.selected,[0,1]);
-  engine.selectPath([0,1,2]);gesture.begin(2);assert.equal(gesture.end(51),'submit');assert.deepEqual(engine.state.selected,[0,1,2]);
+  const {engine,gesture}=setup(),anchors=[];
+  const release=()=>gesture.end(51,point=>anchors.push(point));
+  engine.selectPath([0,1]);gesture.begin(1);
+  assert.equal(release(),'none');assert.deepEqual(engine.state.selected,[0,1]);
+  assert.deepEqual(anchors,[]);
+  engine.selectPath([0,1,2]);gesture.begin(2);
+  assert.equal(release(),'submit');assert.deepEqual(engine.state.selected,[0,1,2]);
+  assert.deepEqual(anchors,[{x:261,y:182}]);
 });
 
 test('releasing outside clears the selection without submitting or rejecting',()=>{

@@ -1,5 +1,9 @@
 # Additional platform validation
 
+## Version 2.1.0
+
+[Android performance](validation-2.1.0/android.md), [both browser editions](validation-2.1.0/browser.json) and [desktop packages](validation-2.1.0/desktop.md). See the [release checks](validation-2.1.0/README.md) for scope. Earlier sections below are historical.
+
 ## Version 2.0.0, December 13, 2026
 
 See [recompilation checks](recompilation.md) for results from the 2.0 web build and Electron runtime. The archived reports below document the 1.x release.

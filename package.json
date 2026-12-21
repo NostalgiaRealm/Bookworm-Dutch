@@ -2,9 +2,9 @@
   "name": "bookworm-dutch",
   "productName": "Bookworm Dutch",
   "desktopName": "bookworm-dutch.desktop",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "private": true,
-  "description": "Dutch Bookworm Deluxe static recompilation for web, Windows and Linux",
+  "description": "Dutch Bookworm Deluxe static recompilation for web, Windows, Linux and macOS",
   "author": "Bookworm Dutch port contributors",
   "license": "UNLICENSED",
   "type": "module",
@@ -22,16 +22,20 @@
     "test:android": "node scripts/diagnose-android.mjs",
     "test:webkit": "python3 scripts/diagnose-webkit.py",
     "desktop": "npm run build && electron .",
-    "dist:linux": "npm run build && electron-builder --linux AppImage tar.gz --x64",
-    "dist:web": "npm run build && node scripts/package-web.mjs",
-    "dist:win": "npm run build && electron-builder --win zip --x64",
-    "dist:win:portable": "npm run build && electron-builder --win portable --x64",
-    "dist:all": "npm run build && node scripts/package-web.mjs && electron-builder --linux AppImage tar.gz --win zip --x64"
+    "dist:linux": "npm run build && electron-builder --linux AppImage tar.gz --x64 --publish never",
+    "dist:web": "npm run build && npm run dist:classic && node scripts/package-web.mjs",
+    "dist:win": "npm run build && electron-builder --win zip --x64 --publish never",
+    "dist:win:portable": "npm run build && electron-builder --win portable --x64 --publish never",
+    "dist:all": "npm run build && npm run dist:classic && node scripts/package-web.mjs && electron-builder --linux AppImage tar.gz --win zip --x64 --publish never && electron-builder --mac --publish never && python3 scripts/package-mac.py",
+    "dist:mac": "npm run build && electron-builder --mac --publish never && python3 scripts/package-mac.py",
+    "verify:release": "node scripts/verify-release.mjs",
+    "dist:classic": "node scripts/build-classic.mjs"
   },
   "devDependencies": {
     "archiver": "8.0.0",
-    "electron": "44.7.2",
+    "electron": "44.9.2",
     "electron-builder": "26.15.3",
+    "playwright": "1.58.2",
     "vite": "8.3.4"
   },
   "build": {
@@ -77,6 +81,21 @@
     },
     "portable": {
       "artifactName": "Bookworm-Dutch-${version}-windows-${arch}-portable.exe"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "icon": "public/assets/icon.png",
+      "category": "public.app-category.word-games",
+      "identity": null,
+      "notarize": false
     }
   }
 }

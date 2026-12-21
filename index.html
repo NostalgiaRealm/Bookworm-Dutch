@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#24190c" />
-    <meta name="description" content="Bookworm Deluxe — de Nederlandse versie, voor browser, Windows en Linux." />
+    <meta name="description" content="Bookworm Deluxe — de Nederlandse versie, voor browser, Windows, macOS en Linux." />
     <title>Bookworm Deluxe — Nederlands</title>
     <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
     <link rel="apple-touch-icon" href="./assets/icon-256.png" />
@@ -17,6 +17,22 @@
       <div id="loading" role="status">De bibliotheek wordt geopend…</div>
     </main>
     <div id="announcer" class="sr-only" aria-live="polite"></div>
+    <script>
+      // The initial stylesheet and module load before the game's download queue.
+      addEventListener('error', event => {
+        const node = event.target;
+        if (node?.tagName !== 'SCRIPT' && node?.rel !== 'stylesheet') return;
+        const bar = document.createElement('div');
+        bar.id = 'download-status';
+        bar.setAttribute('role','alert');
+        bar.textContent = 'Laden van ' + (node.src || node.href).split('/').pop() + ' mislukt. ';
+        const button = document.createElement('button');
+        button.textContent = 'Opnieuw proberen';
+        button.onclick = () => location.reload();
+        bar.append(button);
+        document.body.append(bar);
+      },true);
+    </script>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

@@ -1,5 +1,9 @@
 # Windows validation
 
+## Version 2.1.0
+
+[Hands-off launches and offline restarts in fresh Wine prefixes](validation-2.1.0/desktop.md). See the [release checks](validation-2.1.0/README.md) for scope. Earlier sections below are historical.
+
 ## Version 2.0.1
 
 The extracted Windows x64 ZIP passed the [2.0.1 release checks](validation-2.0.1/README.md) under Wine 11.15 using the switches below. Native Windows remains untested.

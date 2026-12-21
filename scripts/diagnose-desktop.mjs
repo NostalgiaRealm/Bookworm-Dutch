@@ -35,7 +35,7 @@ try {
     await pause(250);
   }
   if (!report) throw new Error(`Desktop diagnostic timed out.\n${log}`);
-  const artifactDirectory = path.join(project, 'docs');
+  const artifactDirectory = process.env.BOOKWORM_SMOKE_OUTPUT || path.join(project, 'docs');
   await mkdir(artifactDirectory, { recursive: true });
   const label = process.env.BOOKWORM_SMOKE_LABEL || (isWine ? 'windows-wine' : report.platform);
   const destination = path.join(artifactDirectory, `desktop-smoke-${label}.json`);

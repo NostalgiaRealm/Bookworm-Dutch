@@ -1,15 +1,16 @@
 import './style.css';
+import {boardButton} from './tap.js';
 import {BookwormEngine,LETTER_VALUES} from './engine.js';
 import {SelectionGesture} from './selection.js';
 import {Renderer,tilePosition} from './renderer.js';
-import {PORTRAIT,usePortrait,boardToPortrait,portraitToBoard,fitStage} from './layout.js';
+import {PORTRAIT,usePortrait,boardToPortrait,portraitToBoard,fitStage,backingScale} from './layout.js';
 import {AudioManager} from './audio.js';
-import {loadLibrary,saveLibrary,addProfile,removeProfile,recordScore} from './storage.js';
+import {LIBRARY_KEY,loadLibrary,saveLibrary,libraryProblem,damagedData,recoverLibrary,addProfile,removeProfile,recordScore} from './storage.js';
 import {decorateDialog,drawBook} from './dialog-art.js';
-import {serializeBackup,parseBackup,mergeBackup,readClassicLibrary} from './backup.js';
+import {validateSave,serializeBackup,parseBackup,mergeBackup,readClassicLibrary} from './backup.js';
 import {importNativeSave,exportNativeSave,importNativeRegistry,exportNativeRegistry} from './native-save.js';
 
-const BASE=import.meta.env.BASE_URL;
+import {readJSON} from './download.js';
 const game=document.querySelector('#game'), controls=document.querySelector('#controls'), layer=document.querySelector('#dialog-layer'), announcer=document.querySelector('#announcer');
 const library=loadLibrary(undefined,readClassicLibrary), audio=new AudioManager(library.settings);
 const surface=document.createElement('canvas');surface.width=1280;surface.height=960;
@@ -24,7 +25,43 @@ const format=n=>Number(n||0).toLocaleString('nl-NL');
 const duration=n=>`${Math.floor((n||0)/60000)}:${String(Math.floor((n||0)/1000)%60).padStart(2,'0')}`;
 function announce(text){announcer.textContent=text}
 function toast(text){game.querySelector('.toast')?.remove();clearTimeout(toastTimer);const el=document.createElement('div');el.className='toast';el.textContent=text;game.append(el);toastTimer=setTimeout(()=>el.remove(),3500);announce(text)}
-function persist(){if(engine&&profile()&&!engine.state.gameOver)profile().saves[engine.state.mode]=engine.serialize();if(!saveLibrary(library))toast('Je browser kan het spel niet bewaren. Controleer de beschikbare opslagruimte.')}
+function captureGame(){
+  if(engine&&profile()&&!engine.state.gameOver)profile().saves[engine.state.mode]=engine.serialize();
+}
+function persist(){captureGame();save()}
+function save(candidate=library){
+  if(saveLibrary(library,undefined,candidate))return true;
+  const problem=libraryProblem(library);
+  if(problem==='changed'){
+    if(screen!=='title')queueMicrotask(showConflict);
+  }else if(problem!=='damaged'){
+    toast('Je browser kan het spel niet bewaren. Controleer de beschikbare opslagruimte.');
+  }
+  return false;
+}
+function showConflict(){
+  if(modal?.locked || libraryProblem(library)!=='changed')return;
+  captureGame();
+  dialog('ANDER VENSTER',`<p role="alert">Je opgeslagen gegevens zijn in een ander venster gewijzigd. Dit venster slaat niets meer op. Bewaar zo nodig eerst een kopie van je spel en laad de pagina opnieuw.</p>
+    <div class="buttons"><button id="save-copy">Kopie bewaren</button><button id="save-reload">Opnieuw laden</button></div>`);
+  modal.locked=true;
+  button('save-copy',()=>download(serializeBackup(library),'Bookworm-kopie.json','application/json'));
+  button('save-reload',()=>location.reload());
+}
+function showDamagedData(){
+  dialog('LADEN MISLUKT',`<p role="alert">Je spelersgegevens zijn onleesbaar. Ze zijn niet overschreven. Bewaar een kopie voordat je opnieuw begint.</p>
+    <div class="buttons"><button id="save-copy">Kopie bewaren</button><button id="save-reset">Opnieuw beginnen</button><button id="back">Terug</button></div>`);
+  button('save-copy',()=>download(damagedData(library),'Bookworm-herstel.json','application/json'));
+  button('back',closeDialog);
+  button('save-reset',()=>confirm('OPNIEUW BEGINNEN?', 'Alle spelers, spellen en scores van deze versie worden verwijderd. Weet je het zeker?',()=>{
+    if(recoverLibrary(library)){location.reload();return}
+    if(libraryProblem(library)==='changed')showConflict();
+    else toast('Je gegevens konden niet worden vervangen.');
+  },showDamagedData));
+}
+addEventListener('storage',event=>{
+  if((event.key===LIBRARY_KEY || event.key===null) && screen!=='title')showConflict();
+});
 function queueSounds(events=[]){for(const event of events){scheduledSounds.push({...event,time:gameTime+(event.delay??0)});audio.loadEffect(event.name)?.catch(()=>{})}}
 function animateBoard(removed=[],events=[]){renderer.setTime?.(gameTime);const animation=renderer.animateBoard(engine.state.board,removed,events);animationUntil=Math.max(animationUntil,gameTime+(animation?.duration??0));queueSounds(animation?.sounds);return animation}
 function voice(name,delay=0){if(delay)queueSounds([{name:'lex_'+name,delay}]);else audio.effect('lex_'+name);renderer.reactVoice('lex_'+name,gameTime+delay)}
@@ -34,11 +71,18 @@ function resize(){
   const old=portrait;portrait=usePortrait(w,h,screen);stage=fitStage(w,h,portrait,screen);
   if(portrait&&layer.querySelector('input[type=text]:focus'))stage.scale=w/stage.width;
   game.style.width=stage.width+'px';game.style.height=stage.height+'px';game.style.left=((viewport?.offsetLeft??0)+left+w/2)+'px';game.style.top=((viewport?.offsetTop??0)+top+h/2)+'px';game.style.transform=`translate(-50%,-50%) scale(${stage.scale})`;
-  game.classList.toggle('portrait',portrait);display.width=stage.width*2;display.height=stage.height*2;
+  game.classList.toggle('portrait',portrait);
+  const factor=backingScale(portrait,stage.scale,navigator.maxTouchPoints);
+  if(surface.width!==640*factor){
+    surface.width=640*factor;
+    surface.height=480*factor;
+  }
+  display.width=stage.width*factor;
+  display.height=stage.height*factor;
   if(old!==portrait&&dictionary)syncControls(false);
 }
 resize();addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);window.visualViewport?.addEventListener('scroll',resize);
-function makeHit(id,label,x,y,w,h,action){const el=document.createElement('button');el.className='hit';el.id='control-'+id;el.setAttribute('aria-label',label);el.title=label;Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});el.addEventListener('click',action);el.addEventListener('pointerenter',()=>{hover=id;if(id==='scramble')renderer.setLexHover?.(true)});el.addEventListener('pointerleave',()=>{hover='';if(id==='scramble')renderer.setLexHover?.(false)});controls.append(el);return el}
+function makeHit(id,label,x,y,w,h,action){const el=document.createElement('button');el.className='hit';el.id='control-'+id;el.setAttribute('aria-label',label);el.title=label;Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});if(screen==='board'&&!id.startsWith('tile-'))boardButton(el,action);else el.addEventListener('click',action);el.addEventListener('pointerenter',()=>{hover=id;if(id==='scramble')renderer.setLexHover?.(true)});el.addEventListener('pointerleave',()=>{hover='';if(id==='scramble')renderer.setLexHover?.(false)});controls.append(el);return el}
 function syncControls(updateLayout=true){
   if(updateLayout)resize();
   controls.replaceChildren();
@@ -59,7 +103,7 @@ function syncControls(updateLayout=true){
     if(portrait){const topic=document.createElement('select');topic.id='help-topic';topic.className='help-topic';topic.setAttribute('aria-label','Meer hulp');topic.innerHTML='<option value="-1">Meer hulp…</option>'+strings.HELP_BUTTON_NAMES.map((name,i)=>`<option value="${i}">${esc(name)}</option>`).join('');topic.value=String(helpTab);topic.onchange=()=>{helpTab=Number(topic.value);audio.effect('buttonclick');syncTutorialText()};controls.append(topic)}else strings.HELP_BUTTON_NAMES.forEach((name,i)=>makeHit('help-'+i,name,76,282+i*18,110,18,()=>{helpTab=i;audio.effect('buttonclick');syncTutorialText()}));
     makeHit('help-continue','Klik hier om door te gaan',portrait?15:180,portrait?677:422,portrait?390:280,portrait?50:55,finishTutorial);
     const label=document.createElement('label');label.className='tutorial-check';label.innerHTML='<input type="checkbox" id="hide-tutorial">Laat dit scherm niet meer zien.';controls.append(label);
-    label.querySelector('input').checked=Boolean(profile()?.hideTutorial);label.querySelector('input').onchange=e=>{profile().hideTutorial=e.target.checked;saveLibrary(library)};
+    label.querySelector('input').checked=Boolean(profile()?.hideTutorial);label.querySelector('input').onchange=e=>{profile().hideTutorial=e.target.checked;save()};
     const accessible=document.createElement('div');accessible.id='tutorial-text';accessible.className='sr-only';controls.append(accessible);syncTutorialText();
   }
   if(screen==='board'&&engine){
@@ -72,7 +116,7 @@ function syncControls(updateLayout=true){
     }else{
       makeHit('submit','Voer woord in (Enter)',7,100,207,32,submit);
       makeHit('options','Opties en pauze',7,184,207,33,showOptions);
-      makeHit('scramble','Klik op Lex om letters te schudden',45,216,113,180,confirmScramble);
+      makeHit('scramble','Klik op Lex om letters te schudden',45,217,113,179,confirmScramble);
       makeHit('leave','Spel opslaan en terug naar menu',7,447,207,30,leaveGame);
     }
     const grid=document.createElement('div');grid.setAttribute('role','group');grid.setAttribute('aria-label','Letterveld');controls.append(grid);
@@ -80,8 +124,13 @@ function syncControls(updateLayout=true){
   }
 }
 function syncTiles(){for(const el of controls.querySelectorAll('[data-tile]')){const i=Number(el.dataset.tile),tile=engine.state.board[i];el.setAttribute('aria-label',`${tile.letter}, ${tile.value??LETTER_VALUES[tile.letter]??1} punten${tile.type==='normal'?'':', '+({fire:'brandend',green:'groen',gold:'goud',sapphire:'saffier',diamond:'diamant'}[tile.type]??tile.type)}`);el.setAttribute('aria-pressed',String(engine.state.selected.includes(i)));el.title=el.getAttribute('aria-label')}const p=engine.preview();document.querySelector('#control-submit')?.setAttribute('aria-label',p.valid?`Voer ${p.word} in voor ${p.score} punten`:'Voer woord in (Enter)')}
-async function fullscreen(enabled){library.settings.fullscreen=enabled;saveLibrary(library);try{if(window.desktop)await window.desktop.setFullscreen(enabled);else if(enabled&&!document.fullscreenElement)await document.documentElement.requestFullscreen();else if(!enabled&&document.fullscreenElement)await document.exitFullscreen()}catch{/* Browsers may require another user gesture; the game still fills its viewport. */}}
-async function enterMenu(){await audio.unlock();if(library.settings.fullscreen)await fullscreen(true);screen='menu';engine=null;audio.playMusic('menu');syncControls();if(!profile())newProfile()}
+async function fullscreen(enabled){library.settings.fullscreen=enabled;save();try{if(window.desktop)await window.desktop.setFullscreen(enabled);else if(enabled&&!document.fullscreenElement)await document.documentElement.requestFullscreen();else if(!enabled&&document.fullscreenElement)await document.exitFullscreen()}catch{/* Browsers may require another user gesture; the game still fills its viewport. */}}
+async function enterMenu(){
+  const problem=libraryProblem(library);
+  if(problem==='changed')return showConflict();
+  if(problem==='damaged')return showDamagedData();
+  if(problem)toast('Je gegevens zijn niet opgeslagen. Bewaar een back-up voordat je afsluit.');
+  await audio.unlock();if(library.settings.fullscreen)await fullscreen(true);screen='menu';engine=null;audio.playMusic('menu');syncControls();if(!profile())newProfile()}
 function dialog(title,html,{wide=false,onClose=null}={}){
   const previousFocus=document.activeElement;modal={title,onClose,previousFocus};cancelDrag();layer.innerHTML=`<section class="dialog${wide?' wide':''}" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"><h1 id="dialog-title">${esc(title)}</h1>${html}</section>`;
   controls.inert=true;queueMicrotask(()=>{const panel=layer.querySelector('.dialog');if(panel)decorateDialog(panel,renderer);(layer.querySelector('input[type=text],button:not(:disabled),[tabindex="0"]')??panel)?.focus()});
@@ -90,11 +139,11 @@ function dialog(title,html,{wide=false,onClose=null}={}){
 function closeDialog(){const m=modal;if(m?.book)renderer.setLexTarget(60,210);modal=null;layer.replaceChildren();controls.inert=false;m?.previousFocus?.focus();lastTime=performance.now();m?.onClose?.()}
 function button(id,handler){layer.querySelector('#'+id)?.addEventListener('click',()=>{audio.effect('buttonclick');handler()})}
 function confirm(title,text,yes,no=closeDialog,yesLabel='JA',noLabel='NEE'){dialog(title,`<p>${esc(text).replaceAll('\n','<br>')}</p><div class="buttons"><button id="yes">${esc(yesLabel)}</button><button id="no">${esc(noLabel)}</button></div>`);button('yes',yes);button('no',no)}
-function newProfile(returnTo=()=>{}){dialog('NIEUWE GEBRUIKER',`<p>Voer een naam in om je highscores en lopende spellen te bewaren.</p><form id="profile-form"><label for="player-name">Voer uw naam in:</label><input id="player-name" type="text" spellcheck="false" autocorrect="off" autocapitalize="off" maxlength="24" autocomplete="off" required><div class="error" id="name-error" role="alert"></div><div class="buttons"><button type="submit">OK</button>${library.profiles.length?'<button type="button" id="cancel">Annuleer</button>':''}</div></form>`);layer.querySelector('form').onsubmit=e=>{e.preventDefault();try{addProfile(library,layer.querySelector('input').value);saveLibrary(library);closeDialog();syncControls();audio.effect('lex_welcome');returnTo()}catch(error){layer.querySelector('#name-error').textContent=error.message}};button('cancel',showProfiles)}
+function newProfile(returnTo=()=>{}){dialog('NIEUWE GEBRUIKER',`<p>Voer een naam in om je highscores en lopende spellen te bewaren.</p><form id="profile-form"><label for="player-name">Voer uw naam in:</label><input id="player-name" type="text" spellcheck="false" autocorrect="off" autocapitalize="off" maxlength="24" autocomplete="off" required><div class="error" id="name-error" role="alert"></div><div class="buttons"><button type="submit">OK</button>${library.profiles.length?'<button type="button" id="cancel">Annuleer</button>':''}</div></form>`);layer.querySelector('form').onsubmit=e=>{e.preventDefault();try{addProfile(library,layer.querySelector('input').value);save();closeDialog();syncControls();audio.effect('lex_welcome');returnTo()}catch(error){layer.querySelector('#name-error').textContent=error.message}};button('cancel',showProfiles)}
 function showProfiles(){
   dialog('WIE BEN JE?',`<div class="profile-list">${library.profiles.map(p=>`<div class="profile-row"><button data-profile="${esc(p.id)}">${esc(p.name)}${p.id===library.active?' ✓':''}</button><button data-delete="${esc(p.id)}" aria-label="Verwijder ${esc(p.name)}">×</button></div>`).join('')}</div><div class="buttons"><button id="new">Nieuwe gebruiker</button><button id="back">Terug</button></div><div class="export-row"><button id="backup">Bewaren / importeren</button></div>`);
-  for(const el of layer.querySelectorAll('[data-profile]'))el.onclick=()=>{library.active=el.dataset.profile;saveLibrary(library);closeDialog();syncControls()};
-  for(const el of layer.querySelectorAll('[data-delete]'))el.onclick=()=>{const p=library.profiles.find(p=>p.id===el.dataset.delete);confirm('WIE VERWIJDEREN?',`Wil je '${p.name}' permanent verwijderen? Zijn opgeslagen spellen worden ook verwijderd.`,()=>{removeProfile(library,p.id);saveLibrary(library);syncControls();library.profiles.length?showProfiles():newProfile()},showProfiles)};
+  for(const el of layer.querySelectorAll('[data-profile]'))el.onclick=()=>{library.active=el.dataset.profile;save();closeDialog();syncControls()};
+  for(const el of layer.querySelectorAll('[data-delete]'))el.onclick=()=>{const p=library.profiles.find(p=>p.id===el.dataset.delete);confirm('WIE VERWIJDEREN?',`Wil je '${p.name}' permanent verwijderen? Zijn opgeslagen spellen worden ook verwijderd.`,()=>{removeProfile(library,p.id);save();syncControls();library.profiles.length?showProfiles():newProfile()},showProfiles)};
   button('new',()=>newProfile());button('back',closeDialog);button('backup',showBackup);
 }
 function download(data,name,type='application/octet-stream'){
@@ -131,12 +180,25 @@ function previewImport(incoming,{native=false,warnings=[]}={}){
   dialog('IMPORTEREN',`${native?'<label for="import-name">Naam van de speler</label><input id="import-name" type="text" spellcheck="false" autocorrect="off" autocapitalize="off" maxlength="24" value="'+esc(incoming.profiles[0].name)+'">':''}<div class="backup-summary">${incoming.profiles.map(p=>`<p><strong>${esc(p.name)}</strong>${Object.entries(p.saves??{}).map(([mode,s])=>`<br>${mode==='classic'?'Klassiek':'Actie'}: ${format(s.score)} punten, level ${s.level}`).join('')}</p>`).join('')}<p>${incoming.scores?.length??0} high scores</p></div><p class="small">Spelers worden als nieuwe kopieën toegevoegd. Bestaande spellen blijven bewaard.</p>${warnings.map(w=>`<p class="small">${esc(w)}</p>`).join('')}<label class="check small"><input id="import-settings" type="checkbox">Instellingen overnemen</label><div class="buttons"><button id="import-confirm">IMPORTEREN</button><button id="back">ANNULEER</button></div>`);
   button('import-confirm',()=>{
     if(native){const name=layer.querySelector('#import-name').value.trim();if(!name){layer.querySelector('#import-name').focus();return}incoming.profiles[0].name=name}
-    const applySettings=layer.querySelector('#import-settings').checked,merged=structuredClone(library),result=mergeBackup(merged,incoming,{settings:applySettings});if(!saveLibrary(merged)){toast('Er is niet genoeg opslagruimte om dit bestand te importeren. Je bestaande gegevens zijn behouden.');return}Object.assign(library.settings,merged.settings);merged.settings=library.settings;Object.assign(library,merged);audio.update();game.classList.toggle('custom-cursor',library.settings.cursor);if(applySettings)fullscreen(library.settings.fullscreen);closeDialog();syncControls();toast(`${result.profiles} speler(s) en ${result.scores} scores geïmporteerd.`);
+    const applySettings=layer.querySelector('#import-settings').checked,merged=structuredClone(library),result=mergeBackup(merged,incoming,{settings:applySettings});if(!save(merged))return;Object.assign(library.settings,merged.settings);merged.settings=library.settings;Object.assign(library,merged);audio.update();game.classList.toggle('custom-cursor',library.settings.cursor);if(applySettings)fullscreen(library.settings.fullscreen);closeDialog();syncControls();toast(`${result.profiles} speler(s) en ${result.scores} scores geïmporteerd.`);
   });button('back',showBackup);
 }
-function chooseMode(mode){audio.effect('buttonclick');if(!profile()){newProfile(()=>chooseMode(mode));return}if(profile().saves[mode]){confirm('VERDER?',strings.CONTINUE_QUESTION_TEXT,()=>startGame(mode,true),()=>confirm('NIEUW SPEL?', 'Je opgeslagen spel wordt vervangen. Wil je een nieuw spel beginnen?',()=>startGame(mode,false),closeDialog),'VERDER','NIEUW SPEL')}else startGame(mode,false)}
+function chooseMode(mode){audio.effect('buttonclick');if(!profile()){newProfile(()=>chooseMode(mode));return}if(Object.hasOwn(profile().saves,mode)){confirm('VERDER?',strings.CONTINUE_QUESTION_TEXT,()=>startGame(mode,true),()=>confirm('NIEUW SPEL?', 'Je opgeslagen spel wordt vervangen. Wil je een nieuw spel beginnen?',()=>startGame(mode,false),closeDialog),'VERDER','NIEUW SPEL')}else startGame(mode,false)}
 function startGame(mode,resume){
-  closeDialog();try{engine=new BookwormEngine({dictionary,mode,state:resume?profile().saves[mode]:undefined})}catch(error){console.error(error);delete profile().saves[mode];toast('Het opgeslagen spel kon niet worden geladen. Er wordt een nieuw spel gestart.');engine=new BookwormEngine({dictionary,mode})}
+  closeDialog();
+  try{
+    const saved=profile().saves[mode];
+    if(resume && !saved)throw Error('Ongeldig opgeslagen spel');
+    const state=resume?validateSave(saved,[]):undefined;
+    if(state && state.mode!==mode)throw Error('Verkeerd speltype');
+    engine=new BookwormEngine({dictionary,mode,state});
+  }catch{
+    const message=resume
+      ? 'Je opgeslagen spel kan niet worden geopend. Het blijft bewaard. Kies alleen een nieuw spel als je het wilt vervangen.'
+      : 'Het spel kan niet worden gestart. Je gegevens zijn niet gewijzigd.';
+    confirm('LADEN MISLUKT',message,closeDialog,showBackup,'TERUG','BACK-UP');
+    return;
+  }
   screen='board';finishRecorded=false;pendingLevel=false;pendingGameOver=null;scheduledSounds=[];hintPending=false;shuffleHintAt=null;pendingRewardVoice=null;lastInputPoint=null;audio.stopEffects();animationUntil=gameTime;renderer.resetGame();renderer.setHoverText(strings.CLICK_SCRAMBLE_WARNING.replace('%s',profile().name));animateBoard();updateMusic();pendingStartVoice=resume?'letsgo':'getready';syncControls();persist();
   if(!resume&&!profile().hideTutorial)showTutorial(true);
   else if(!profile().tutorialSeen)showTutorial(true);
@@ -182,19 +244,19 @@ function showOptions(){
   if(!engine||engine.state.gameOver)return;
   dialog('OPTIES',`<label class="setting"><span class="bitmap-label">Muziek</span><input aria-label="Muziekvolume" id="music" type="range" min="0" max="100" value="${Math.round(library.settings.music*100)}"></label><label class="setting"><span class="bitmap-label">Geluidseffecten</span><input aria-label="Volume geluidseffecten" id="sound" type="range" min="0" max="100" value="${Math.round(library.settings.sound*100)}"></label><br><label class="check"><input id="fullscreen" type="checkbox" ${library.settings.fullscreen?'checked':''}><span class="bitmap-label">Volledig scherm</span></label><label class="check"><input id="cursor" type="checkbox" ${library.settings.cursor?'checked':''}><span class="bitmap-label">Aangepaste muiscursor</span></label><label class="check"><input id="hints" type="checkbox" ${hintsEnabled()?'checked':''}><span class="bitmap-label">Hints tonen</span></label><div class="two"><button id="help">Hulp</button><button id="credits">Credits</button></div><div class="buttons"><button id="return">TERUG NAAR SPEL</button></div>`);
   layer.querySelector('.dialog').classList.add('options-dialog');
-  for(const key of ['music','sound'])layer.querySelector('#'+key).oninput=e=>{library.settings[key]=Number(e.target.value)/100;audio.update();saveLibrary(library)};
+  for(const key of ['music','sound'])layer.querySelector('#'+key).oninput=e=>{library.settings[key]=Number(e.target.value)/100;audio.update();save()};
   layer.querySelector('#sound').onchange=()=>audio.effect('buttonclick');
   layer.querySelector('#fullscreen').onchange=e=>fullscreen(e.target.checked);
-  layer.querySelector('#cursor').onchange=e=>{library.settings.cursor=e.target.checked;game.classList.toggle('custom-cursor',e.target.checked);saveLibrary(library)};
-  layer.querySelector('#hints').onchange=e=>{profile().showHints=e.target.checked;saveLibrary(library)};
+  layer.querySelector('#cursor').onchange=e=>{library.settings.cursor=e.target.checked;game.classList.toggle('custom-cursor',e.target.checked);save()};
+  layer.querySelector('#hints').onchange=e=>{profile().showHints=e.target.checked;save()};
   button('help',()=>showHelp(0));button('credits',showCredits);button('return',closeDialog);
 }
 function syncTutorialText(){const el=document.querySelector('#tutorial-text');if(el)el.textContent=strings.HELP_TEXTS.join(' ')+(helpTab>=0?' '+strings.HELP_BUTTON_TEXTS[helpTab]:' '+strings.CLICK_MORE_HELP)}
 function showTutorial(first=false){closeDialog();helpWasFirst=first;tutorialReturn=first?'board':'options';helpTab=-1;screen='tutorial';syncControls();announce('Speelwijze. '+strings.HELP_TEXTS.join(' '))}
-function finishTutorial(){audio.effect('buttonclick');profile().tutorialSeen=true;saveLibrary(library);screen='board';syncControls();lastTime=performance.now();animateBoard();if(pendingStartVoice){voice(pendingStartVoice);pendingStartVoice=null}if(tutorialReturn==='options')showOptions();else if(hintsEnabled()&&!profile().hints.includes('basics')){profile().hints.push('basics');saveLibrary(library)}}
+function finishTutorial(){audio.effect('buttonclick');profile().tutorialSeen=true;save();screen='board';syncControls();lastTime=performance.now();animateBoard();if(pendingStartVoice){voice(pendingStartVoice);pendingStartVoice=null}if(tutorialReturn==='options')showOptions();else if(hintsEnabled()&&!profile().hints.includes('basics')){profile().hints.push('basics');save()}}
 function showHelp(){showTutorial(false)}
 function showCredits(){dialog('CREDITS',`<div class="credits"><p><strong>Bookworm Deluxe</strong><br>© 2002–2004 PopCap Games<br>Nederlandse versie: Zylom</p><p><strong>Spelontwerp</strong><br>Jason Kapalka</p><p><strong>Programmeerwerk</strong><br>Nick Newhard · Brian Fiete</p><p><strong>Grafisch design</strong><br>Tysen Henderson · Gary Clair</p><p><strong>Muziek</strong><br>Skaven / Peter Hajba</p><p><strong>Business</strong><br>Don Walters · John Vechey</p><p>Dank aan alle testers en spelers!</p><p class="small">Web- en desktopport van de Nederlandse editie. Originele afbeeldingen, muziek, geluiden en woordenlijsten uit de aangeleverde installatie.</p></div><div class="buttons"><button id="back">TERUG</button></div>`);button('back',showOptions)}
-function showHint(id,title,text){if(!hintsEnabled()||profile().hints.includes(id))return false;profile().hints.push(id);saveLibrary(library);dialog(title,`<p>${esc(text).replaceAll('\n','<br>')}</p><label class="check small"><input id="no-hints" type="checkbox">Hints uitschakelen</label><div class="buttons"><button id="okay">OK</button></div>`);button('okay',()=>{if(layer.querySelector('#no-hints').checked)profile().showHints=false;saveLibrary(library);closeDialog()});return true}
+function showHint(id,title,text){if(!hintsEnabled()||profile().hints.includes(id))return false;profile().hints.push(id);save();dialog(title,`<p>${esc(text).replaceAll('\n','<br>')}</p><label class="check small"><input id="no-hints" type="checkbox">Hints uitschakelen</label><div class="buttons"><button id="okay">OK</button></div>`);button('okay',()=>{if(layer.querySelector('#no-hints').checked)profile().showHints=false;save();closeDialog()});return true}
 function maybeHint(){
   if(modal||!engine||!hintsEnabled())return;
   const board=engine.state.board;
@@ -207,9 +269,8 @@ function bookDialog(gameOver){
   button('continue',()=>{if(gameOver)showScores();else{closeDialog();maybeHint()}});
 }
 function rankName(){const n=engine?.state.rankIndex??Math.min(31,(engine?.state.level??1)-1);return strings.RANK_NAMES[n]??strings.RANK_NAMES.at(-1)}
-function rankPortrait(){return `<img class="rank-portrait" src="${BASE}assets/ranks/${engine?.state.rankIndex??0}.png" alt="${esc(rankName())}">`}
 function finishGame(){
-  if(finishRecorded)return;finishRecorded=true;pendingLevel=false;delete profile().saves[engine.state.mode];recordScore(library,profile(),engine.state);saveLibrary(library);
+  if(finishRecorded)return;finishRecorded=true;pendingLevel=false;delete profile().saves[engine.state.mode];recordScore(library,profile(),engine.state);save();
   pendingGameOver={started:false};
 }
 function advanceGameOver(){
@@ -258,16 +319,17 @@ game.addEventListener('pointerup',event=>{
   if(event.pointerType==='mouse')mousePointerId=null;
   if(!drag||event.pointerId!==drag.pointerId)return;
   if(!canSelect()){cancelDrag();return;}
-  let action;updateSelection(()=>{action=drag.end(tileAt(event));});cancelDrag();
-  if(action==='submit'){
-    const tile=tilePosition(engine.state.selected.at(-1));lastInputPoint={x:tile.x+28,y:tile.y+28};submit();
-  }else if(action==='reject')audio.effect('buzzer');
+  let action;
+  updateSelection(()=>{action=drag.end(tileAt(event),anchor=>{lastInputPoint=anchor});});
+  cancelDrag();
+  if(action==='submit')submit();
+  else if(action==='reject')audio.effect('buzzer');
 });
 game.addEventListener('pointercancel',event=>{if(drag?.pointerId===event.pointerId)cancelDrag();});
 game.addEventListener('lostpointercapture',event=>{if(drag?.pointerId===event.pointerId)cancelDrag();});
 game.addEventListener('contextmenu',event=>{event.preventDefault();if(!modal&&engine){cancelDrag();engine.clearSelection();syncTiles()}});
 document.addEventListener('keydown',event=>{
-  if(modal){if(event.key==='Tab'){const focusables=[...layer.querySelectorAll('button,input,[tabindex="0"]')].filter(el=>!el.disabled);if(!focusables.length)return;const first=focusables[0],last=focusables.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}}if(event.key==='Escape'){event.preventDefault();if(modal.book)return;if(modal.title==='OPTIES'||modal.title==='PAUZE')closeDialog();else if(!['NIEUWE GEBRUIKER','GAME OVER'].includes(modal.title))closeDialog()}return}
+  if(modal){if(event.key==='Tab'){const focusables=[...layer.querySelectorAll('button,input,[tabindex="0"]')].filter(el=>!el.disabled);if(!focusables.length)return;const first=focusables[0],last=focusables.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}}if(event.key==='Escape'){event.preventDefault();if(modal.book||modal.locked)return;if(modal.title==='OPTIES'||modal.title==='PAUZE')closeDialog();else if(!['NIEUWE GEBRUIKER','GAME OVER'].includes(modal.title))closeDialog()}return}
   if(event.key==='F11'&&!window.desktop){event.preventDefault();fullscreen(!library.settings.fullscreen);return}
   if(screen!=='board'||!engine)return;
   if(event.key==='Escape'||event.key==='Pause'){event.preventDefault();showOptions()}
@@ -279,10 +341,11 @@ document.addEventListener('keyup',()=>highlight='');
 document.addEventListener('visibilitychange',()=>{visible=!document.hidden;if(!visible){persist();audio.pause();if(screen==='board'&&!modal&&!engine.state.gameOver){dialog('PAUZE','<p>Je spel is gepauzeerd.</p><div class="buttons"><button id="resume">VERDER SPELEN</button></div>');button('resume',()=>{audio.resume();closeDialog()})}}else{lastTime=performance.now();audio.resume()}});
 addEventListener('beforeunload',persist);
 game.classList.toggle('custom-cursor',library.settings.cursor);
-window.desktop?.onFullscreenChange(value=>{library.settings.fullscreen=value;saveLibrary(library)});
-document.addEventListener('fullscreenchange',()=>{if(!window.desktop){library.settings.fullscreen=Boolean(document.fullscreenElement);saveLibrary(library)}});
+window.desktop?.onFullscreenChange(value=>{library.settings.fullscreen=value;save()});
+document.addEventListener('fullscreenchange',()=>{if(!window.desktop){library.settings.fullscreen=Boolean(document.fullscreenElement);save()}});
 function composite(){
-  displayContext.setTransform(2,0,0,2,0,0);displayContext.clearRect(0,0,stage.width,stage.height);
+  const factor=surface.width/640;
+  displayContext.setTransform(factor,0,0,factor,0,0);displayContext.clearRect(0,0,stage.width,stage.height);
   if(!portrait){displayContext.drawImage(surface,0,0,640,480);return}
   const c=displayContext;
   if(screen==='title'||screen==='menu'){c.fillStyle='#20170d';c.fillRect(0,0,420,664);c.drawImage(surface,0,0,1280,960,0,120,420,315);return}
@@ -310,6 +373,8 @@ function composite(){
   crop(55,216,125,180,0,0,80,104);
   crop(0,0,224,42,82,0,168,40);crop(0,42,224,52,252,0,168,40);
   crop(0,132,224,50,82,44,202,56);crop(0,99,224,33,286,44,134,56);
+  c.fillStyle='#96551e';c.fillRect(298,53,110,37);
+  c.fillStyle='#fff2ca';c.font='bold 19px Arial';c.textAlign='center';c.fillText('VOER IN',353,78);
   const labels=['OPTIES','SCHUDDEN','WISSEN','MENU'];
   for(let i=0;i<4;i++){crop(0,184,224,33,i*105,106,105,48);c.fillStyle='#a26723';c.fillRect(i*105+10,114,85,31);c.fillStyle='#ffe0a0';c.font='bold 13px Arial';c.textAlign='center';c.fillText(labels[i],i*105+52.5,134)}
   c.fillStyle='#e1bd70';c.font='bold 12px Arial';c.textAlign='center';c.fillText(engine.state.bonusWord?'BONUSWOORD: '+engine.state.bonusWord:'Verbind letters tot woorden · tik of sleep',210,169);
@@ -320,12 +385,12 @@ function frame(time){
   if(screen==='title')renderer.title(time);else if(screen==='menu')renderer.menu(profile(),hover,time);else if(screen==='scores')renderer.scores(scoreData,time);else if(screen==='tutorial')renderer.tutorial(strings,helpTab,time);else if(engine){
     if(!modal&&visible&&!pendingLevel&&!engine.state.gameOver){
       if(gameTime>=animationUntil&&!renderer.isBusy()){if(pendingRewardVoice){const n=Math.floor(Math.random()*100),choices={gold:n<33?'verygood':n<66?'excellent':'awesome',sapphire:n<50?'fantastic':'astonishing',diamond:n<50?'incredible':'unbelievable'};voice(choices[pendingRewardVoice]);pendingRewardVoice=null}else if(shuffleHintAt!==null&&gameTime>=shuffleHintAt){shuffleHintAt=null;showHint('shuffle',strings.HINT_DIALOG_TITLES[4],strings.HINT_DIALOG_TEXTS[4])}else if(hintPending){hintPending=false;maybeHint()}}const result=modal?{}:engine.tick(delta);if(result.changed)afterChange(result);if(result.gameOver)finishGame();if(time-lastSave>5000){persist();lastSave=time}}
-    renderer.board(engine.state,engine.preview(),gameTime,highlight);
+    renderer.board(engine.state,engine.state.selected.length ? engine.preview() : {word:''},gameTime,highlight);
   }
   composite();requestAnimationFrame(frame);
 }
 try{
-  [dictionary,strings]=await Promise.all([fetch(BASE+'assets/data/dictionary.json').then(r=>r.json()),fetch(BASE+'assets/data/strings-nl.json').then(r=>r.json()),renderer.load()]);
+  [dictionary,strings]=await Promise.all([readJSON('data/dictionary.json'),readJSON('data/strings-nl.json'),renderer.load()]);
   renderer.letterValues=LETTER_VALUES;if(window.desktop&&!library.settings.fullscreen)await window.desktop.setFullscreen(false);document.querySelector('#loading').remove();syncControls();requestAnimationFrame(frame);
   // A small read-only interface allows automated verification of the actual running game.
   window.bookworm=Object.freeze({getState:()=>engine?structuredClone(engine.state):null,getScreen:()=>screen,getDictionarySize:()=>dictionary.words.length});

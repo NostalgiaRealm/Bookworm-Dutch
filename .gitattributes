@@ -1,0 +1,6 @@
+# The reviewed Ghidra export and hashed inputs are byte-preserving evidence.
+original-game-decompiled/reviewed/* -text -diff linguist-generated=true
+classic-src/*.js -text
+public/assets/** -text
+src/generated/bookworm.wasm -text
+tools/recomp/bookworm-x86.json -text

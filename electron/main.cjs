@@ -3,10 +3,18 @@ const path = require('node:path');
 const fs = require('node:fs');
 
 app.setName('Bookworm Dutch');
+// Wine 11.x has stalled on the protocol.handle bridge and DirectComposition.
+// Use the tested compatibility path only under Wine. Keep the renderer sandbox.
+const wine = process.platform === 'win32' && Boolean(process.env.WINELOADER && process.env.WINECONFIGDIR);
+if (wine) {
+  app.commandLine.appendSwitch('disable-direct-composition');
+  app.commandLine.appendSwitch('disable-gpu-compositing');
+}
 const smokeReport = app.commandLine.getSwitchValue('bookworm-smoke-report');
 const dataDirectory = smokeReport ? path.join(path.dirname(path.resolve(smokeReport)), 'user-data') : path.join(app.getPath('appData'), 'Bookworm Dutch');
 fs.mkdirSync(dataDirectory, { recursive: true });
 app.setPath('userData', dataDirectory);
+app.setPath('sessionData', dataDirectory);
 protocol.registerSchemesAsPrivileged([
   { scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true, corsEnabled: true } },
 ]);
@@ -14,7 +22,7 @@ protocol.registerSchemesAsPrivileged([
 let gameWindow;
 const applicationOrigin = 'app://bookworm';
 const appDirectory = path.join(__dirname, '..', 'dist');
-const contentTypes = { '.wasm': 'application/wasm', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.ogg': 'audio/ogg', '.wav': 'audio/wav', '.mp3': 'audio/mpeg', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.txt': 'text/plain; charset=utf-8' };
+const contentTypes = { '.bin': 'application/octet-stream', '.wasm': 'application/wasm', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.ogg': 'audio/ogg', '.wav': 'audio/wav', '.mp3': 'audio/mpeg', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.txt': 'text/plain; charset=utf-8' };
 
 function isApplicationUrl(raw) {
   try {
@@ -109,7 +117,7 @@ app.whenReady().then(async () => {
       return new Response('Not found', { status: 404 });
     }
   };
-  if (app.commandLine.hasSwitch('bookworm-wine-protocol')) {
+  if (wine || app.commandLine.hasSwitch('bookworm-wine-protocol')) {
     // Wine 11.x can stall in Electron's protocol.handle response bridge.
     // Its file loader handles ASAR, MIME types and byte ranges without that bridge.
     protocol.registerFileProtocol('app', (request, callback) => {

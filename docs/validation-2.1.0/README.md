@@ -1,0 +1,18 @@
+# Bookworm Dutch 2.1.0 verification
+
+Tested on 21 December 2026. The release includes the Dutch recompiled game and the earlier JavaScript game at a separate web address. Classic mode refers to turn-based play in either game.
+
+## Results and scope
+
+- The [recompiled edition](../functional-parity.md) and [Classic website](../functional-parity-classic.md) each reached level-up, a natural loss and high-score entry, followed by a new game and relaunch. Other modes and settings had shorter tests. Rare ranks and every random draw were outside the test.
+- [Browser checks](browser.json) record input, playable audio, scores, resumes, sampled heap and request limits. Chromium, Firefox and WebKit used isolated profiles. The separate [Android report](android.md) covers Chrome on an emulator. These results cannot establish physical iOS or Safari performance.
+- [Staging](staging.json) records browser and HTTPS server responses for the old and new games. Each edition had a clean launch, a returning player and an old tab left running. The check compared the loaded script body with its SHA-256 on disk. It required another scored word in **each** mode after reopening both saved boards. It also checked automatic and explicit Classic import in a separate profile.
+- [Desktop checks](desktop.md) cover Linux and Windows under Wine, including visible startup and offline save restoration. The macOS downloads have ad-hoc signatures. They are not notarized or signed with a Developer ID.
+- [The native reader check](../native-reader-210.md) executed original Dutch x86 instructions on two edited exports. The original installed game was unavailable for a menu-level replay.
+- The [archive hashes](SHA256SUMS) identify the six downloadable packages. The [build guide](../builds.md) includes setup, browser builds, desktop packaging and checks. The [hosting guide](../hosting.md) describes the two web routes and rollback.
+
+## Previous versions and hosting
+
+The previous recompiled site used the [2.0.1 release](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.0.1). The old Classic site was the [1.0.1 web archive](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v1.0.1) with a different browser storage key. Its 375 files matched the [preserved isolated edition](../../classic-src/classic-101.sha256). The JavaScript source published later included updated pointer controls and icons. Rebuilding that source alone does not reproduce the archived 1.0.1 bundle. The [historical script](../../scripts/reproduce-classic-101.py) uses the precise release ZIP.
+
+The 2.1.0 Classic build verifies the four archived source inputs and applies the shared support code in an isolated directory. The old Classic manifest and four icon images differ from the new ones. The new build gives these files distinct URLs. A separate local test with DecompressionStream unavailable loaded the loose manifest, submitted AAN for 120 points in the recompiled game and NES for 150 on Classic, then checked both saves. Both sites also worked from a separate HTTPS root at / and /classic/.

@@ -85,7 +85,7 @@ test('Classic does not repopulate deleted players or replace a scores-only libra
   saveLibrary(current,storage);
   assert.deepEqual(start().profiles,[]);
   const scoresOnly={...loadLibrary({getItem:()=>null}),scores:original.scores};
-  saveLibrary(scoresOnly,storage);
+  assert.ok(saveLibrary(current,storage,scoresOnly));
   assert.deepEqual(start(),scoresOnly);
 });
 

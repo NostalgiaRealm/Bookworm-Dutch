@@ -58,3 +58,6 @@ h1 .bitmap-caption{height:32px}.bitmap-label{display:inline-block;vertical-align
 .portrait .options-dialog .two{top:252px}.portrait .options-dialog .buttons{top:310px}
 .portrait .dialog.book .buttons,.portrait .dialog.book button.book-continue{height:52px;min-height:52px}
 .dialog:focus{outline:none}
+
+#download-status{position:fixed;z-index:10000;max-width:min(36rem,90vw);left:50%;bottom:max(1em,env(safe-area-inset-bottom));transform:translateX(-50%);padding:.6em 1em;color:#ffe9b7;background:#291c10;border:2px solid #e8ad46;border-radius:.5em;overflow-wrap:anywhere;text-align:center;pointer-events:none}
+#download-status button{font:inherit;font-weight:bold;cursor:pointer;margin:.35em;padding:.6em;border:1px solid #facc72;border-radius:.3em;background:#fff2cb;color:#351407;pointer-events:auto}

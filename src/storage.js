@@ -1,29 +1,110 @@
-const KEY = 'bookworm-nl-v1';
+export const LIBRARY_KEY = 'bookworm-nl-v1';
 export const defaultSettings = {music:0.5,sound:0.8,fullscreen:true,cursor:false,hints:true};
-export function loadLibrary(storage,readClassic){
+
+// Only this page needs its last observed bytes. Keep them out of save files,
+// backups and the other edition's storage. Old clients don't write revisions.
+const snapshots=new WeakMap();
+const emptyLibrary=()=>({version:1,active:null,profiles:[],scores:[],settings:{...defaultSettings}});
+const record=value=>value!==null && typeof value==='object' && !Array.isArray(value);
+function decodeLibrary(raw){
+  const value=JSON.parse(raw);
+  const ids=new Set();
+  if(value?.version!==1 || !Array.isArray(value.profiles) ||
+      (value.settings!==undefined && !record(value.settings)) ||
+      (value.scores!==undefined && (!Array.isArray(value.scores) || !value.scores.every(record))))throw Error('Ongeldige spelersgegevens');
+  for(const p of value.profiles){
+    if(!p || typeof p.id!=='string' || !p.id || ids.has(p.id) || typeof p.name!=='string' || !p.name.trim() ||
+        (p.saves!==undefined && !record(p.saves)) || (p.hints!==undefined && !Array.isArray(p.hints)))throw Error('Ongeldige speler');
+    ids.add(p.id);
+    p.saves??={};
+    p.hints??=[];
+  }
+  value.settings={...defaultSettings,...value.settings};
+  value.scores??=[];
+  return value;
+}
+
+export function loadLibrary(storage,readClassic,copyOnceFrom){
+  let raw=null;
   try{
     storage??=localStorage;
-    const raw=storage.getItem(KEY);
-    const value=raw==null?null:JSON.parse(raw);
-    // Opening the title screen alone can leave an empty library. A deleted
-    // last player, in contrast, must stay deleted when Classic still has it.
-    const empty=raw==null || (value?.version===1 && !value.skipClassicImport &&
-      Array.isArray(value.profiles) && !value.profiles.length &&
-      Array.isArray(value.scores) && !value.scores.length);
-    if(empty && readClassic){
-      const imported=readClassic(storage);
-      if(imported){
-        saveLibrary(imported,storage);
-        return imported;
-      }
-    }
-    if(value?.version===1 && Array.isArray(value.profiles)) return {...value,profiles:value.profiles.filter(p=>p&&typeof p.id==='string'&&typeof p.name==='string').map(p=>({...p,saves:p.saves??{},hints:Array.isArray(p.hints)?p.hints:[]})),settings:{...defaultSettings,...value.settings},scores:Array.isArray(value.scores)?value.scores:[]};
-  }catch{}
-  return {version:1,active:null,profiles:[],scores:[],settings:{...defaultSettings}};
+    raw=storage.getItem(LIBRARY_KEY)??null;
+  }catch{
+    const library=emptyLibrary();
+    snapshots.set(library,{raw,problem:'read'});
+    return library;
+  }
+  let library;
+  try{
+    library=raw===null?emptyLibrary():decodeLibrary(raw);
+  }catch{
+    library=emptyLibrary();
+    snapshots.set(library,{raw,problem:'damaged'});
+    return library;
+  }
+
+  // Classic copies its sibling only when its key has never existed. Recomp
+  // can also import into a previously visited, untouched title screen.
+  let imported;
+  if(raw===null && copyOnceFrom){
+    try{
+      const source=storage.getItem(copyOnceFrom);
+      if(source!=null)imported=decodeLibrary(source);
+    }catch{/* An invalid sibling is never written back or used as a seed. */}
+  }else if(readClassic && !library.skipClassicImport && !library.profiles.length && !library.scores.length){
+    imported=readClassic(storage);
+  }
+  if(imported)library=imported;
+  snapshots.set(library,{raw});
+  if(imported)saveLibrary(library,storage);
+  return library;
 }
-export function saveLibrary(library,storage){
-  try{(storage??localStorage).setItem(KEY,JSON.stringify(library));return true}catch{return false}
+
+export function libraryProblem(library,storage){
+  const snapshot=snapshots.get(library);
+  if(snapshot?.problem==='read')return 'read';
+  try{
+    if(((storage??localStorage).getItem(LIBRARY_KEY)??null)!==(snapshot?.raw??null))return 'changed';
+  }catch{return 'read'}
+  return snapshot?.problem??null;
 }
+
+export function damagedData(library){
+  const snapshot=snapshots.get(library);
+  return snapshot?.problem==='damaged'?snapshot.raw:null;
+}
+
+// After explicit confirmation only. A second window might have repaired the
+// library since the warning appeared, in which case leave its bytes alone.
+export function recoverLibrary(library,storage){
+  if(libraryProblem(library,storage)!=='damaged')return false;
+  const fresh={...emptyLibrary(),skipClassicImport:true};
+  try{
+    const raw=JSON.stringify(fresh);
+    (storage??localStorage).setItem(LIBRARY_KEY,raw);
+    snapshots.set(library,{raw});
+    Object.assign(library,fresh);
+    return true;
+  }catch{return false}
+}
+
+// Imports pass their proposed merged copy as candidate. Compare against the
+// loaded object, then apply the merge in the caller only if the write succeeded.
+export function saveLibrary(library,storage,candidate=library){
+  const snapshot=snapshots.get(library);
+  try{
+    const raw=JSON.stringify(candidate);
+    const problem=libraryProblem(library,storage);
+    if(problem && problem!=='write')return false;
+    if(snapshot?.raw!==raw)(storage??localStorage).setItem(LIBRARY_KEY,raw);
+    snapshots.set(library,{raw});
+    return true;
+  }catch{
+    if(snapshot)snapshot.problem='write';
+    return false;
+  }
+}
+
 export function addProfile(library,name){
   name=name.trim().slice(0,24);
   if(!name)throw new Error('Voer een naam in.');

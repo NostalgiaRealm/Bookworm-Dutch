@@ -1,6 +1,6 @@
 # Bookworm Deluxe — Nederlands
 
-This is the Dutch Classic and Action word game for the browser and Electron on Windows and Linux. Version 2.0.1 runs statically recompiled Dutch x86 gameplay in WebAssembly. JavaScript hosts the platform UI, game clock, persistence and animation. Read [the recompilation guide](docs/recompilation.md) before changing any native boundary. The canvas renderer uses imported original artwork and fonts, and word lookup uses the Dutch dictionary shipped with the project. Local profiles hold progress and four high-score tables. The online score service was intentionally excluded.
+This is the Dutch Classic and Action word game for the browser and Electron on Windows, Linux and macOS. Version 2.1.0 runs statically recompiled Dutch x86 gameplay in WebAssembly. JavaScript hosts the platform UI, game clock, persistence and animation. Read [the recompilation guide](docs/recompilation.md) before changing any native boundary. The canvas renderer uses imported original artwork and fonts, and word lookup uses the Dutch dictionary shipped with the project. Local profiles hold progress and four high-score tables. The online score service was intentionally excluded.
 
 ## Public source builds and independent hosting
 
@@ -44,6 +44,14 @@ In staging, change validators on byte-identical media. Record `Range`, `If-Range
 
 Use versioned URLs or equivalent and retain assets needed by old tabs. Preserve validators only for verified byte-identical media on independent staging copies when needed. Never reuse validators for changed bytes. Record reproducible per-version evidence, gaps, fixes and retests in `docs/functional-parity-classic.md` for Classic and `docs/functional-parity.md` for the recompiled game. Distinguish staged results from live verification.
 
+## Release and maintenance
+
+Read [the 2.x checks](docs/functional-parity.md), [the separate JavaScript checks](docs/functional-parity-classic.md) and [hosting instructions](docs/hosting.md). Keep the archived files in `classic-src/` and their checksums intact. The Classic builder reads those files, applies the shared UI and storage patches and writes a disposable `dist-classic/`. Build both web editions with `npm run dist:web`. The desktop builds contain just the recompiled edition. Never edit generated output as a source fix.
+
+Review `src/download.js`, `scripts/asset-packs.mjs`, `src/audio.js` and `src/tap.js` for loading, sound and touch controls. Re-run the local limits test and check the archive and both routes after changing them. Do not provoke server limits on public URLs. Recompute the reviewed input manifests only after verifying any input change. Keep host-specific jobs, browser profiles, terminal logs, private input images and local archives out of commits.
+
+Coordinate heavy suites, emulator use and quiet measurements with other active projects before starting. Keep long automated runs controllable with a local, untracked `./parity-job` supporting status, pause/stop, resume/start and check. Preserve completed results, leave paused work alone and retry interrupted cases only.
+
 ## Where to work
 
 | Task | Files and evidence |
@@ -66,7 +74,7 @@ npm run dev
 
 The checked-in Wasm supports tests and development. Production builds need Python 3.10+ and `tools/recomp/requirements.txt`. Run `npm run check:recomp` for byte reproducibility. Edit `tools/recomp/build.py` and the relevant host adapters, then regenerate with `npm run recompile`. Do not hand-edit `src/generated/bookworm.wasm` or `tools/recomp/bookworm-x86.json`. Recapture only from the verified private DLL and [Ghidra export](original-game-decompiled/README.md). Never bundle the raw analysis corpus.
 
-Open the address Vite prints. The source checkout includes the runtime assets. Use `npm run build` followed by `npm run preview` to exercise a production web build, or `npm run desktop` for Electron. Edit `src/`, the source assets or shell files and regenerate `dist/`. Packaged downloads are written to `release/`. Keep older archives and versioned checksum manifests intact. See [the 2.0.1 release checks](docs/validation-2.0.1/README.md).
+Open the address Vite prints. The source checkout includes the runtime assets. Use `npm run build` followed by `npm run preview` to exercise a production web build, or `npm run desktop` for Electron. Edit `src/`, the source assets or shell files and regenerate `dist/`. Packaged downloads are written to `release/`. Keep older archives and versioned checksum manifests intact. See [the 2.1.0 release checks](docs/validation-2.1.0/README.md).
 
 The live site keeps historical saves at `bookworm-nl-v1`. Its sibling `/bookwormdutch/classic/` uses `bookworm-nl-classic-v1`. Keep that directory intact when deploying a new web build. The recompiled site may read the Classic key but only writes its own key. Test automatic and manual transfers with `node --test tests/classic-import.test.js`.
 

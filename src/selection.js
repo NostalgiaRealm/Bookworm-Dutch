@@ -20,12 +20,17 @@ export class SelectionGesture {
     return true;
   }
   move(index){if(this.active)this.dispatch('drag',index);}
-  end(index){
+  end(index,onAnchor){
     if(!this.active)return 'none';
     const result=this.dispatch('up',index);this.active=false;
     if(!position(index))return 'clear';
     if(!result.submitRequested)return 'none';
-    if(this.engine.preview().valid)return 'submit';
+    if(this.engine.preview().valid){
+      // The native SubmitWord callback uses the selected tail, even when
+      // the release hit a different tile. Preserve its logical coordinates.
+      onAnchor?.(result.anchor);
+      return 'submit';
+    }
     return result.submissionMode===3?'reject':'none';
   }
   cancel(){this.active=false;}

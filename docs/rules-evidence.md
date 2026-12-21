@@ -1,6 +1,10 @@
 # Dutch rules reconstruction and engine API
 
-## Version 2.0 execution checks
+## Execution checks
+
+The [2.1.0 playthrough](functional-parity.md) covers the recompiled edition. The [2.1.0 save-reader check](native-reader-210.md) separately executed the Dutch x86 loader on edited boards.
+
+### Version 2.0 board reconstruction
 
 The [recompilation guide](recompilation.md) describes the translated gameplay paths. Native initial dealing runs bottom first in each column, with random draws for vertical offsets and gaps. In refill, the comparison at `425010` uses the column's **initial** vacancy row. A requested fire can be placed in a column with a single vacancy. With several vacancies there, that column is skipped for fire placement even when the new tile loop reaches the top. The buffer may still replenish. With seed 2 and the first two cells removed from column zero, original x86 and Wasm both draw J at -98 and T at -234, with no new fire and the RNG cursor advancing from 112 to 125. This refines the earlier reconstruction below.
 
@@ -16,7 +20,7 @@ The engine in `src/engine.js` implements the Dutch installation's gameplay rules
 - REA analyzed that reconstructed file with Hopper. Its evidence labels the local file `shipped-artifact`; the more specific provenance is a reconstruction from the isolated original's already-decrypted process memory. Data sections can contain runtime values. Code and read-only tables were inspected statically thereafter.
 - Complete REA observations: `docs/rules-evidence.rea.json`; reusable snapshot: `docs/runtime-analysis.rea.json`. Readable focused decompilations: `docs/sub_*.txt`. `docs/native-disassembly.txt` is an independent objdump disassembly of the same image. Hopper's pseudocode is not original source, has incomplete function-body coverage, and can duplicate or misrepresent control flow; assembly was checked for key numerical branches.
 
-These native-analysis files are development evidence and must not be included in the web app or desktop distribution. The port uses imported assets and JavaScript, not a native DLL at runtime.
+These native-analysis files are development evidence and must not be included in the web app or desktop distribution. The recompiled port runs WebAssembly and JavaScript with imported assets. The Classic website runs JavaScript. Neither requires the native DLL.
 
 ## Observed and derived behavior
 
@@ -80,11 +84,11 @@ The source suite was rerun on 2026-12-04 with `node --test --test-reporter=dot`:
 
 This source check does not update the packaged-release evidence. `build-verification.json` records the earlier 58-test version 1.0.1 build on 2026-10-14 at 12:56 UTC. The later pointer corrections were checked against Vite source at 19:08 UTC, as recorded in `pointer-validation.json`; those results do not establish that the existing archives contain the corrections.
 
-Remaining verification boundaries are full original-game replay through every level and rare reward sequence, shared visual/gameplay random-state alignment, and exact wall-clock behavior around blocking native animations. Native DAT/registry interchange and portable browser/desktop backups are now implemented; details follow below. The defunct online score service is excluded at the owner's request. Presentation and platform results are recorded in the animation, UI and verification ledgers. These checks do not establish exhaustive equivalence.
+The current scope requires representative play. Replaying all levels and every rare reward sequence falls outside that scope. The native process shares a random-number cursor between effects and gameplay. Its visual timing and random draws can diverge from the browser. See [animation and platform limits](parity.md#animation-and-sound). The owner excluded the defunct online score service.
 
 ## Native interchange and additional verified rules (2026-10-14)
 
-See `native-save-format.md` for the complete version-3 save/profile/registry interchange implementation and REA evidence ledger. The native save format now imports and exports, including a byte-identical original fixture round trip, editable native boards, and all four registry score tables. Runtime loading of a modified export remains unverified.
+The [version-3 format](native-save-format.md) supports a byte-identical fixture round trip, editable boards and all four registry score tables. The October audit covered the file format. On 21 December 2026 the [emulated native reader](native-reader-210.md) restored both edited boards and read their final animation curves. This test stopped before the Windows UI resumed.
 
 `0x41fbb0` (`ev_2fd0e7a185f79f881499f73d4382438e7d266402f8df83051cc1b19c8a017d73`) updates longest word only when the incoming length is strictly greater. The engine now keeps the first word on an equal-length tie. Total and current-level cleared tile type counters are retained to support the original statistics structure.
 
