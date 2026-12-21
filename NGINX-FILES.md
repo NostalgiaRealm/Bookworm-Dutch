@@ -1,6 +1,6 @@
-# Bookworm Dutch 2.1.0
+# Bookworm Dutch 2.1.1
 
-Copy the contents of `release/Bookworm-Dutch-2.1.0-web.zip` to the website directory.
+Copy the contents of `release/Bookworm-Dutch-2.1.1-web.zip` to the website directory.
 
 ```text
 bookwormdutch/

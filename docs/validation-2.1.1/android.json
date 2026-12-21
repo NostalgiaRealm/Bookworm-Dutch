@@ -1,0 +1,1074 @@
+{
+  "version": "2.1.1",
+  "web": {
+    "name": "Bookworm-Dutch-2.1.1-web.zip",
+    "bytes": 75068696,
+    "sha256": "be16a8f9f89a5e47133cb24b7e66dc55019738a21c2a9a1de0a05571e29b7f03"
+  },
+  "recompiled": {
+    "status": "passed",
+    "started": "2026-12-21T12:38:48.888Z",
+    "edition": "recomp",
+    "layouts": [
+      {
+        "label": "portrait",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "minWidth": 56.50727844238281,
+        "minHeight": 56.50725555419922,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "portrait-options",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary",
+        "count": 8,
+        "tiles": 0,
+        "minWidth": null,
+        "minHeight": null,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "landscape-options",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "visualWidth": 914.2857055664062,
+        "visualHeight": 331.4285583496094,
+        "screen": "landscape-primary",
+        "count": 8,
+        "tiles": 0,
+        "minWidth": null,
+        "minHeight": null,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "landscape",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "visualWidth": 914.2857055664062,
+        "visualHeight": 331.4285583496094,
+        "screen": "landscape-primary",
+        "count": 56,
+        "tiles": 52,
+        "minWidth": 37.18568801879883,
+        "minHeight": 37.18571090698242,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "portrait-return",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "minWidth": 56.50727844238281,
+        "minHeight": 56.50725555419922,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      }
+    ],
+    "errors": [],
+    "retained": [
+      {
+        "label": "resume-0",
+        "ms": 51171,
+        "usedSize": 11495548,
+        "totalSize": 12599296,
+        "embedderHeapUsedSize": 1997336,
+        "backingStorageSize": 15165228
+      },
+      {
+        "label": "resume-1",
+        "ms": 55306,
+        "usedSize": 11529044,
+        "totalSize": 12861440,
+        "embedderHeapUsedSize": 1971936,
+        "backingStorageSize": 15165228
+      },
+      {
+        "label": "resume-2",
+        "ms": 59322,
+        "usedSize": 11581124,
+        "totalSize": 12599296,
+        "embedderHeapUsedSize": 2038656,
+        "backingStorageSize": 15165228
+      },
+      {
+        "label": "resume-3",
+        "ms": 63388,
+        "usedSize": 11615824,
+        "totalSize": 12861440,
+        "embedderHeapUsedSize": 1976432,
+        "backingStorageSize": 15165228
+      },
+      {
+        "label": "resume-4",
+        "ms": 67488,
+        "usedSize": 11629312,
+        "totalSize": 12861440,
+        "embedderHeapUsedSize": 2005568,
+        "backingStorageSize": 15165228
+      }
+    ],
+    "loads": {
+      "cold": {
+        "menuMs": 12757,
+        "firstGameplayMs": 18969,
+        "view": {
+          "width": 800,
+          "height": 360,
+          "dpr": 2.000000037252903,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 800,
+          "visualHeight": 360,
+          "screen": "landscape-primary"
+        },
+        "requests": 11,
+        "cached": 0,
+        "bytes": 13004005,
+        "medianHeaderMs": 103.175
+      },
+      "level": {
+        "wordToInteractiveMs": 6066,
+        "fromBoardMs": 8412,
+        "level": 2,
+        "requests": 0,
+        "cached": 0,
+        "bytes": 0
+      },
+      "warm": {
+        "menuMs": 2914,
+        "firstGameplayMs": 5616,
+        "view": {
+          "width": 800,
+          "height": 360,
+          "dpr": 2.000000037252903,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 800,
+          "visualHeight": 360,
+          "screen": "landscape-primary"
+        },
+        "requests": 9,
+        "cached": 9,
+        "bytes": 0
+      }
+    },
+    "chrome": "158.0.8127.125",
+    "heapLimit": 1070000000,
+    "conditions": {
+      "cpu": 8,
+      "network": {
+        "offline": false,
+        "latency": 100,
+        "downloadThroughput": 625000,
+        "uploadThroughput": 250000
+      },
+      "normal": {
+        "medianMs": 2,
+        "durations": [
+          6.700000000004366,
+          3.7999999999956344,
+          2.2000000000043656,
+          2,
+          2
+        ],
+        "x": 592.1081888842018
+      },
+      "throttled": {
+        "medianMs": 16.400000000001455,
+        "durations": [
+          17.5,
+          20.400000000001455,
+          16.799999999995634,
+          16.400000000001455,
+          15.30000000000291
+        ],
+        "x": 592.1081888842018
+      }
+    },
+    "fire": {
+      "view": {
+        "width": 800,
+        "height": 360,
+        "dpr": 2.000000037252903,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "visualWidth": 800,
+        "visualHeight": 360,
+        "screen": "landscape-primary"
+      },
+      "index": 23,
+      "elapsedMs": 7001.600000000006,
+      "submissions": 420,
+      "glows": 419,
+      "unique": 404,
+      "fps": 57.70109689213889,
+      "p95GapMs": 23.5,
+      "maxGapMs": 70.19999999999709,
+      "atLeast30": true
+    },
+    "fullscreen": {
+      "supported": true,
+      "states": [
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": false,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        }
+      ]
+    },
+    "peak": {
+      "label": "warm",
+      "ms": 48460,
+      "usedSize": 22758796,
+      "totalSize": 30785536,
+      "embedderHeapUsedSize": 6383888,
+      "backingStorageSize": 21930158,
+      "headroomBytes": 1047241204
+    },
+    "liveGrowth": {
+      "cycles": 4,
+      "bytes": 133764,
+      "backingBytes": 0
+    },
+    "durationMs": 81576,
+    "device": {
+      "model": "sdk_gphone64_x86_64",
+      "android": "16",
+      "abi": "x86_64",
+      "size": "Physical size: 1080x2400",
+      "density": "Physical density: 420"
+    },
+    "peakByPhase": {
+      "cold": 16222212,
+      "fire": 14711480,
+      "level": 15546760,
+      "level-up": 13599156,
+      "resume-0": 11495548,
+      "resume-1": 11529044,
+      "resume-2": 11581124,
+      "resume-3": 11615824,
+      "resume-4": 11629312,
+      "shuffle": 14937736,
+      "warm": 22758796
+    },
+    "events": [
+      {
+        "phase": "cold",
+        "type": "title",
+        "ms": 11628
+      },
+      {
+        "phase": "cold",
+        "type": "tutorial",
+        "ms": 15747,
+        "mode": "classic"
+      },
+      {
+        "phase": "cold",
+        "type": "board",
+        "ms": 17756,
+        "mode": "classic",
+        "score": 0
+      },
+      {
+        "phase": "cold",
+        "type": "options",
+        "ms": 21298
+      },
+      {
+        "phase": "level",
+        "type": "word",
+        "ms": 24693,
+        "word": "TOEWERP",
+        "score": 1120,
+        "points": 1120,
+        "level": 1,
+        "mode": "classic"
+      },
+      {
+        "phase": "level",
+        "type": "word",
+        "ms": 25976,
+        "word": "HAVEN",
+        "score": 2560,
+        "points": 1440,
+        "level": 1,
+        "mode": "classic"
+      },
+      {
+        "phase": "level",
+        "type": "word",
+        "ms": 27594,
+        "word": "TELEWERK",
+        "score": 4080,
+        "points": 1520,
+        "level": 2,
+        "mode": "classic"
+      },
+      {
+        "phase": "level",
+        "type": "level-up",
+        "ms": 30808,
+        "score": 4080
+      },
+      {
+        "phase": "shuffle",
+        "type": "shuffle",
+        "ms": 33059
+      },
+      {
+        "phase": "warm",
+        "type": "title",
+        "ms": 45571
+      },
+      {
+        "phase": "warm",
+        "type": "board",
+        "ms": 48369,
+        "mode": "classic",
+        "score": 4080
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 53196,
+        "mode": "classic",
+        "score": 4080
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 57290,
+        "mode": "classic",
+        "score": 4080
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 61310,
+        "mode": "classic",
+        "score": 4080
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 65400,
+        "mode": "classic",
+        "score": 4080
+      },
+      {
+        "phase": "layout",
+        "type": "invalid",
+        "ms": 70176,
+        "word": "KEV"
+      },
+      {
+        "phase": "layout",
+        "type": "invalid",
+        "ms": 76675,
+        "word": "KEV"
+      },
+      {
+        "phase": "layout",
+        "type": "invalid",
+        "ms": 79523,
+        "word": "KEV"
+      },
+      {
+        "phase": "layout",
+        "type": "word",
+        "ms": 80347,
+        "word": "BELENER",
+        "score": 5060,
+        "points": 980,
+        "level": 2,
+        "mode": "classic"
+      }
+    ],
+    "gameplayScore": 5060
+  },
+  "classic": {
+    "status": "passed",
+    "started": "2026-12-21T12:40:14.782Z",
+    "edition": "classic",
+    "layouts": [
+      {
+        "label": "portrait",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "minWidth": 56.50727844238281,
+        "minHeight": 56.50725555419922,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "portrait-options",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary",
+        "count": 8,
+        "tiles": 0,
+        "minWidth": null,
+        "minHeight": null,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "landscape-options",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "visualWidth": 914.2857055664062,
+        "visualHeight": 331.4285583496094,
+        "screen": "landscape-primary",
+        "count": 8,
+        "tiles": 0,
+        "minWidth": null,
+        "minHeight": null,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "landscape",
+        "width": 914,
+        "height": 331,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "visualWidth": 914.2857055664062,
+        "visualHeight": 331.4285583496094,
+        "screen": "landscape-primary",
+        "count": 56,
+        "tiles": 52,
+        "minWidth": 37.18568801879883,
+        "minHeight": 37.18571090698242,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      },
+      {
+        "label": "portrait-return",
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary",
+        "count": 57,
+        "tiles": 52,
+        "minWidth": 56.50727844238281,
+        "minHeight": 56.50725555419922,
+        "overlaps": [],
+        "clipped": [],
+        "blocked": []
+      }
+    ],
+    "errors": [],
+    "retained": [
+      {
+        "label": "resume-0",
+        "ms": 48157,
+        "usedSize": 12714512,
+        "totalSize": 13385728,
+        "embedderHeapUsedSize": 2028472,
+        "backingStorageSize": 15037764
+      },
+      {
+        "label": "resume-1",
+        "ms": 52248,
+        "usedSize": 12726296,
+        "totalSize": 13910016,
+        "embedderHeapUsedSize": 1957016,
+        "backingStorageSize": 15037764
+      },
+      {
+        "label": "resume-2",
+        "ms": 56354,
+        "usedSize": 12798676,
+        "totalSize": 13910016,
+        "embedderHeapUsedSize": 2057640,
+        "backingStorageSize": 15037764
+      },
+      {
+        "label": "resume-3",
+        "ms": 60465,
+        "usedSize": 12802760,
+        "totalSize": 14172160,
+        "embedderHeapUsedSize": 2058760,
+        "backingStorageSize": 15037764
+      },
+      {
+        "label": "resume-4",
+        "ms": 64552,
+        "usedSize": 12816560,
+        "totalSize": 14172160,
+        "embedderHeapUsedSize": 2066096,
+        "backingStorageSize": 15037764
+      }
+    ],
+    "loads": {
+      "cold": {
+        "menuMs": 11881,
+        "firstGameplayMs": 17350,
+        "view": {
+          "width": 800,
+          "height": 360,
+          "dpr": 2.000000037252903,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 800,
+          "visualHeight": 360,
+          "screen": "landscape-primary"
+        },
+        "requests": 10,
+        "cached": 0,
+        "bytes": 12910255,
+        "medianHeaderMs": 104.028
+      },
+      "level": {
+        "wordToInteractiveMs": 6354,
+        "fromBoardMs": 7331,
+        "level": 2,
+        "requests": 0,
+        "cached": 0,
+        "bytes": 0
+      },
+      "warm": {
+        "menuMs": 2975,
+        "firstGameplayMs": 5315,
+        "view": {
+          "width": 800,
+          "height": 360,
+          "dpr": 2.000000037252903,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 800,
+          "visualHeight": 360,
+          "screen": "landscape-primary"
+        },
+        "requests": 8,
+        "cached": 8,
+        "bytes": 0
+      }
+    },
+    "chrome": "158.0.8127.125",
+    "heapLimit": 1070000000,
+    "conditions": {
+      "cpu": 8,
+      "network": {
+        "offline": false,
+        "latency": 100,
+        "downloadThroughput": 625000,
+        "uploadThroughput": 250000
+      },
+      "normal": {
+        "medianMs": 2.1000000000058208,
+        "durations": [
+          3.8999999999941792,
+          3.1000000000058208,
+          2.6999999999825377,
+          2.1000000000058208,
+          2.1000000000058208
+        ],
+        "x": 592.1081888842018
+      },
+      "throttled": {
+        "medianMs": 15.900000000023283,
+        "durations": [
+          18.10000000000582,
+          14.10000000000582,
+          21.79999999998836,
+          16.5,
+          15.900000000023283
+        ],
+        "x": 592.1081888842018
+      }
+    },
+    "fire": {
+      "view": {
+        "width": 800,
+        "height": 360,
+        "dpr": 2.000000037252903,
+        "full": true,
+        "pixels": [
+          640,
+          480
+        ],
+        "visualWidth": 800,
+        "visualHeight": 360,
+        "screen": "landscape-primary"
+      },
+      "index": 23,
+      "elapsedMs": 7001,
+      "submissions": 420,
+      "glows": 419,
+      "unique": 403,
+      "fps": 57.563205256391946,
+      "p95GapMs": 22.699999999982538,
+      "maxGapMs": 51.19999999998254,
+      "atLeast30": true
+    },
+    "fullscreen": {
+      "supported": true,
+      "states": [
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": false,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        },
+        {
+          "width": 914,
+          "height": 331,
+          "dpr": 2.625,
+          "full": true,
+          "pixels": [
+            640,
+            480
+          ],
+          "visualWidth": 914.2857055664062,
+          "visualHeight": 331.4285583496094,
+          "screen": "landscape-primary"
+        }
+      ]
+    },
+    "peak": {
+      "label": "warm",
+      "ms": 45497,
+      "usedSize": 24735148,
+      "totalSize": 37789696,
+      "embedderHeapUsedSize": 16008248,
+      "backingStorageSize": 50093006,
+      "headroomBytes": 1045264852
+    },
+    "liveGrowth": {
+      "cycles": 4,
+      "bytes": 102048,
+      "backingBytes": 0
+    },
+    "durationMs": 78369,
+    "device": {
+      "model": "sdk_gphone64_x86_64",
+      "android": "16",
+      "abi": "x86_64",
+      "size": "Physical size: 1080x2400",
+      "density": "Physical density: 420"
+    },
+    "peakByPhase": {
+      "cold": 18457536,
+      "fire": 15470640,
+      "level": 15465652,
+      "level-up": 13502500,
+      "resume-0": 12714512,
+      "resume-1": 12726296,
+      "resume-2": 12798676,
+      "resume-3": 12802760,
+      "resume-4": 12816560,
+      "shuffle": 14756064,
+      "warm": 24735148
+    },
+    "events": [
+      {
+        "phase": "cold",
+        "type": "title",
+        "ms": 10899
+      },
+      {
+        "phase": "cold",
+        "type": "tutorial",
+        "ms": 14726,
+        "mode": "classic"
+      },
+      {
+        "phase": "cold",
+        "type": "board",
+        "ms": 16415,
+        "mode": "classic",
+        "score": 0
+      },
+      {
+        "phase": "cold",
+        "type": "options",
+        "ms": 19621
+      },
+      {
+        "phase": "level",
+        "type": "word",
+        "ms": 22904,
+        "word": "TALIEHAKEN",
+        "score": 1900,
+        "points": 1900,
+        "level": 1,
+        "mode": "classic"
+      },
+      {
+        "phase": "level",
+        "type": "word",
+        "ms": 24884,
+        "word": "KLIEKEN",
+        "score": 4280,
+        "points": 2380,
+        "level": 2,
+        "mode": "classic"
+      },
+      {
+        "phase": "level",
+        "type": "level-up",
+        "ms": 28101,
+        "score": 4280
+      },
+      {
+        "phase": "shuffle",
+        "type": "shuffle",
+        "ms": 30330
+      },
+      {
+        "phase": "warm",
+        "type": "title",
+        "ms": 42910
+      },
+      {
+        "phase": "warm",
+        "type": "board",
+        "ms": 45904,
+        "mode": "classic",
+        "score": 4280
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 50187,
+        "mode": "classic",
+        "score": 4280
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 54319,
+        "mode": "classic",
+        "score": 4280
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 58444,
+        "mode": "classic",
+        "score": 4280
+      },
+      {
+        "phase": "repeated",
+        "type": "board",
+        "ms": 62536,
+        "mode": "classic",
+        "score": 4280
+      },
+      {
+        "phase": "layout",
+        "type": "invalid",
+        "ms": 67237,
+        "word": "OED"
+      },
+      {
+        "phase": "layout",
+        "type": "invalid",
+        "ms": 73661,
+        "word": "OED"
+      },
+      {
+        "phase": "layout",
+        "type": "invalid",
+        "ms": 76435,
+        "word": "OED"
+      },
+      {
+        "phase": "layout",
+        "type": "word",
+        "ms": 77276,
+        "word": "NABUUR",
+        "score": 5300,
+        "points": 1020,
+        "level": 2,
+        "mode": "classic"
+      }
+    ],
+    "gameplayScore": 5300
+  },
+  "touchRecompiled": {
+    "status": "passed",
+    "started": "2026-12-21T12:41:38.619Z",
+    "edition": "recomp",
+    "chrome": "158.0.8127.125",
+    "test": {
+      "view": {
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary"
+      },
+      "word": "BYE",
+      "empty": {
+        "down": [],
+        "up": [
+          "bad.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 0,
+        "moveDelta": 0
+      },
+      "selected": [
+        "nextselect.ogg",
+        "nextselect.ogg",
+        "nextselect.ogg"
+      ],
+      "valid": {
+        "down": [
+          "buttonclick.ogg"
+        ],
+        "up": [
+          "wordcomplete.ogg",
+          "up1.ogg",
+          "piece_hit.ogg",
+          "up2.ogg",
+          "piece_hit.ogg",
+          "up3.ogg",
+          "piece_hit.ogg",
+          "chomp.ogg",
+          "chomp.ogg",
+          "chomp.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 390,
+        "moveDelta": 1
+      },
+      "resumedScore": 390
+    },
+    "durationMs": 14638,
+    "errors": []
+  },
+  "touchClassic": {
+    "status": "passed",
+    "started": "2026-12-21T12:41:57.495Z",
+    "edition": "classic",
+    "chrome": "158.0.8127.125",
+    "test": {
+      "view": {
+        "width": 411,
+        "height": 834,
+        "dpr": 2.625,
+        "full": true,
+        "pixels": [
+          840,
+          1328
+        ],
+        "visualWidth": 411.4285583496094,
+        "visualHeight": 834.2857055664062,
+        "screen": "portrait-primary"
+      },
+      "word": "ACH",
+      "empty": {
+        "down": [],
+        "up": [
+          "bad.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 0,
+        "moveDelta": 0
+      },
+      "selected": [
+        "nextselect.ogg",
+        "nextselect.ogg",
+        "nextselect.ogg"
+      ],
+      "valid": {
+        "down": [
+          "buttonclick.ogg"
+        ],
+        "up": [
+          "wordcomplete.ogg",
+          "up1.ogg",
+          "piece_hit.ogg",
+          "up2.ogg",
+          "piece_hit.ogg",
+          "up3.ogg",
+          "piece_hit.ogg",
+          "chomp.ogg",
+          "chomp.ogg",
+          "chomp.ogg"
+        ],
+        "initialScore": 0,
+        "heldScore": 0,
+        "releasedScore": 330,
+        "moveDelta": 1
+      },
+      "resumedScore": 330
+    },
+    "durationMs": 14603,
+    "errors": []
+  }
+}

@@ -1,8 +1,14 @@
-# Bookworm Dutch 2.1.0 · Classic JavaScript website
+# Bookworm Dutch 2.1.1 · Classic JavaScript website
 
 This report covers `/bookwormdutch/classic/`. The site runs the [preserved JavaScript engine](../classic-src/engine.js) with shared display, audio, download and save fixes. It has both Classic (turn-based) and Action modes. The [recompiled edition](functional-parity.md) has its own results. See [Classic provenance](hosting.md#classic-provenance) for the original source revision and build process.
 
-## Final web ZIP retest
+## 2.1.1 submit sound and upgrade
+
+Select three normal tiles that form a word, then press and release **Voer in**. The [original Dutch button](validation-2.1.0/original-game.md#submit-sound) clicked on press. The 2.1.0 control omitted that click. In 2.1.1 the enabled button clicks once on press, then submits on release. The [Chromium sound checks](validation-2.1.1/sound.json) reproduced the missing click in 2.1.0 and confirmed the sequence with a mouse and portrait touch in this edition, both in the ZIP and live. Each restored the letters and score after reopening.
+
+The JavaScript edition passed the [staged](validation-2.1.1/staging.json) and [live](validation-2.1.1/live.json) upgrades. After restart and another word, live Classic / Action scores were 390 / 240 for the returning player and 420 / 300 for the old tab. Fresh play and Classic import passed too. See the [2.1.1 test report](validation-2.1.1/README.md) for refusal recovery, game routes, Android and save transfers.
+
+## 2.1.0 web ZIP retest
 
 The [final browser runs](validation-2.1.0/final-browser.json) reached level-up and a natural loss at 7,860 points with a new Classic player. QUILT, SKIEN and MATRIXEN were among the scored words. Qu, bonuses, gem use, fire, shuffle, score entry, retry and Action were exercised. An additional word after a browser restart brought the replacement board to 270 points. Chromium's highest sampled JS heap was 56.6 MiB. The shorter touch run reached 240 on its resumed board. Firefox, WebKit and the /classic/ route at a separate HTTPS root also passed. See the [phone results](validation-2.1.0/android.md) for the emulator run and the landscape rendering change.
 
@@ -33,10 +39,6 @@ The [input driver](../scripts/play-player.mjs) searched a copy of the board for 
 - **Limited hosting.** A simulated 429 blocked the old title screen. Bundling reduced requests to the playable title from 187 to 5 and from 3 to 1 during the ordinary menu-to-board check. A local run recovered from four 429 responses and one 503 across startup, deferred effects and music. It exercised backoff, Retry-After seconds and a date. After seven consecutive refusals, lifting the limit and choosing **Opnieuw proberen** restored startup. All three new runs saved a scored word and matched eight successful response bodies against the build. Only loopback was throttled.
 - **Audio delayed by a busy host.** While the effects file was pending, a sequence of clicks could play all at once and muting then unmuting could revive an earlier click. The [audio regression](../tests/audio.test.js) reproduced both failures. The shared player now drops cues at least one note interval (100 ms) late, cancels pending effects on mute and keeps intentional delays. A second run played only the recent click, plus later cues at their scheduled times.
 - **Landscape touch controls.** In Android Chrome, the bottom edge of Options and top of the Lex shuffle target shared one logical pixel. Shuffle now starts below Options. The [Android retest](validation-2.1.0/android.md) checks hit areas, invalid words, dragging, rotation, fullscreen and scoring after rotation. The original desktop game had no phone layout.
-
-## Follow-up after publication
-
-Select three normal letters forming a word and press **Voer in**. In the [original Dutch game](validation-2.1.0/original-game.md#submit-sound) the button clicks on press. The 2.1.0 release omitted that sound and played the word cue on release. The shared control in the current source restores the click. Mouse and portrait touch tests in Chromium each confirmed one click, one submission and successful save and reload. The published 2.1.0 files are unchanged.
 
 ## Website upgrade
 

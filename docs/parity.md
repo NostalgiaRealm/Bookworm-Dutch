@@ -1,6 +1,8 @@
-# Dutch Bookworm 2.1.0 verification and differences
+# Dutch Bookworm 2.1.1 verification and differences
 
-The [recompilation guide](recompilation.md) identifies which gameplay routines run in WebAssembly and which functions the browser handles. The [2.1.0 playthrough report](functional-parity.md) covers real inputs, save recovery, website upgrades and platform checks. The archived [Classic site](functional-parity-classic.md) runs its own JavaScript game. Both editions share the Canvas renderer.
+The [recompilation guide](recompilation.md) identifies which gameplay routines run in WebAssembly and which functions the browser handles. The [playthrough report](functional-parity.md) covers real inputs, save recovery, website upgrades and platform checks. The archived [Classic site](functional-parity-classic.md) runs its own JavaScript game. Both editions share the Canvas renderer.
+
+In 2.1.1 both editions restore the original click on a valid **Voer in** press. The [sound traces](validation-2.1.1/sound.json) compare 2.1.0, the new ZIP and the live sites. See the [2.1.1 checks](validation-2.1.1/README.md) for gameplay, upgrades and packages.
 
 This port targets the activated Dutch edition supplied by the owner. The owner explicitly excluded the defunct online score service. Registration/trial restrictions and obsolete update services are outside this activated-game port. The testing scope covers representative play through game over and shorter checks of the other modes and platforms.
 

@@ -1,0 +1,390 @@
+{
+  "browser": "Playwright WPE WebKit on Linux, headless",
+  "capture": "Isolated 48000 Hz mono 16-bit monitor",
+  "eventUnits": [
+    "event name",
+    "elapsed ms since play call",
+    "media position ms",
+    "duration s"
+  ],
+  "tests": {
+    "game": [
+      {
+        "firstEvents": [
+          [
+            "playing",
+            241,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            600,
+            363,
+            200.08
+          ],
+          [
+            "timeupdate",
+            865,
+            628,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5250,
+          5002,
+          200.08
+        ],
+        "seconds": 5.71,
+        "peakLastSecond": 4638,
+        "peakAll": 18841
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            324,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            601,
+            74885,
+            200.08
+          ],
+          [
+            "timeupdate",
+            865,
+            75147,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5059,
+          79332,
+          200.08
+        ],
+        "seconds": 5.65,
+        "peakLastSecond": 0,
+        "peakAll": 19151
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            396,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            668,
+            272,
+            200.08
+          ],
+          [
+            "timeupdate",
+            926,
+            529,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5147,
+          4739,
+          200.08
+        ],
+        "seconds": 5.73,
+        "peakLastSecond": 4834,
+        "peakAll": 19302
+      }
+    ],
+    "singleTrack": [
+      {
+        "firstEvents": [
+          [
+            "playing",
+            78,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            327,
+            253,
+            200.08
+          ],
+          [
+            "timeupdate",
+            577,
+            502,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5577,
+          5491,
+          200.08
+        ],
+        "seconds": 5.71,
+        "peakLastSecond": 3132,
+        "peakAll": 5681
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            80,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            329,
+            251,
+            200.08
+          ],
+          [
+            "timeupdate",
+            579,
+            501,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5580,
+          5490,
+          200.08
+        ],
+        "seconds": 5.7,
+        "peakLastSecond": 3132,
+        "peakAll": 5681
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            80,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            329,
+            251,
+            200.08
+          ],
+          [
+            "timeupdate",
+            579,
+            500,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5579,
+          5489,
+          200.08
+        ],
+        "seconds": 5.69,
+        "peakLastSecond": 3132,
+        "peakAll": 5681
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            80,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            330,
+            250,
+            200.08
+          ],
+          [
+            "timeupdate",
+            580,
+            500,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5580,
+          5488,
+          200.08
+        ],
+        "seconds": 5.69,
+        "peakLastSecond": 3132,
+        "peakAll": 5681
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            76,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            325,
+            253,
+            200.08
+          ],
+          [
+            "timeupdate",
+            575,
+            503,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          5575,
+          5491,
+          200.08
+        ],
+        "seconds": 5.7,
+        "peakLastSecond": 3132,
+        "peakAll": 5681
+      }
+    ],
+    "simpleTrackChange": [
+      {
+        "firstEvents": [
+          [
+            "playing",
+            61,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            310,
+            74856,
+            200.08
+          ],
+          [
+            "timeupdate",
+            560,
+            75106,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          4811,
+          79346,
+          200.08
+        ],
+        "seconds": 5.77,
+        "peakLastSecond": 0,
+        "peakAll": 3772
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            76,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            325,
+            251,
+            200.08
+          ],
+          [
+            "timeupdate",
+            575,
+            500,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          4825,
+          4741,
+          200.08
+        ],
+        "seconds": 5.76,
+        "peakLastSecond": 3867,
+        "peakAll": 5681
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            67,
+            0,
+            114.66
+          ],
+          [
+            "timeupdate",
+            316,
+            250,
+            114.66
+          ],
+          [
+            "timeupdate",
+            566,
+            499,
+            114.66
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          4951,
+          1993,
+          114.66
+        ],
+        "seconds": 5.77,
+        "peakLastSecond": 7621,
+        "peakAll": 9777
+      },
+      {
+        "firstEvents": [
+          [
+            "playing",
+            78,
+            0,
+            200.08
+          ],
+          [
+            "timeupdate",
+            328,
+            252,
+            200.08
+          ],
+          [
+            "timeupdate",
+            578,
+            501,
+            200.08
+          ]
+        ],
+        "lastEvent": [
+          "timeupdate",
+          4828,
+          4743,
+          200.08
+        ],
+        "seconds": 5.77,
+        "peakLastSecond": 3867,
+        "peakAll": 5681
+      }
+    ]
+  }
+}

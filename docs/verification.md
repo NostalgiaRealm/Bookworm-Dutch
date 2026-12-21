@@ -1,5 +1,7 @@
 # Verification records
 
+The [2.1.1 release checks](validation-2.1.1/README.md) cover the restored button sound, both web editions, desktop packages and updates from 2.1.0.
+
 The [2.1.0 verification report](validation-2.1.0/README.md) covers gameplay, save safety, browser upgrades, Android and desktop tests. The [publication report](validation-2.1.0/publication.md) records independent builds from both public repositories, release download checks and the website deployment.
 
 Earlier reports cover [2.0.1 save transfer and packaging](validation-2.0.1/README.md) and [the first recompiled release, 2.0.0](recompilation.md#verification-on-december-13-2026). The following record and [1.0.1 checksums](validation-1.0.1/SHA256SUMS) cover the earlier JavaScript release.

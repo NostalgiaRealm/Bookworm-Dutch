@@ -1,0 +1,398 @@
+[
+  {
+    "target": "mac-arm64",
+    "status": "passed",
+    "sessions": [
+      {
+        "resume": false,
+        "events": [
+          {
+            "type": "tutorial",
+            "mode": "classic"
+          },
+          {
+            "type": "board",
+            "mode": "classic",
+            "gameId": "mxx9beuk-16c8h2o",
+            "score": 0,
+            "resume": false
+          },
+          {
+            "type": "word",
+            "word": "OEI",
+            "path": [
+              40,
+              41,
+              49
+            ],
+            "score": 120,
+            "points": 120,
+            "level": 1,
+            "bonus": 0,
+            "bonusWord": "",
+            "mode": "classic",
+            "used": [
+              "normal",
+              "normal",
+              "normal"
+            ],
+            "fire": 0,
+            "gems": 0,
+            "gameOver": false
+          }
+        ],
+        "errors": [],
+        "version": "2.1.1",
+        "fullscreenOnStart": true,
+        "f11": true,
+        "first": {
+          "word": "OEI",
+          "path": [
+            40,
+            41,
+            49
+          ],
+          "score": 120,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        "escapePausesInFullscreen": true
+      },
+      {
+        "resume": true,
+        "events": [
+          {
+            "type": "board",
+            "mode": "classic",
+            "gameId": "mxx9beuk-16c8h2o",
+            "score": 120,
+            "resume": true
+          },
+          {
+            "type": "word",
+            "word": "NEE",
+            "path": [
+              20,
+              13,
+              6
+            ],
+            "score": 240,
+            "points": 120,
+            "level": 1,
+            "bonus": 0,
+            "bonusWord": "",
+            "mode": "classic",
+            "used": [
+              "normal",
+              "normal",
+              "normal"
+            ],
+            "fire": 0,
+            "gems": 0,
+            "gameOver": false
+          }
+        ],
+        "errors": [],
+        "version": "2.1.1",
+        "fullscreenOnStart": true,
+        "continued": {
+          "word": "NEE",
+          "path": [
+            20,
+            13,
+            6
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      }
+    ]
+  },
+  {
+    "target": "mac-x64",
+    "status": "passed",
+    "sessions": [
+      {
+        "resume": false,
+        "events": [
+          {
+            "type": "tutorial",
+            "mode": "classic"
+          },
+          {
+            "type": "board",
+            "mode": "classic",
+            "gameId": "mxx9cgwq-16c9j3p",
+            "score": 0,
+            "resume": false
+          },
+          {
+            "type": "word",
+            "word": "AAN",
+            "path": [
+              40,
+              47,
+              48
+            ],
+            "score": 120,
+            "points": 120,
+            "level": 1,
+            "bonus": 0,
+            "bonusWord": "",
+            "mode": "classic",
+            "used": [
+              "normal",
+              "normal",
+              "normal"
+            ],
+            "fire": 0,
+            "gems": 0,
+            "gameOver": false
+          }
+        ],
+        "errors": [],
+        "version": "2.1.1",
+        "fullscreenOnStart": true,
+        "f11": true,
+        "first": {
+          "word": "AAN",
+          "path": [
+            40,
+            47,
+            48
+          ],
+          "score": 120,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        "escapePausesInFullscreen": true
+      },
+      {
+        "resume": true,
+        "events": [
+          {
+            "type": "board",
+            "mode": "classic",
+            "gameId": "mxx9cgwq-16c9j3p",
+            "score": 120,
+            "resume": true
+          },
+          {
+            "type": "word",
+            "word": "OEI",
+            "path": [
+              37,
+              45,
+              38
+            ],
+            "score": 240,
+            "points": 120,
+            "level": 1,
+            "bonus": 0,
+            "bonusWord": "",
+            "mode": "classic",
+            "used": [
+              "normal",
+              "normal",
+              "normal"
+            ],
+            "fire": 0,
+            "gems": 0,
+            "gameOver": false
+          }
+        ],
+        "errors": [],
+        "version": "2.1.1",
+        "fullscreenOnStart": true,
+        "continued": {
+          "word": "OEI",
+          "path": [
+            37,
+            45,
+            38
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      }
+    ]
+  },
+  {
+    "target": "win-x64",
+    "status": "passed",
+    "sessions": [
+      {
+        "resume": false,
+        "events": [
+          {
+            "type": "tutorial",
+            "mode": "classic"
+          },
+          {
+            "type": "board",
+            "mode": "classic",
+            "gameId": "mxx9blbs-16c8nm5",
+            "score": 0,
+            "resume": false
+          },
+          {
+            "type": "word",
+            "word": "OER",
+            "path": [
+              35,
+              34,
+              33
+            ],
+            "score": 150,
+            "points": 150,
+            "level": 1,
+            "bonus": 0,
+            "bonusWord": "",
+            "mode": "classic",
+            "used": [
+              "normal",
+              "normal",
+              "normal"
+            ],
+            "fire": 0,
+            "gems": 0,
+            "gameOver": false
+          }
+        ],
+        "errors": [],
+        "version": "2.1.1",
+        "fullscreenOnStart": true,
+        "f11": true,
+        "first": {
+          "word": "OER",
+          "path": [
+            35,
+            34,
+            33
+          ],
+          "score": 150,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        "escapePausesInFullscreen": true
+      },
+      {
+        "resume": true,
+        "events": [
+          {
+            "type": "board",
+            "mode": "classic",
+            "gameId": "mxx9blbs-16c8nm5",
+            "score": 150,
+            "resume": true
+          },
+          {
+            "type": "word",
+            "word": "IER",
+            "path": [
+              47,
+              39,
+              32
+            ],
+            "score": 300,
+            "points": 150,
+            "level": 1,
+            "bonus": 0,
+            "bonusWord": "",
+            "mode": "classic",
+            "used": [
+              "normal",
+              "normal",
+              "normal"
+            ],
+            "fire": 0,
+            "gems": 0,
+            "gameOver": false
+          }
+        ],
+        "errors": [],
+        "version": "2.1.1",
+        "fullscreenOnStart": true,
+        "continued": {
+          "word": "IER",
+          "path": [
+            47,
+            39,
+            32
+          ],
+          "score": 300,
+          "points": 150,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      }
+    ]
+  }
+]

@@ -1,14 +1,16 @@
 # Bookworm Deluxe — Nederlands
 
-Version **2.1.0** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
+Version **2.1.1** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
 
-Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.0/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
+**New in 2.1.1** — Pressing **Voer in** for a valid word plays the original button click again. Releasing it plays the word sound and rising notes. The fix applies to the recompiled game and Classic. See the [sound checks](docs/validation-2.1.1/sound.json).
+
+Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.1/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
 
 The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
 
 ## Play
 
-[Play Bookworm Dutch 2.1.0 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.1.0) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.1.0). All six [release packages](docs/validation-2.1.0/SHA256SUMS) include the recompiled gameplay, original B tile icon and updated mouse and touch controls. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
+[Play Bookworm Dutch 2.1.1 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.1.1) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.1.1). All six [release packages](docs/validation-2.1.1/SHA256SUMS) include the recompiled game and original B tile icon. The web ZIP includes both editions. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
 
 - Linux: download the AppImage or extract the Linux archive, then launch it. `./play.sh` also finds local builds in `release/`.
 - Windows: extract the Windows ZIP and run `Bookworm Dutch.exe`. Keep the extracted files together.
@@ -17,7 +19,7 @@ The artwork, fonts, dictionary, music and sound effects come from the supplied D
 
 Desktop builds start fullscreen. F11 changes fullscreen; Escape opens the pause/options screen. The website fills the viewport and requests browser fullscreen on the initial play gesture, subject to browser support. On phones, the board rearranges into a portrait layout with large touch targets. Landscape retains the original 640×480 composition.
 
-Click or tap adjacent tiles, then press **VOER IN**, Enter, or the last selected tile. In the current source, dragging back to a letter keeps it and removes the letters after it. Release over a tile to submit a valid dragged word, or outside the tiles to clear it. Right-click clears the selection. Backspace removes the last letter. In portrait mode, **WISSEN** clears it. Click Lex / **SCHUDDEN** to shuffle at the original fire penalty. Settings, profiles, independent Classic/Action saves and high scores stay on the current device and website origin.
+Click or tap adjacent tiles, then press **VOER IN**, Enter, or the last selected tile. Dragging back to a letter keeps it and removes the letters after it. Release over a tile to submit a valid dragged word, or outside the tiles to clear it. Right-click clears the selection. Backspace removes the last letter. In portrait mode, **WISSEN** clears it. Click Lex / **SCHUDDEN** to shuffle at the original fire penalty. Settings, profiles, independent Classic/Action saves and high scores stay on the current device and website origin.
 
 The original illustrated tutorial appears for new players and at new games until its “Laat dit scherm niet meer zien” option is selected. It remains accessible through **OPTIES → Hulp**.
 
@@ -35,7 +37,7 @@ Choose your player name on the menu, then **Bewaren / importeren** to export or 
 
 ## Development and builds
 
-In a 2.1.0 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
+In a 2.1.1 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
 
 ```sh
 npm ci

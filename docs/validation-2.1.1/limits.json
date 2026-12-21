@@ -1,0 +1,194 @@
+{
+  "recomp": [
+    {
+      "test": "normal",
+      "errors": [],
+      "cold": 6,
+      "move": {
+        "word": "AAI",
+        "path": [
+          20,
+          28,
+          29
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "transition": 1,
+      "checked": 9,
+      "status": "passed",
+      "refusals": 0
+    },
+    {
+      "test": "limited",
+      "errors": [],
+      "cold": 8,
+      "move": {
+        "word": "ENE",
+        "path": [
+          20,
+          27,
+          35
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "transition": 6,
+      "checked": 9,
+      "status": "passed",
+      "refusals": 6
+    },
+    {
+      "test": "denied",
+      "errors": [],
+      "retry": "Laden van bookworm.wasm mislukt (HTTP 429). Opnieuw proberen",
+      "cold": 13,
+      "move": {
+        "word": "ENE",
+        "path": [
+          22,
+          23,
+          31
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "transition": 1,
+      "checked": 9,
+      "status": "passed",
+      "refusals": 7
+    }
+  ],
+  "classic": [
+    {
+      "test": "normal",
+      "errors": [],
+      "cold": 5,
+      "move": {
+        "word": "NEE",
+        "path": [
+          7,
+          8,
+          0
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "transition": 1,
+      "checked": 8,
+      "status": "passed",
+      "refusals": 0
+    },
+    {
+      "test": "limited",
+      "errors": [],
+      "cold": 6,
+      "move": {
+        "word": "AAI",
+        "path": [
+          27,
+          20,
+          13
+        ],
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "transition": 6,
+      "checked": 8,
+      "status": "passed",
+      "refusals": 5
+    },
+    {
+      "test": "denied",
+      "errors": [],
+      "retry": "Laden van assets/data-f73fcf2b4b0e6efc.bin mislukt (HTTP 429). Opnieuw proberen",
+      "cold": 12,
+      "move": {
+        "word": "REI",
+        "path": [
+          37,
+          30,
+          22
+        ],
+        "score": 150,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "bonusWord": "",
+        "mode": "classic",
+        "used": [
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "fire": 0,
+        "gems": 0,
+        "gameOver": false
+      },
+      "transition": 1,
+      "checked": 8,
+      "status": "passed",
+      "refusals": 7
+    }
+  ]
+}

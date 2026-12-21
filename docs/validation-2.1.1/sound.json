@@ -1,0 +1,293 @@
+{
+  "2.1.0": [
+    {
+      "classic": false,
+      "touch": false,
+      "word": "PLU",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": false,
+      "touch": true,
+      "word": "HEG",
+      "score": 270,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "wordcomplete",
+        "chomp",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": false,
+      "word": "OCH",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "wordcomplete",
+        "up1",
+        "up2",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": true,
+      "word": "HEF",
+      "score": 300,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    }
+  ],
+  "2.1.1": [
+    {
+      "classic": false,
+      "touch": false,
+      "word": "PLU",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "up2",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": false,
+      "touch": true,
+      "word": "DRY",
+      "score": 390,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": false,
+      "word": "HUM",
+      "score": 360,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "up2",
+        "up3",
+        "piece_hit",
+        "piece_hit",
+        "piece_hit",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": true,
+      "word": "CRU",
+      "score": 360,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    }
+  ],
+  "live-2.1.1": [
+    {
+      "classic": false,
+      "touch": false,
+      "word": "JUT",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": false,
+      "touch": true,
+      "word": "UZI",
+      "score": 300,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": false,
+      "word": "YES",
+      "score": 360,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    },
+    {
+      "classic": true,
+      "touch": true,
+      "word": "WOU",
+      "score": 330,
+      "sounds": [
+        "nextselect",
+        "nextselect",
+        "nextselect",
+        "buttonclick",
+        "wordcomplete",
+        "up1",
+        "piece_hit",
+        "up2",
+        "piece_hit",
+        "piece_hit",
+        "up3",
+        "piece_hit",
+        "chomp",
+        "chomp",
+        "chomp"
+      ],
+      "restored": true,
+      "errors": []
+    }
+  ]
+}
