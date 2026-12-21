@@ -8,7 +8,9 @@ The [final browser runs](validation-2.1.0/final-browser.json) reached level-up a
 
 ## Native save transfers
 
-The [native file checks](native-reader-210.md#browser-downloads-after-a-move) passed in both modes on the packaged and public Classic site. The edited saves survived an unchanged download, resumed after reload and scored 810 points for HET. The Dutch x86 reader restored both changed boards from the new downloads. The original Windows menus remain unverified.
+The [native file checks](native-reader-210.md#browser-downloads-after-a-move) passed in both modes on the packaged and public Classic site. The edited saves survived an unchanged download, resumed after reload and scored 810 points for HET. The Dutch x86 reader restored both changed boards from the new downloads.
+
+The [Dutch Zylom 1.30 trial on Windows XP](validation-2.1.0/original-game.md) resumed both edited boards through **Verder** and reached 5,260 points after a restart. The live Classic site imported both trial saves and returned byte-identical copies. Playing JOU in Classic mode raised the score to 5,590. OCH in Action raised it to 5,620. Both scores survived a reload.
 
 ## Player checks on the first 2.1.0 candidate
 
@@ -31,6 +33,10 @@ The [input driver](../scripts/play-player.mjs) searched a copy of the board for 
 - **Limited hosting.** A simulated 429 blocked the old title screen. Bundling reduced requests to the playable title from 187 to 5 and from 3 to 1 during the ordinary menu-to-board check. A local run recovered from four 429 responses and one 503 across startup, deferred effects and music. It exercised backoff, Retry-After seconds and a date. After seven consecutive refusals, lifting the limit and choosing **Opnieuw proberen** restored startup. All three new runs saved a scored word and matched eight successful response bodies against the build. Only loopback was throttled.
 - **Audio delayed by a busy host.** While the effects file was pending, a sequence of clicks could play all at once and muting then unmuting could revive an earlier click. The [audio regression](../tests/audio.test.js) reproduced both failures. The shared player now drops cues at least one note interval (100 ms) late, cancels pending effects on mute and keeps intentional delays. A second run played only the recent click, plus later cues at their scheduled times.
 - **Landscape touch controls.** In Android Chrome, the bottom edge of Options and top of the Lex shuffle target shared one logical pixel. Shuffle now starts below Options. The [Android retest](validation-2.1.0/android.md) checks hit areas, invalid words, dragging, rotation, fullscreen and scoring after rotation. The original desktop game had no phone layout.
+
+## Follow-up after publication
+
+Select three normal letters forming a word and press **Voer in**. In the [original Dutch game](validation-2.1.0/original-game.md#submit-sound) the button clicks on press. The 2.1.0 release omitted that sound and played the word cue on release. The shared control in the current source restores the click. Mouse and portrait touch tests in Chromium each confirmed one click, one submission and successful save and reload. The published 2.1.0 files are unchanged.
 
 ## Website upgrade
 

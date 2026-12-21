@@ -19,7 +19,8 @@ The [input driver](../scripts/play-player.mjs) reads the exposed state and searc
 | Chromium touch simulation | Rotated during play. QUO and CAFE were accepted via letters on the board. The Dutch profile name included accents. A wrong word produced dictionary feedback. Dragging back removed only later letters. The game reached level-up and a natural loss at 6,640, followed by scores, retry, Action and relaunch. |
 | Short browser runs | Chromium, installed Chrome, Playwright Firefox 146.0.1 and WebKit 26.0 exercised the tutorial, fullscreen where supported, resize, an invalid path, submission, switching modes, three Action words and profile restoration. The runner compared both boards, settings and scores after a normal browser restart. |
 | Canvas and audio | The final score sheet and book were captured during play. Timing checks cover Lex motion, feeding, spinning, fire, bounce, frozen clocks and end-of-game counters. See [animation evidence](animation-evidence.md) and [UI and sounds](ui-parity.md). The reference here is the retained Dutch code and art. Exact simultaneous visual and sound replay against the installation was not performed. |
-| Native save files | [The Dutch x86 loader](native-reader-210.md) read the original fixture and edited exports in both modes. The [browser checks](native-reader-210.md#browser-downloads-after-a-move) on the packaged and live recompiled game restored HET, scored it and exported the 5,020-point board for the same reader. The source prefix was missing, so original menu loading and continued play in the original executable could not be verified. |
+| Native save files | [The Dutch x86 loader](native-reader-210.md) read the original fixture and edited exports in both modes. The [browser checks](native-reader-210.md#browser-downloads-after-a-move) on the packaged and live recompiled game restored HET, scored it and exported the 5,020-point board for the same reader. |
+| Return from Windows XP | The [Dutch Zylom 1.30 trial](validation-2.1.0/original-game.md) resumed both edited boards through **Verder** and reached 5,260 points after a restart. The live recompiled site imported both saves and returned byte-identical copies. After further play and reload it retained 5,590 points in Classic and 5,620 in Action. |
 
 ## Fixed defects and retests
 
@@ -30,6 +31,10 @@ The [input driver](../scripts/play-player.mjs) reads the exposed state and searc
 - **Windows under Wine.** The previous Windows ZIP stayed black on the isolated Wine 11.23 desktop for 30 seconds. A compatibility trial restored the title, input, sound and the saved board. The application now selects the compatible protocol and compositing switches automatically on Wine. Native Windows keeps its normal settings. See [the package report](validation-2.1.0/README.md).
 - **Audio delayed by a busy host.** While the effects file was pending, a sequence of clicks could play all at once and muting then unmuting could revive an earlier click. The [audio regression](../tests/audio.test.js) reproduced both failures. The shared player now drops cues at least one note interval (100 ms) late, cancels pending effects on mute and keeps intentional delays. A second run played only the recent click, plus later cues at their scheduled times.
 - **Landscape touch controls.** In Android Chrome, the bottom edge of Options and top of the Lex shuffle target shared one logical pixel. Shuffle now starts below Options. The [Android retest](validation-2.1.0/android.md) checks hit areas, invalid words, dragging, rotation, fullscreen and scoring after rotation. The original desktop game had no phone layout.
+
+## Follow-up after publication
+
+Select three normal letters forming a word and press **Voer in**. In the [original Dutch game](validation-2.1.0/original-game.md#submit-sound) the button clicks on press. The 2.1.0 release omitted that sound and played the word cue on release. The shared control in the current source restores the click. Mouse and portrait touch tests in Chromium each confirmed one click, one submission and successful save and reload. The published 2.1.0 files are unchanged.
 
 ## Website upgrade
 

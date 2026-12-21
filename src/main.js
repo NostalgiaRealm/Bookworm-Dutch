@@ -82,7 +82,21 @@ function resize(){
   if(old!==portrait&&dictionary)syncControls(false);
 }
 resize();addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);window.visualViewport?.addEventListener('scroll',resize);
-function makeHit(id,label,x,y,w,h,action){const el=document.createElement('button');el.className='hit';el.id='control-'+id;el.setAttribute('aria-label',label);el.title=label;Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});if(screen==='board'&&!id.startsWith('tile-'))boardButton(el,action);else el.addEventListener('click',action);el.addEventListener('pointerenter',()=>{hover=id;if(id==='scramble')renderer.setLexHover?.(true)});el.addEventListener('pointerleave',()=>{hover='';if(id==='scramble')renderer.setLexHover?.(false)});controls.append(el);return el}
+function makeHit(id,label,x,y,w,h,action){
+  const el=document.createElement('button');
+  el.className='hit';el.id='control-'+id;el.setAttribute('aria-label',label);el.title=label;
+  Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});
+  if(screen==='board'&&!id.startsWith('tile-')){
+    // The Dutch game clicks on the press. The word sound follows on release.
+    const onPress=id==='submit'?()=>{
+      if(canSelect()&&engine.preview().valid)audio.effect('buttonclick');
+    }:undefined;
+    boardButton(el,action,onPress);
+  }else el.addEventListener('click',action);
+  el.addEventListener('pointerenter',()=>{hover=id;if(id==='scramble')renderer.setLexHover?.(true)});
+  el.addEventListener('pointerleave',()=>{hover='';if(id==='scramble')renderer.setLexHover?.(false)});
+  controls.append(el);return el
+}
 function syncControls(updateLayout=true){
   if(updateLayout)resize();
   controls.replaceChildren();

@@ -32,7 +32,8 @@ The ten [animation tests](../tests/animation.test.js) and two [book tests](../te
 
 ## Original saves and platforms
 
-- The [Dutch x86 reader](native-reader-210.md) consumed the fixture, both edited 20,702-byte exports and all eight 20,676-byte browser downloads through the footer. The check verified the restored tiles, selected word, statistics, level, timers and scores in native memory. Opening the edited files through the original Windows menus and continuing there remains unverified.
+- The [Dutch x86 reader](native-reader-210.md) consumed the fixture, both edited 20,702-byte exports and all eight 20,676-byte browser downloads through the footer. The check verified the restored tiles, selected word, statistics, level, timers and scores in native memory.
+- The [Dutch Zylom 1.30 trial on Windows XP](validation-2.1.0/original-game.md) opened both edited saves through **Verder**, resumed after a restart and wrote saves that both live sites could continue. The time-limited trial matched 391 resource hashes from the original activated installation. Its launcher and DLL hashes differed, so the menu check applies to the trial.
 - Original saves omit the shared RNG cursor, previous-letter cache and refill-level cache. They preserve whole seconds of play time. The port can restore a board without being able to predict the exact later draws of the original session. Portable JSON backups preserve the port's own RNG position and milliseconds.
 - Desktop starts fullscreen. Browsers can require a gesture for audio or fullscreen. The [desktop checks](validation-2.1.0/desktop.md) cover native Windows, Wine, Linux and both Mac architectures. Safari on a physical iOS device remains unverified.
 

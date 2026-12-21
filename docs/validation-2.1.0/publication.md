@@ -10,7 +10,9 @@ The [checksums](SHA256SUMS) cover Windows x64, Linux x64 in two formats, macOS f
 
 ## Website
 
-[Bookworm Dutch](https://games.nostalgiarealm.com/bookwormdutch/) and [Classic](https://games.nostalgiarealm.com/bookwormdutch/classic/) were switched after a [same-origin rehearsal](staging.json). Both previous HTML entry points and their assets were preserved in `bw210-20261221-090528/before` on the host. All 753 files matched the deployment. The [live results](README.md#public-switch) include both closed and running older browsers, a fresh start and Classic import. The existing [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) links reach the two verified addresses.
+[Bookworm Dutch](https://games.nostalgiarealm.com/bookwormdutch/) and [Classic](https://games.nostalgiarealm.com/bookwormdutch/classic/) were switched after a [same-origin rehearsal](staging.json). Both previous HTML entry points and their assets were preserved in `bw210-20261221-090528/before` on the host. All 753 files matched the deployment. The [live results](README.md#public-switch) include both closed and running older browsers, a fresh start and Classic import.
+
+The [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) card on WordPress now lists version 2.1.0 for Windows, Linux and macOS. We verified the screenshot and checked that **Play** opens the recompiled game and **Classic** opens the JavaScript edition.
 
 ## Verification after publication
 
@@ -40,4 +42,6 @@ Each newly built web ZIP was extracted and served over a separate local HTTPS or
 
 ## Native save downloads
 
-[Eight additional checks](../native-reader-210.md#browser-downloads-after-a-move) exercised Classic and Action modes in each edition on both the extracted ZIP and the public site. Every unchanged download matched its edited input. After submitting HET, all eight downloads restored 5,020 points and the expected 52 tiles in the original Dutch x86 reader. These tests cover the browser controls and native deserialization. The original Windows installation was unavailable for a menu replay.
+[Eight additional checks](../native-reader-210.md#browser-downloads-after-a-move) exercised Classic and Action modes in each edition on both the extracted ZIP and the public site. Every unchanged download matched its edited input. After submitting HET, all eight downloads restored 5,020 points and the expected 52 tiles in the original Dutch x86 reader.
+
+On 21 December we also [played both edited saves in the Dutch Zylom 1.30 trial](original-game.md) on an isolated Windows XP system. Both public websites then imported the saves written by the trial, accepted another word in each mode and retained the new scores after reload.

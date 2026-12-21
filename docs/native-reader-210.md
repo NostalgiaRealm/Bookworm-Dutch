@@ -23,6 +23,10 @@ Before play, each imported profile held the expected mode, clocks and selected n
 
 The Dutch reader consumed every changed file to the last byte. Its restored objects matched the browser save for all 52 letters and tile types, 624 board generator words, mode, score, level, timers, word count, cleared selection, bonus BOEK, best word HET and longest word BOEKWORM. The format omits the generator cursor, so matching these words cannot establish identical future draws. The two hosts and both editions produced identical files for each mode in this run. Timing can change the hashes on a later run.
 
+## Testing the original Windows menus
+
+The [Dutch 1.30 Windows XP trial](validation-2.1.0/original-game.md) separately opened both edited files via **Verder**. HET and BED scored in both modes across a full restart. Both live websites then continued the saves written by the original game.
+
 ## Scope
 
 Unicorn executed the [Dutch loader](native-save-format.md) at `0x422330` from its successful file-open branch `0x422453` through the footer decoder, stopping immediately before `fclose` at `0x422eb7`. The harness supplied empty destination objects, an in-memory `fread`, allocation and disposal. It provided the Lex widget shell and skipped the visibility callback. The native virtual reader at `0x442780` loaded the widget's saved fields. This check covers deserialization. It does not launch the game, choose a profile through its UI, or test further play in the original executable.

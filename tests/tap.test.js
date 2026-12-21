@@ -18,3 +18,27 @@ test('the first tap after dragging submits exactly once, with or without a compa
   send('click',{detail:0});send('click',{pointerType:'mouse'});
   assert.equal(count,4);
 });
+
+test('press feedback precedes submission and ignores secondary and synthetic clicks',()=>{
+  const el=new EventTarget();
+  el.getBoundingClientRect=()=>({left:0,top:0,right:100,bottom:40});
+  const events=[];
+  boardButton(el,()=>events.push('submit'),()=>events.push('press'));
+  const send=(type,props={})=>el.dispatchEvent(Object.assign(new Event(type),{
+    pointerId:1,pointerType:'mouse',button:0,detail:1,isPrimary:true,clientX:10,clientY:10,...props
+  }));
+  send('pointerdown',{button:2});
+  send('pointerdown',{isPrimary:false,pointerType:'touch'});
+  assert.deepEqual(events,[]);
+  send('pointerdown');
+  assert.deepEqual(events,['press']);
+  send('pointerup');
+  send('click');
+  assert.deepEqual(events,['press','submit']);
+  events.length=0;
+  for(const type of ['pointerdown','pointerup','click']) send(type,{pointerType:'touch'});
+  assert.deepEqual(events,['press','submit']);
+  events.length=0;
+  send('click',{detail:0});
+  assert.deepEqual(events,['submit']);
+});
