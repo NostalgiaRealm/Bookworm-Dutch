@@ -1,6 +1,6 @@
 # Bookworm Dutch 2.1.0 desktop checks
 
-On 21 December 2026 the initial 2.1.0 candidate’s Linux tar archive, Linux AppImage in extraction mode and Windows ZIP under Wine 11.23 passed ten offline launches in total. Each of five fresh starts was followed by a full exit and a restart with the saved player. This report covers the Linux host checks. Native Windows and macOS execution require separate evidence.
+On 21 December 2026 the final 2.1.0 Linux tar archive, Linux AppImage in extraction mode and Windows ZIP under Wine 11.23 passed ten offline launches in total. Each of five fresh starts was followed by a full exit and a restart with the saved player. This report covers the Linux host checks. See the [native results](#native-windows-and-macos-results) for Windows and macOS.
 
 ## Windows startup regression
 
@@ -10,17 +10,19 @@ The same 2.0.1 archive reached the title on both launches at the 1.5-second samp
 
 In 2.1.0 the [Electron host](../../electron/main.cjs) automatically selects the file protocol adapter and changes compositing when Windows reports both Wine environment markers. The save origin remains `app://bookworm`. The renderer sandbox and context isolation remain enabled. Native Windows keeps its usual defaults. Each retest below used the extracted `Bookworm Dutch.exe` without any compatibility or diagnostic switches.
 
-## Initial offline results
+## Final offline results
+
+The [offline run data](offline.json) identifies each archive and the measurements from the two launches. The packaged Linux app also passed the internal diagnostic with fixture imports and exports, tutorial, scores, level-up and game over.
 
 Each row used a separate profile. Each Windows row also used its own new 64-bit Wine prefix. Both values in a pair are in fresh / returning order. Timing is the elapsed time from process launch to the first sampled title image. The test required a second match before input.
 
 | Package | First title, seconds | Recorded audio RMS | Saved player and board | Result |
 |---|---:|---:|---|---|
-| Linux x64 tar.gz | 0.5 / 0.5 | 2257.3 / 1622.3 | Match | Pass |
-| Linux x86-64 AppImage | 1.0 / 1.0 | 2212.7 / 1599.1 | Match | Pass |
-| Windows x64 ZIP, Wine run 1 | 1.5 / 1.5 | 2175.6 / 1465.6 | Match | Pass |
-| Windows x64 ZIP, Wine run 2 | 1.5 / 1.5 | 2178.2 / 1474.0 | Match | Pass |
-| Windows x64 ZIP, Wine run 3 | 1.5 / 1.5 | 2197.7 / 1473.8 | Match | Pass |
+| Linux x64 tar.gz | 0.5 / 0.5 | 2262.2 / 1629.6 | Match | Pass |
+| Linux x86-64 AppImage | 1.0 / 1.0 | 2213.7 / 1601.1 | Match | Pass |
+| Windows x64 ZIP, Wine run 1 | 1.5 / 1.5 | 2211.4 / 1488.7 | Match | Pass |
+| Windows x64 ZIP, Wine run 2 | 1.5 / 1.5 | 2196.2 / 1482.2 | Match | Pass |
+| Windows x64 ZIP, Wine run 3 | 1.5 / 1.5 | 2180.9 / 1474.7 | Match | Pass |
 
 The [launch test](../../scripts/check-desktop-launch.py) used a private 1100 × 850 Xvfb desktop and a network namespace with only loopback. It captured the desktop before launch and at timed intervals before sending keyboard or mouse input. It then created a player, entered Classic mode, checked the tutorial and board artwork, selected a tile, returned to the menu, saved and exited. On relaunch it resumed the game and exercised selection again. The sampled player-name and board regions were pixel-identical before and after each restart. Every process exited with status zero.
 
@@ -49,3 +51,15 @@ python3 scripts/check-desktop-launch.py wine
 ```
 
 The launch script records screenshots, audio samples, logs and a JSON report in a new directory for each run. The test uses disposable storage and leaves existing profiles alone.
+
+## Native Windows and macOS results
+
+The [native workflow](https://github.com/NostalgiaRealm/Bookworm-Dutch/actions/runs/50768403170) downloaded the release ZIPs from GitLab, checked each SHA-256 and verified both extracted Mac bundles with `codesign --verify --deep --strict`. Each platform launched its signed or packaged application twice with an isolated profile. All started fullscreen, toggled out and back with F11, accepted a word, handled Escape within fullscreen, restored the exact saved board after exit and accepted the next word. See the [native results](native-desktop.json) and [input driver](../../scripts/check-native-window.mjs).
+
+| Native runner | Before exit | After restart |
+| --- | --- | --- |
+| Windows x64 | AAI, 120 | NEE, 240 |
+| macOS 15 Apple silicon | OOI, 120 | ION, 240 |
+| macOS 15 Intel | OEI, 120 | NON, 240 |
+
+An [earlier run](https://github.com/NostalgiaRealm/Bookworm-Dutch/actions/runs/50767883404) failed. The Windows runner lacked unzip. On the Mac runners the older internal test missed an Escape pause and timed out on a paused board. The replacement uses 7-Zip on Windows and waits for a focused, visible game with the requested fullscreen state before interacting. The same package bytes passed. These runs verified ordinary input and a saved session. They did not repeat all fixture-based cases from the internal Linux diagnostic or test first-open Gatekeeper prompts.

@@ -2,6 +2,10 @@
 
 This report covers `/bookwormdutch/classic/`. The site runs the [preserved JavaScript engine](../classic-src/engine.js) with shared display, audio, download and save fixes. It has both Classic (turn-based) and Action modes. The [recompiled edition](functional-parity.md) has its own results. See [Classic provenance](hosting.md#classic-provenance) for the original source revision and build process.
 
+## Final web ZIP retest
+
+The [final browser runs](validation-2.1.0/final-browser.json) reached level-up and a natural loss at 7,860 points with a new Classic player. QUILT, SKIEN and MATRIXEN were among the scored words. Qu, bonuses, gem use, fire, shuffle, score entry, retry and Action were exercised. An additional word after a browser restart brought the replacement board to 270 points. Chromium's highest sampled JS heap was 56.6 MiB. The shorter touch run reached 240 on its resumed board. Firefox, WebKit and the /classic/ route at a separate HTTPS root also passed. See the [phone results](validation-2.1.0/android.md) for the emulator run and the landscape rendering change.
+
 ## Player checks on the first 2.1.0 candidate
 
 The [input driver](../scripts/play-player.mjs) searched a copy of the board for words and played through the controls. It could start new games through the menu to find Qu. The game used its own boards and clock throughout. The [browser results](validation-2.1.0/browser.json) include four Classic runs, each with a fresh profile and a browser restart.
@@ -37,6 +41,8 @@ The [HTTPS staging check](validation-2.1.0/staging.json) kept the same origin an
 A separate disposable player scored 120 on the Classic site. The recompiled site automatically copied the saved score into an empty library and resumed the game. Playing a word and then explicitly importing Classic created a second player in the destination. The source library under `bookworm-nl-classic-v1` remained unchanged throughout. The recompiled site uses `bookworm-nl-v1`. Both sites must share an origin for this transfer.
 
 In the other direction, Classic can copy the main library only when the Classic key has never existed. The [storage test](../tests/save-safety.test.js) covers this one-time copy and checks that deleting the final Classic player leaves the library empty. Later play in either edition stays separate.
+
+The [public switch](validation-2.1.0/README.md#public-switch) passed the same three profile scenarios with the live files. See [public browser transfers](validation-2.1.0/live.json).
 
 ## Intentional differences and scope
 

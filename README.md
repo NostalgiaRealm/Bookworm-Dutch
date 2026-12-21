@@ -2,7 +2,7 @@
 
 Version **2.1.0** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
 
-Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds and the Windows package under Wine. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.0/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
+Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.0/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
 
 The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
 

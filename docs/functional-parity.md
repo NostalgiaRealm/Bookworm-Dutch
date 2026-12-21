@@ -2,6 +2,12 @@
 
 This report covers the Dutch Zylom game running translated x86 gameplay in WebAssembly. The JavaScript [Classic website has its own results](functional-parity-classic.md). Classic **mode** below means the turn-based game. The verification target was one complete game, shorter Action and tutorial checks and the shared platform functions. Every rank, random outcome and animation frame were outside that scope.
 
+## Final web ZIP retest
+
+The [final browser runs](validation-2.1.0/final-browser.json) used the same exported files as the website candidate. A new Chromium player submitted QUAKER, CREME and REISGIDS, progressed through level-up and a natural loss at 7,220 points, entered the score table, tried again and played Action. Another scored word after relaunch brought the replacement Classic board to 270 points. A separate touch run scored 7,300 before losing, then reached 240 on its restored board. Both runs exercised bonus words, gems, fire and shuffling. The highest sampled JS heap was 84.6 MiB in the mouse run and 79.8 MiB with touch. Chrome, Firefox and WebKit passed the shorter route. The release also ran at the root of a separate HTTPS origin.
+
+The [phone results](validation-2.1.0/android.md) cover the change to native-resolution rendering on small landscape touch screens. The [desktop results](validation-2.1.0/desktop.md) include native Windows and both Mac architectures.
+
 ## Player checks on the first 2.1.0 candidate
 
 The [input driver](../scripts/play-player.mjs) reads the exposed state and searches a local copy for legal paths. It sends genuine pointer presses, movement and releases, including wrong words. It uses no injected boards, saves or accelerated clock for the playthrough. The solver can restart through the menu to look for Qu. Diagnostics using fixtures are separate.
@@ -36,6 +42,8 @@ Staged 2.0.1 → 2.1.0 over loopback HTTPS on one origin, using a local test cer
 | Clean | 120 → 240 | 120 | Passed |
 
 The rehearsal retained the old assets and compared hashes for matching data. The local server recorded 36 successful revalidations across the two editions. A stable validator yielded a 4,096-byte 206 response for the requested interval. Changing the validator on the same 2,000,079-byte Action track produced an intact 200, then an exact 206 with the new validator. Changing the actual HTML bytes forced a full 200. Neither partial content nor old code was interpreted as the new version. [Network evidence](validation-2.1.0/staging.json) and [live checks](validation-2.1.0/README.md) are separate.
+
+The [public switch](validation-2.1.0/README.md#public-switch) passed the same three profile scenarios with the live files. See [public browser transfers](validation-2.1.0/live.json).
 
 ## Intentional differences and scope
 

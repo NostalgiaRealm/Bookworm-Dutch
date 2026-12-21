@@ -1,0 +1,2109 @@
+{
+  "main": {
+    "started": "2026-12-21T09:14:45.049Z",
+    "duration": 32188,
+    "edition": "recomp",
+    "browser": "chromium",
+    "input": "mouse",
+    "scope": "full",
+    "status": "passed",
+    "coverage": {
+      "qu": true,
+      "levelUp": true,
+      "quWord": true,
+      "accentWord": "crème",
+      "gem": true,
+      "gemUsed": true,
+      "bonus": true,
+      "fire": true,
+      "shuffle": true
+    },
+    "errors": [],
+    "sessions": [
+      {
+        "version": "145.0.7632.6",
+        "requests": 13,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 1.1056475639343262,
+          "connections": 259,
+          "music": true,
+          "seconds": 12.636898
+        }
+      },
+      {
+        "version": "145.0.7632.6",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8083435893058777,
+          "connections": 16,
+          "music": true,
+          "seconds": 0.635891
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 475
+      },
+      {
+        "type": "tutorial",
+        "ms": 1001,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 1510
+      },
+      {
+        "type": "windowed",
+        "ms": 1891
+      },
+      {
+        "type": "fullscreen",
+        "ms": 2107
+      },
+      {
+        "type": "windowed",
+        "ms": 2340
+      },
+      {
+        "type": "resize",
+        "ms": 3559
+      },
+      {
+        "type": "invalid",
+        "ms": 4453,
+        "word": "GXD",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "qu",
+        "ms": 4630
+      },
+      {
+        "type": "word",
+        "ms": 4872,
+        "word": "QUAKER",
+        "score": 1320,
+        "points": 1320,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 6121,
+        "word": "CREME",
+        "score": 1970,
+        "points": 650,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 7422,
+        "word": "REISGIDS",
+        "score": 3170,
+        "points": 1200,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "level-up",
+        "ms": 10886,
+        "score": 3170
+      },
+      {
+        "type": "word",
+        "ms": 11305,
+        "word": "TONGPUNT",
+        "score": 4690,
+        "points": 1520,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 12688,
+        "word": "VAR",
+        "score": 5320,
+        "points": 630,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 13905,
+        "word": "PON",
+        "score": 6530,
+        "points": 1210,
+        "level": 2,
+        "bonus": 1000,
+        "mode": "classic"
+      },
+      {
+        "type": "shuffle",
+        "ms": 14965
+      },
+      {
+        "type": "word",
+        "ms": 16199,
+        "word": "WRAT",
+        "score": 7010,
+        "points": 480,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "level-up",
+        "ms": 19648,
+        "score": 7010
+      },
+      {
+        "type": "word",
+        "ms": 19887,
+        "word": "DAN",
+        "score": 7220,
+        "points": 210,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "game-over",
+        "ms": 24370,
+        "score": 7220
+      },
+      {
+        "type": "scores",
+        "ms": 24573
+      },
+      {
+        "type": "word",
+        "ms": 25953,
+        "word": "OEI",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "retry",
+        "ms": 25964
+      },
+      {
+        "type": "word",
+        "ms": 27419,
+        "word": "NEE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 28569,
+        "word": "EER",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 29769,
+        "word": "TON",
+        "score": 420,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 30366
+      },
+      {
+        "type": "scores",
+        "ms": 30740
+      },
+      {
+        "type": "board",
+        "ms": 31112,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 31310
+      },
+      {
+        "type": "word",
+        "ms": 32164,
+        "word": "TEE",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 88683097,
+      "allocated": 101088961,
+      "limit": 4294967296
+    }
+  },
+  "legacy": {
+    "started": "2026-12-21T09:15:17.771Z",
+    "duration": 36434,
+    "edition": "classic",
+    "browser": "chromium",
+    "input": "mouse",
+    "scope": "full",
+    "status": "passed",
+    "coverage": {
+      "qu": true,
+      "levelUp": true,
+      "quWord": true,
+      "accentWord": "skiën",
+      "gem": true,
+      "gemUsed": true,
+      "bonus": true,
+      "fire": true,
+      "shuffle": true
+    },
+    "errors": [],
+    "sessions": [
+      {
+        "version": "145.0.7632.6",
+        "requests": 12,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 1.3642244338989258,
+          "connections": 292,
+          "music": true,
+          "seconds": 15.011726
+        }
+      },
+      {
+        "version": "145.0.7632.6",
+        "requests": 9,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8083435893058777,
+          "connections": 16,
+          "music": true,
+          "seconds": 0.648913
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 471
+      },
+      {
+        "type": "tutorial",
+        "ms": 1003,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 1537
+      },
+      {
+        "type": "windowed",
+        "ms": 1917
+      },
+      {
+        "type": "fullscreen",
+        "ms": 2134
+      },
+      {
+        "type": "windowed",
+        "ms": 2367
+      },
+      {
+        "type": "resize",
+        "ms": 8203
+      },
+      {
+        "type": "invalid",
+        "ms": 9029,
+        "word": "NHI",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "qu",
+        "ms": 9206
+      },
+      {
+        "type": "word",
+        "ms": 9414,
+        "word": "QUILT",
+        "score": 1050,
+        "points": 1050,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 10680,
+        "word": "SKIEN",
+        "score": 1500,
+        "points": 450,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 12015,
+        "word": "MATRIXEN",
+        "score": 3100,
+        "points": 1600,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "level-up",
+        "ms": 15464,
+        "score": 3100
+      },
+      {
+        "type": "word",
+        "ms": 15798,
+        "word": "DUWEN",
+        "score": 4900,
+        "points": 1800,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 17047,
+        "word": "ALS",
+        "score": 6300,
+        "points": 1400,
+        "level": 2,
+        "bonus": 1000,
+        "mode": "classic"
+      },
+      {
+        "type": "shuffle",
+        "ms": 18260
+      },
+      {
+        "type": "word",
+        "ms": 19531,
+        "word": "TECKEL",
+        "score": 7320,
+        "points": 1020,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "level-up",
+        "ms": 22975,
+        "score": 7320
+      },
+      {
+        "type": "word",
+        "ms": 23242,
+        "word": "GIJ",
+        "score": 7650,
+        "points": 330,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 24464,
+        "word": "IET",
+        "score": 7860,
+        "points": 210,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "game-over",
+        "ms": 28946,
+        "score": 7860
+      },
+      {
+        "type": "scores",
+        "ms": 29149
+      },
+      {
+        "type": "word",
+        "ms": 30445,
+        "word": "NEE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "retry",
+        "ms": 30454
+      },
+      {
+        "type": "word",
+        "ms": 31829,
+        "word": "ENE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 33028,
+        "word": "NEE",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 34195,
+        "word": "ORE",
+        "score": 390,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 34843
+      },
+      {
+        "type": "scores",
+        "ms": 35217
+      },
+      {
+        "type": "board",
+        "ms": 35590,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 35786
+      },
+      {
+        "type": "word",
+        "ms": 36397,
+        "word": "ENT",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 59376196,
+      "allocated": 65035164,
+      "limit": 4294967296
+    }
+  },
+  "rotated2": {
+    "started": "2026-12-21T09:15:54.677Z",
+    "duration": 46616,
+    "edition": "recomp",
+    "browser": "chromium",
+    "input": "touch",
+    "scope": "full",
+    "status": "passed",
+    "coverage": {
+      "qu": true,
+      "levelUp": true,
+      "quWord": true,
+      "gem": true,
+      "gemUsed": true,
+      "bonus": true,
+      "fire": true,
+      "shuffle": true
+    },
+    "errors": [],
+    "sessions": [
+      {
+        "version": "145.0.7632.6",
+        "requests": 13,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 1.565732717514038,
+          "connections": 294,
+          "music": true,
+          "seconds": 16.863653
+        }
+      },
+      {
+        "version": "145.0.7632.6",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.9539560079574585,
+          "connections": 18,
+          "music": true,
+          "seconds": 0.627034
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 466
+      },
+      {
+        "type": "tutorial",
+        "ms": 1457,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 2684
+      },
+      {
+        "type": "windowed",
+        "ms": 4046
+      },
+      {
+        "type": "fullscreen",
+        "ms": 4386
+      },
+      {
+        "type": "windowed",
+        "ms": 4736
+      },
+      {
+        "type": "resize",
+        "ms": 10831
+      },
+      {
+        "type": "invalid",
+        "ms": 12486,
+        "word": "JRE",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "resize",
+        "ms": 12907
+      },
+      {
+        "type": "invalid",
+        "ms": 13439,
+        "word": "JRE",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "resize",
+        "ms": 13597
+      },
+      {
+        "type": "qu",
+        "ms": 13783
+      },
+      {
+        "type": "word",
+        "ms": 14453,
+        "word": "QUANTEN",
+        "score": 1470,
+        "points": 1470,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 16141,
+        "word": "SERIEUST",
+        "score": 3390,
+        "points": 1920,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "level-up",
+        "ms": 19566,
+        "score": 3390
+      },
+      {
+        "type": "word",
+        "ms": 20374,
+        "word": "PEUTERAAR",
+        "score": 5100,
+        "points": 1710,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 21922,
+        "word": "GEI",
+        "score": 6310,
+        "points": 1210,
+        "level": 2,
+        "bonus": 1000,
+        "mode": "classic"
+      },
+      {
+        "type": "shuffle",
+        "ms": 23720
+      },
+      {
+        "type": "word",
+        "ms": 24891,
+        "word": "DAN",
+        "score": 6490,
+        "points": 180,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 26473,
+        "word": "KEG",
+        "score": 6760,
+        "points": 270,
+        "level": 2,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 27787,
+        "word": "PUK",
+        "score": 7120,
+        "points": 360,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "level-up",
+        "ms": 30716,
+        "score": 7120
+      },
+      {
+        "type": "word",
+        "ms": 31273,
+        "word": "OEI",
+        "score": 7300,
+        "points": 180,
+        "level": 3,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "game-over",
+        "ms": 35773,
+        "score": 7300
+      },
+      {
+        "type": "scores",
+        "ms": 36168
+      },
+      {
+        "type": "word",
+        "ms": 38067,
+        "word": "NON",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "retry",
+        "ms": 38068
+      },
+      {
+        "type": "word",
+        "ms": 40256,
+        "word": "NAT",
+        "score": 150,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 41572,
+        "word": "END",
+        "score": 300,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 42889,
+        "word": "EET",
+        "score": 450,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 43998
+      },
+      {
+        "type": "scores",
+        "ms": 44646
+      },
+      {
+        "type": "board",
+        "ms": 45534,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 45654
+      },
+      {
+        "type": "word",
+        "ms": 46581,
+        "word": "OEI",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 83646331,
+      "allocated": 93128999,
+      "limit": 4294967296
+    }
+  },
+  "root": {
+    "started": "2026-12-21T09:16:41.795Z",
+    "duration": 9650,
+    "edition": "recomp",
+    "browser": "chromium",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "145.0.7632.6",
+        "requests": 10,
+        "scripts": [
+          "/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.9482157230377197,
+          "connections": 74,
+          "music": true,
+          "seconds": 3.28463
+        }
+      },
+      {
+        "version": "145.0.7632.6",
+        "requests": 9,
+        "scripts": [
+          "/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8438902497291565,
+          "connections": 14,
+          "music": true,
+          "seconds": 0.914429
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 464
+      },
+      {
+        "type": "tutorial",
+        "ms": 991,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 1526
+      },
+      {
+        "type": "windowed",
+        "ms": 1907
+      },
+      {
+        "type": "fullscreen",
+        "ms": 2123
+      },
+      {
+        "type": "windowed",
+        "ms": 2357
+      },
+      {
+        "type": "resize",
+        "ms": 2592
+      },
+      {
+        "type": "invalid",
+        "ms": 3518,
+        "word": "MAO",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 3805,
+        "word": "ENE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 4973,
+        "word": "AAN",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 6136,
+        "word": "EEN",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 7323,
+        "word": "ORE",
+        "score": 390,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 8034
+      },
+      {
+        "type": "board",
+        "ms": 8571,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 8778
+      },
+      {
+        "type": "word",
+        "ms": 9614,
+        "word": "ION",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 85721058,
+      "allocated": 91508058,
+      "limit": 4294967296
+    }
+  },
+  "rootclassic": {
+    "started": "2026-12-21T09:16:51.993Z",
+    "duration": 9332,
+    "edition": "classic",
+    "browser": "chromium",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "145.0.7632.6",
+        "requests": 9,
+        "scripts": [
+          "/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.9187266826629639,
+          "connections": 69,
+          "music": true,
+          "seconds": 3.303103
+        }
+      },
+      {
+        "version": "145.0.7632.6",
+        "requests": 8,
+        "scripts": [
+          "/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.9539560079574585,
+          "connections": 15,
+          "music": true,
+          "seconds": 0.63716
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 452
+      },
+      {
+        "type": "tutorial",
+        "ms": 951,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 1461
+      },
+      {
+        "type": "windowed",
+        "ms": 1841
+      },
+      {
+        "type": "fullscreen",
+        "ms": 2058
+      },
+      {
+        "type": "windowed",
+        "ms": 2291
+      },
+      {
+        "type": "resize",
+        "ms": 2527
+      },
+      {
+        "type": "invalid",
+        "ms": 3401,
+        "word": "CTD",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 3674,
+        "word": "OOI",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 4789,
+        "word": "EET",
+        "score": 150,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 6004,
+        "word": "OOT",
+        "score": 300,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 7154,
+        "word": "AAS",
+        "score": 450,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 7799
+      },
+      {
+        "type": "board",
+        "ms": 8328,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 8528
+      },
+      {
+        "type": "word",
+        "ms": 9288,
+        "word": "ODE",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 57304445,
+      "allocated": 62899577,
+      "limit": 4294967296
+    }
+  },
+  "classicTouch": {
+    "started": "2026-12-21T09:18:03.726Z",
+    "duration": 15155,
+    "edition": "classic",
+    "browser": "chromium",
+    "input": "touch",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "145.0.7632.6",
+        "requests": 9,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.8828925490379333,
+          "connections": 83,
+          "music": true,
+          "seconds": 6.478659
+        }
+      },
+      {
+        "version": "145.0.7632.6",
+        "requests": 8,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8083435893058777,
+          "connections": 14,
+          "music": true,
+          "seconds": 0.628752
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 450
+      },
+      {
+        "type": "tutorial",
+        "ms": 1403,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 2629
+      },
+      {
+        "type": "windowed",
+        "ms": 3991
+      },
+      {
+        "type": "fullscreen",
+        "ms": 4332
+      },
+      {
+        "type": "windowed",
+        "ms": 4681
+      },
+      {
+        "type": "resize",
+        "ms": 5095
+      },
+      {
+        "type": "invalid",
+        "ms": 6165,
+        "word": "ETD",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "resize",
+        "ms": 6586
+      },
+      {
+        "type": "invalid",
+        "ms": 7118,
+        "word": "ETD",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "resize",
+        "ms": 7276
+      },
+      {
+        "type": "word",
+        "ms": 7620,
+        "word": "OEI",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 9452,
+        "word": "NON",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 10752,
+        "word": "OEI",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 12052,
+        "word": "NES",
+        "score": 390,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 13166
+      },
+      {
+        "type": "board",
+        "ms": 14149,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 14251
+      },
+      {
+        "type": "word",
+        "ms": 15127,
+        "word": "ENE",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 57103154,
+      "allocated": 65598930,
+      "limit": 4294967296
+    }
+  },
+  "firefox": {
+    "started": "2026-12-21T09:17:01.603Z",
+    "duration": 11175,
+    "edition": "recomp",
+    "browser": "firefox",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "146.0.1",
+        "requests": 11,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.8757022619247437,
+          "connections": 72,
+          "music": true,
+          "seconds": 3.320958
+        }
+      },
+      {
+        "version": "146.0.1",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.9539324045181274,
+          "connections": 15,
+          "music": true,
+          "seconds": 0.789354
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 1399
+      },
+      {
+        "type": "tutorial",
+        "ms": 1849,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 2305
+      },
+      {
+        "type": "windowed",
+        "ms": 2697
+      },
+      {
+        "type": "fullscreen",
+        "ms": 2845
+      },
+      {
+        "type": "windowed",
+        "ms": 2996
+      },
+      {
+        "type": "resize",
+        "ms": 3223
+      },
+      {
+        "type": "invalid",
+        "ms": 4112,
+        "word": "XPK",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 4338,
+        "word": "ENE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 5635,
+        "word": "EEN",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 6800,
+        "word": "AAN",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 7950,
+        "word": "ENE",
+        "score": 360,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 9497
+      },
+      {
+        "type": "board",
+        "ms": 9950,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 10047
+      },
+      {
+        "type": "word",
+        "ms": 10938,
+        "word": "OEI",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": null
+  },
+  "webkit": {
+    "started": "2026-12-21T09:17:13.308Z",
+    "duration": 14077,
+    "edition": "recomp",
+    "browser": "webkit",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "26.0",
+        "requests": 11,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.8819482326507568,
+          "connections": 81,
+          "music": true,
+          "seconds": 4.554012
+        }
+      },
+      {
+        "version": "26.0",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8020297884941101,
+          "connections": 15,
+          "music": true,
+          "seconds": 0.683836
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 569
+      },
+      {
+        "type": "tutorial",
+        "ms": 1567,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 2798
+      },
+      {
+        "type": "windowed",
+        "ms": 3991
+      },
+      {
+        "type": "fullscreen",
+        "ms": 4360
+      },
+      {
+        "type": "windowed",
+        "ms": 4711
+      },
+      {
+        "type": "resize",
+        "ms": 5207
+      },
+      {
+        "type": "invalid",
+        "ms": 6078,
+        "word": "TIT",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 6445,
+        "word": "ODE",
+        "score": 150,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 8302,
+        "word": "ION",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 9413,
+        "word": "NON",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 10555,
+        "word": "REI",
+        "score": 390,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 11777
+      },
+      {
+        "type": "board",
+        "ms": 12865,
+        "mode": "classic",
+        "score": 150
+      },
+      {
+        "type": "resume",
+        "ms": 13037
+      },
+      {
+        "type": "word",
+        "ms": 13948,
+        "word": "NEE",
+        "score": 270,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": null
+  },
+  "classicFirefox": {
+    "started": "2026-12-21T09:17:27.716Z",
+    "duration": 10949,
+    "edition": "classic",
+    "browser": "firefox",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "146.0.1",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.8940423727035522,
+          "connections": 70,
+          "music": true,
+          "seconds": 3.316229
+        }
+      },
+      {
+        "version": "146.0.1",
+        "requests": 9,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8438512086868286,
+          "connections": 14,
+          "music": true,
+          "seconds": 0.793833
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 1370
+      },
+      {
+        "type": "tutorial",
+        "ms": 1801,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 2249
+      },
+      {
+        "type": "windowed",
+        "ms": 2640
+      },
+      {
+        "type": "fullscreen",
+        "ms": 2789
+      },
+      {
+        "type": "windowed",
+        "ms": 2938
+      },
+      {
+        "type": "resize",
+        "ms": 3168
+      },
+      {
+        "type": "invalid",
+        "ms": 4005,
+        "word": "ETA",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 4227,
+        "word": "AAN",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 5462,
+        "word": "OOI",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 6627,
+        "word": "ONS",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 7793,
+        "word": "DEO",
+        "score": 420,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 9331
+      },
+      {
+        "type": "board",
+        "ms": 9773,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 9872
+      },
+      {
+        "type": "word",
+        "ms": 10711,
+        "word": "IAT",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": null
+  },
+  "classicWebkit": {
+    "started": "2026-12-21T09:17:39.116Z",
+    "duration": 14254,
+    "edition": "classic",
+    "browser": "webkit",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "26.0",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.863142728805542,
+          "connections": 81,
+          "music": true,
+          "seconds": 4.975542
+        }
+      },
+      {
+        "version": "26.0",
+        "requests": 9,
+        "scripts": [
+          "/bookwormdutch/classic/assets/index-DLVuD0f-.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.8004881143569946,
+          "connections": 15,
+          "music": true,
+          "seconds": 0.682067
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 535
+      },
+      {
+        "type": "tutorial",
+        "ms": 1574,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 2776
+      },
+      {
+        "type": "windowed",
+        "ms": 4031
+      },
+      {
+        "type": "fullscreen",
+        "ms": 4506
+      },
+      {
+        "type": "windowed",
+        "ms": 4908
+      },
+      {
+        "type": "resize",
+        "ms": 5410
+      },
+      {
+        "type": "invalid",
+        "ms": 6309,
+        "word": "WLN",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 6705,
+        "word": "NEE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 8469,
+        "word": "ENE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 9619,
+        "word": "ROE",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 10742,
+        "word": "AIS",
+        "score": 420,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 12090
+      },
+      {
+        "type": "board",
+        "ms": 13085,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 13284
+      },
+      {
+        "type": "word",
+        "ms": 14129,
+        "word": "DIA",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": null
+  },
+  "stable": {
+    "started": "2026-12-21T09:17:53.824Z",
+    "duration": 9423,
+    "edition": "recomp",
+    "browser": "chromium",
+    "input": "mouse",
+    "scope": "smoke",
+    "status": "passed",
+    "coverage": null,
+    "errors": [],
+    "sessions": [
+      {
+        "version": "159.0.8154.112",
+        "requests": 10,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": true
+        },
+        "audio": {
+          "peak": 0.8793138861656189,
+          "connections": 72,
+          "music": true,
+          "seconds": 3.274847
+        }
+      },
+      {
+        "version": "159.0.8154.112",
+        "requests": 9,
+        "scripts": [
+          "/bookwormdutch/assets/index-CZIsmaIN.js"
+        ],
+        "fullscreen": {
+          "supported": true,
+          "active": false
+        },
+        "audio": {
+          "peak": 0.808343768119812,
+          "connections": 15,
+          "music": true,
+          "seconds": 0.62027
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "title",
+        "ms": 431
+      },
+      {
+        "type": "tutorial",
+        "ms": 900,
+        "mode": "classic"
+      },
+      {
+        "type": "options",
+        "ms": 1444
+      },
+      {
+        "type": "windowed",
+        "ms": 1786
+      },
+      {
+        "type": "fullscreen",
+        "ms": 1961
+      },
+      {
+        "type": "windowed",
+        "ms": 2144
+      },
+      {
+        "type": "resize",
+        "ms": 2377
+      },
+      {
+        "type": "invalid",
+        "ms": 3286,
+        "word": "FMP",
+        "feedback": "Dat woord staat niet in het woordenboek."
+      },
+      {
+        "type": "word",
+        "ms": 3557,
+        "word": "ENE",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      },
+      {
+        "type": "word",
+        "ms": 4858,
+        "word": "ION",
+        "score": 120,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 6054,
+        "word": "NEE",
+        "score": 240,
+        "points": 120,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "word",
+        "ms": 7223,
+        "word": "NES",
+        "score": 390,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "action"
+      },
+      {
+        "type": "title",
+        "ms": 7913
+      },
+      {
+        "type": "board",
+        "ms": 8352,
+        "mode": "classic",
+        "score": 120
+      },
+      {
+        "type": "resume",
+        "ms": 8536
+      },
+      {
+        "type": "word",
+        "ms": 9350,
+        "word": "EED",
+        "score": 270,
+        "points": 150,
+        "level": 1,
+        "bonus": 0,
+        "mode": "classic"
+      }
+    ],
+    "peak": {
+      "used": 48975066,
+      "allocated": 65270706,
+      "limit": 4395630592
+    }
+  },
+  "saveRetest": [
+    {
+      "classic": false,
+      "baseline": false,
+      "staleClosePreserved": true,
+      "resumedAfterClose": true,
+      "concurrentSettingsPreserved": true,
+      "failedResumePreserved": true,
+      "replacedOnConfirmationAndResumed": true,
+      "unreadableLibraryPreserved": true,
+      "downloadedExactBytesAndReset": true,
+      "browser": "145.0.7632.6"
+    },
+    {
+      "classic": true,
+      "baseline": false,
+      "staleClosePreserved": true,
+      "resumedAfterClose": true,
+      "concurrentSettingsPreserved": true,
+      "failedResumePreserved": true,
+      "replacedOnConfirmationAndResumed": true,
+      "unreadableLibraryPreserved": true,
+      "downloadedExactBytesAndReset": true,
+      "browser": "145.0.7632.6"
+    }
+  ],
+  "limitsRetest": [
+    [
+      "recomp normal passed 6 1 0 9",
+      "recomp limited passed 8 6 6 9",
+      "recomp denied passed 13 1 7 9"
+    ],
+    [
+      "classic normal passed 5 1 0 8",
+      "classic limited passed 6 6 5 8",
+      "classic denied passed 12 1 7 8"
+    ]
+  ]
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "target": "mac-arm64",
+    "status": "passed",
+    "sessions": [
+      {
+        "resume": false,
+        "errors": [],
+        "version": "2.1.0",
+        "fullscreenOnStart": true,
+        "f11": true,
+        "first": {
+          "word": "OOI",
+          "path": [
+            30,
+            23,
+            15
+          ],
+          "score": 120,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        "escapePausesInFullscreen": true
+      },
+      {
+        "resume": true,
+        "errors": [],
+        "version": "2.1.0",
+        "fullscreenOnStart": true,
+        "continued": {
+          "word": "ION",
+          "path": [
+            21,
+            20,
+            28
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      }
+    ]
+  },
+  {
+    "target": "mac-x64",
+    "status": "passed",
+    "sessions": [
+      {
+        "resume": false,
+        "errors": [],
+        "version": "2.1.0",
+        "fullscreenOnStart": true,
+        "f11": true,
+        "first": {
+          "word": "OEI",
+          "path": [
+            10,
+            17,
+            9
+          ],
+          "score": 120,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        "escapePausesInFullscreen": true
+      },
+      {
+        "resume": true,
+        "errors": [],
+        "version": "2.1.0",
+        "fullscreenOnStart": true,
+        "continued": {
+          "word": "NON",
+          "path": [
+            17,
+            16,
+            24
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      }
+    ]
+  },
+  {
+    "target": "win-x64",
+    "status": "passed",
+    "sessions": [
+      {
+        "resume": false,
+        "errors": [],
+        "version": "2.1.0",
+        "fullscreenOnStart": true,
+        "f11": true,
+        "first": {
+          "word": "AAI",
+          "path": [
+            29,
+            21,
+            14
+          ],
+          "score": 120,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        },
+        "escapePausesInFullscreen": true
+      },
+      {
+        "resume": true,
+        "errors": [],
+        "version": "2.1.0",
+        "fullscreenOnStart": true,
+        "continued": {
+          "word": "NEE",
+          "path": [
+            25,
+            17,
+            9
+          ],
+          "score": 240,
+          "points": 120,
+          "level": 1,
+          "bonus": 0,
+          "bonusWord": "",
+          "mode": "classic",
+          "used": [
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "fire": 0,
+          "gems": 0,
+          "gameOver": false
+        }
+      }
+    ]
+  }
+]

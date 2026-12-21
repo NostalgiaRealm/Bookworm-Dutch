@@ -1,0 +1,157 @@
+[
+  {
+    "archive": "Bookworm-Dutch-2.1.0-linux-x64.tar.gz",
+    "version": "2.1.0",
+    "sha256": "d757eedfa123b3bbf8f83a62cfbab9b41a4dc249bacf6a805c2f6e69b5942a25",
+    "startedUtc": "2026-12-21T09:19:17.185844+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "fresh": {
+      "firstTitleSeconds": 0.5,
+      "boardDelta": 15.116,
+      "selectionDelta": 69.038,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2262.2,
+      "status": "passed"
+    },
+    "restart": {
+      "firstTitleSeconds": 0.5,
+      "boardDelta": 15.116,
+      "selectionDelta": 69.038,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1629.6,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.0-linux-x86_64.AppImage",
+    "version": "2.1.0",
+    "sha256": "4a5dc573e8cc9a5b9c002752da8ec4f8f2f9595a16b467752e5ce370c18da2fd",
+    "startedUtc": "2026-12-21T09:19:41.190969+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "fresh": {
+      "firstTitleSeconds": 1.0,
+      "boardDelta": 15.116,
+      "selectionDelta": 62.935,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2213.7,
+      "status": "passed"
+    },
+    "restart": {
+      "firstTitleSeconds": 1.0,
+      "boardDelta": 15.116,
+      "selectionDelta": 62.935,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1601.1,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.0-win-x64.zip",
+    "version": "2.1.0",
+    "sha256": "542b317c306dd4d5395d5c934a4f272ac8b8683d41655ac888bb328ef5965177",
+    "startedUtc": "2026-12-21T09:20:05.230087+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "fresh": {
+      "firstTitleSeconds": 1.5,
+      "boardDelta": 14.183,
+      "selectionDelta": 56.329,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2211.4,
+      "status": "passed"
+    },
+    "restart": {
+      "firstTitleSeconds": 1.5,
+      "boardDelta": 14.183,
+      "selectionDelta": 56.329,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1488.7,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.0-win-x64.zip",
+    "version": "2.1.0",
+    "sha256": "542b317c306dd4d5395d5c934a4f272ac8b8683d41655ac888bb328ef5965177",
+    "startedUtc": "2026-12-21T09:20:35.833586+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "fresh": {
+      "firstTitleSeconds": 1.5,
+      "boardDelta": 14.183,
+      "selectionDelta": 64.523,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2196.2,
+      "status": "passed"
+    },
+    "restart": {
+      "firstTitleSeconds": 1.5,
+      "boardDelta": 14.183,
+      "selectionDelta": 64.523,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1482.2,
+      "status": "passed"
+    }
+  },
+  {
+    "archive": "Bookworm-Dutch-2.1.0-win-x64.zip",
+    "version": "2.1.0",
+    "sha256": "542b317c306dd4d5395d5c934a4f272ac8b8683d41655ac888bb328ef5965177",
+    "startedUtc": "2026-12-21T09:21:05.541518+00:00",
+    "result": "passed",
+    "size": [
+      1100,
+      850
+    ],
+    "fresh": {
+      "firstTitleSeconds": 1.5,
+      "boardDelta": 14.183,
+      "selectionDelta": 48.963,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 2180.9,
+      "status": "passed"
+    },
+    "restart": {
+      "firstTitleSeconds": 1.5,
+      "boardDelta": 14.183,
+      "selectionDelta": 48.963,
+      "savedMenuDelta": 0.0,
+      "savedBoardDelta": 0.0,
+      "exitCode": 0,
+      "gpuErrors": [],
+      "audioRms": 1474.7,
+      "status": "passed"
+    }
+  }
+]
