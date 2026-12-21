@@ -20,7 +20,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@9f698171ed81b15d1823a05fc7211befd50c8ae0
         with:
           persist-credentials: false
       - name: Fetch and verify the exact package
@@ -38,34 +38,16 @@ jobs:
             ditto -x -k "$zip" packaged
             codesign --verify --deep --strict --verbose=2 "packaged/Bookworm Dutch.app"
           else
-            unzip -q "$zip" -d packaged
+            7z x -bso0 -bsp0 "$zip" -opackaged
           fi
       - name: Run the packaged window with a fresh profile
         shell: bash
         env:
           TARGET: ${{ matrix.target }}
         run: |
-          node --input-type=module <<'JS'
-          import fs from 'node:fs';
-          import path from 'node:path';
-          import {spawnSync} from 'node:child_process';
-          import assert from 'node:assert/strict';
-          const platform=process.platform==='darwin'?'mac':'win';
-          assert.equal(platform+'-'+process.arch,process.env.TARGET);
-          const file=path.resolve('validation/desktop-smoke-native.json');
-          const exe=path.resolve('packaged',platform==='mac'?'Bookworm Dutch.app/Contents/MacOS/Bookworm Dutch':'Bookworm Dutch.exe');
-          const result=spawnSync(process.execPath,['scripts/diagnose-desktop.mjs'],{
-            env:{...process.env,BOOKWORM_SMOKE_EXECUTABLE:exe,BOOKWORM_SMOKE_LABEL:'native',BOOKWORM_SMOKE_OUTPUT:path.dirname(file)},
-            timeout:140000,stdio:'inherit'
-          });
-          if (result.error) throw result.error;
-          const report=JSON.parse(fs.readFileSync(file));
-          assert.equal(report.status,'passed',report.error);
-          assert.equal(report.appVersion,JSON.parse(fs.readFileSync('package.json')).version);
-          assert.equal(report.fullscreenOnStart,true);
-          assert.equal(result.status,0);
-          JS
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+          npm ci --ignore-scripts --no-fund --no-audit
+          node scripts/check-native-window.mjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: desktop-${{ matrix.target }}
