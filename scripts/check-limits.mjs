@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 const classic=process.argv.includes('--classic');
 const baseline=process.argv.includes('--baseline');
 const label=(classic?'classic':'recomp')+(baseline?'-before':'');
-const folder=resolve(process.argv[2]), out=resolve(process.env.BOOKWORM_QA_DIR||'release/qa211','limits',label);
+const folder=resolve(process.argv[2]), out=resolve(process.env.BOOKWORM_QA_DIR||'release/qa212','limits',label);
 mkdirSync(out,{recursive:true});
 let policy='normal', windowStart=0, requests=0;
 const seen=new Set(), reports=[];

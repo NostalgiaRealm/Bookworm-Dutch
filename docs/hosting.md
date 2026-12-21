@@ -1,6 +1,6 @@
-# Hosting Bookworm Dutch 2.1.1
+# Hosting Bookworm Dutch 2.1.2
 
-Run `npm run dist:web` after the [public build setup](builds.md), or download the matching web ZIP and verify its SHA-256 against the release. Extract **all** of `Bookworm-Dutch-2.1.1-web.zip` at a document root or in a folder such as `bookwormdutch/`. The recompiled game uses `index.html` and `assets/`. The JavaScript game has its own `classic/index.html` and `classic/assets/`. The ZIP contains the contents of `dist/` plus the contents of `dist-classic/` in `classic/`. Keep case, both trailing slashes and all generated names. No application server or maintainer account is required.
+Run `npm run dist:web` after the [public build setup](builds.md), or download the matching web ZIP and verify its SHA-256 against the release. Extract **all** of `Bookworm-Dutch-2.1.2-web.zip` at a document root or in a folder such as `bookwormdutch/`. The recompiled game uses `index.html` and `assets/`. The JavaScript game has its own `classic/index.html` and `classic/assets/`. The ZIP contains the contents of `dist/` plus the contents of `dist-classic/` in `classic/`. Keep case, both trailing slashes and all generated names. No application server or maintainer account is required.
 
 Serve over HTTPS. Localhost is suitable for development. Opening the entry point with a file URL does not provide the required origin. Relative URLs work under either path. Both games must be on the same origin for automatic transfer. Existing recompiled saves remain under `bookworm-nl-v1`, Classic saves under `bookworm-nl-classic-v1`. A different domain, protocol, port, browser profile or native app needs a portable backup. Moving the URL on the same origin does not isolate a second copy.
 
@@ -45,6 +45,6 @@ python3 scripts/reproduce-classic-101.py release/previous-classic
 (cd release/previous-classic && sha256sum -c ../../classic-src/classic-101.sha256)
 ```
 
-For 2.1.1 the Classic game uses the JavaScript engine, original selection logic, backup and main source from commit `d7326d87fde4d4bdb1e80249fd515d6dccb09492`. These four files are in `classic-src/` and checked by hash. Shared display and audio code, the loader and save protections are applied in a temporary build directory. Run `npm run dist:classic` to reproduce just this edition. The Classic entry never loads WebAssembly. Retain the original archives and tags unchanged.
+For 2.1.2 the Classic game uses the JavaScript engine, original selection logic, backup and main source from commit `d7326d87fde4d4bdb1e80249fd515d6dccb09492`. These four files are in `classic-src/` and checked by hash. Shared display and audio code, the loader and save protections are applied in a temporary build directory. Run `npm run dist:classic` to reproduce just this edition. The Classic entry never loads WebAssembly. Retain the original archives and tags unchanged.
 
 The Classic web export gives changed icons and the loose manifest content-based filenames. The build preserves the old names on an existing server by leaving the older files in place. Do not copy the main site's manifest over the Classic version. Browsers without gzip stream support read the loose JSON files.

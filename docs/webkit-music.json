@@ -1,0 +1,1344 @@
+{
+  "date": "2026-12-21",
+  "engine": "Playwright 1.58.2 WPE WebKit 26.0, Fedora Linux",
+  "release": "2.1.1",
+  "candidate": "local shared music fix",
+  "sourceSha256": "67f3409cc1d1cbe0ce7d34b4b2911024ae1a9b265dc60d02894d7438923d3a9d",
+  "capture": "Dedicated 48 kHz mono signed 16-bit monitor. Last-second peak and normalized waveform comparison to first 10 seconds of classic.ogg. Elapsed and position measured from playback start.",
+  "captures": {
+    "baseline": [
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0,
+        "event": "timeupdate",
+        "elapsedMs": 6054,
+        "positionMs": 79811,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 7102,
+        "matchStartSeconds": 3.766,
+        "correlation": 0.998,
+        "event": "timeupdate",
+        "elapsedMs": 5594,
+        "positionMs": 4599,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0,
+        "event": "timeupdate",
+        "elapsedMs": 5535,
+        "positionMs": 193330,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0,
+        "event": "timeupdate",
+        "elapsedMs": 5981,
+        "positionMs": 79857,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0,
+        "event": "timeupdate",
+        "elapsedMs": 6176,
+        "positionMs": 79954,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0,
+        "event": "timeupdate",
+        "elapsedMs": 5916,
+        "positionMs": 79641,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0,
+        "event": "timeupdate",
+        "elapsedMs": 5930,
+        "positionMs": 79850,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3915,
+        "matchStartSeconds": 4.2274,
+        "correlation": 0.9943,
+        "event": "timeupdate",
+        "elapsedMs": 6044,
+        "positionMs": 5129,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 0,
+        "matchStartSeconds": null,
+        "correlation": 0.0
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3915,
+        "matchStartSeconds": 4.33,
+        "correlation": 1.0,
+        "event": "timeupdate",
+        "elapsedMs": 5900,
+        "positionMs": 5319,
+        "duration": 200.08
+      }
+    ],
+    "fixed": [
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 3551,
+        "matchStartSeconds": 3.4442,
+        "correlation": 0.9901,
+        "event": "buffer",
+        "elapsedMs": 4308,
+        "positionMs": 4362,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3546,
+        "matchStartSeconds": 3.0288,
+        "correlation": 0.9785,
+        "event": "buffer",
+        "elapsedMs": 4020,
+        "positionMs": 4072,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 2885,
+        "matchStartSeconds": 2.809,
+        "correlation": 0.9599,
+        "event": "buffer",
+        "elapsedMs": 3775,
+        "positionMs": 3794,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3548,
+        "matchStartSeconds": 3.1856,
+        "correlation": 0.9873,
+        "event": "buffer",
+        "elapsedMs": 4007,
+        "positionMs": 4061,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 3548,
+        "matchStartSeconds": 2.9995,
+        "correlation": 0.9997,
+        "event": "buffer",
+        "elapsedMs": 3898,
+        "positionMs": 3953,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3541,
+        "matchStartSeconds": 3.1245,
+        "correlation": 0.9817,
+        "event": "buffer",
+        "elapsedMs": 4044,
+        "positionMs": 4098,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 2876,
+        "matchStartSeconds": 2.7765,
+        "correlation": 0.9991,
+        "event": "buffer",
+        "elapsedMs": 3690,
+        "positionMs": 3698,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3545,
+        "matchStartSeconds": 2.8585,
+        "correlation": 0.9865,
+        "event": "buffer",
+        "elapsedMs": 3909,
+        "positionMs": 3939,
+        "duration": 200.08
+      },
+      {
+        "edition": "recompiled",
+        "peakLastSecond": 3551,
+        "matchStartSeconds": 3.0121,
+        "correlation": 1.0,
+        "event": "buffer",
+        "elapsedMs": 3966,
+        "positionMs": 4026,
+        "duration": 200.08
+      },
+      {
+        "edition": "classic",
+        "peakLastSecond": 3551,
+        "matchStartSeconds": 2.8748,
+        "correlation": 0.9948,
+        "event": "buffer",
+        "elapsedMs": 3793,
+        "positionMs": 3817,
+        "duration": 200.08
+      }
+    ]
+  },
+  "standaloneControls": {
+    "ogg": [
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4895,
+        "positionMs": 4743,
+        "duration": 200.08,
+        "peakLastSecond": 3867
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4909,
+        "positionMs": 4747,
+        "duration": 200.08,
+        "peakLastSecond": 3867
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4901,
+        "positionMs": 4740,
+        "duration": 200.08,
+        "peakLastSecond": 3867
+      },
+      {
+        "event": "error",
+        "elapsedMs": 53,
+        "positionMs": 0,
+        "duration": null,
+        "peakLastSecond": 0
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4893,
+        "positionMs": 4739,
+        "duration": 200.08,
+        "peakLastSecond": 5681
+      }
+    ],
+    "mp3": [
+      {
+        "event": "error",
+        "elapsedMs": 43,
+        "positionMs": 0,
+        "duration": null,
+        "peakLastSecond": 0
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4889,
+        "positionMs": 4739,
+        "duration": 200.112,
+        "peakLastSecond": 7114
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4901,
+        "positionMs": 4745,
+        "duration": 192.772079514,
+        "peakLastSecond": 7114
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4902,
+        "positionMs": 4746,
+        "duration": 192.772079514,
+        "peakLastSecond": 7114
+      },
+      {
+        "event": "timeupdate",
+        "elapsedMs": 4912,
+        "positionMs": 4739,
+        "duration": 192.252,
+        "peakLastSecond": 7114
+      }
+    ],
+    "decoded": [
+      {
+        "duration": 200.08,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peakLastSecond": 1115
+      },
+      {
+        "duration": 200.08,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peakLastSecond": 1098
+      },
+      {
+        "duration": 200.08,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peakLastSecond": 1116
+      },
+      {
+        "duration": 200.08,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peakLastSecond": 1100
+      }
+    ]
+  },
+  "firstMusicChecks": [
+    {
+      "edition": "recompiled",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.003475670237094164,
+          "seconds": 3.0505215419501135
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.24724110960960388,
+          "seconds": 3.985124716553288
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "seconds": 0.6443537414965981
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.4497261345386505,
+          "seconds": 2.014331065759638
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.01654673181474209,
+          "seconds": 3.0331065759637186
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        270
+      ]
+    },
+    {
+      "edition": "classic",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.008273365907371044,
+          "seconds": 3.0360090702947846
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.35210931301116943,
+          "seconds": 3.8051700680272105
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.19540756940841675,
+          "seconds": 0.6095238095238091
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.5197716951370239,
+          "seconds": 2.0346485260770972
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.00613733846694231,
+          "seconds": 3.0621315192743763
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        270
+      ]
+    }
+  ],
+  "musicChecks": [
+    {
+      "edition": "recompiled",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.008273365907371044,
+          "volume": 0.5,
+          "seconds": 3.033106575963719
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.13856247067451477,
+          "volume": 1,
+          "seconds": 3.7848526077097504
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "volume": 1,
+          "seconds": 0.6240362811791389
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.3347098231315613,
+          "volume": 1,
+          "seconds": 2.008526077097505
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.006951340474188328,
+          "volume": 1,
+          "seconds": 3.050521541950114
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    },
+    {
+      "edition": "classic",
+      "tracks": [
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.003068669233471155,
+          "volume": 0.5,
+          "seconds": 3.0679365079365075
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.2405206263065338,
+          "volume": 1,
+          "seconds": 4.046077097505669
+        },
+        {
+          "name": "menu",
+          "count": 3,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "volume": 1,
+          "seconds": 0.6327437641723357
+        },
+        {
+          "name": "action",
+          "count": 4,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.5197716951370239,
+          "volume": 1,
+          "seconds": 2.0404535147392284
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.01918438822031021,
+          "volume": 1,
+          "seconds": 3.024399092970522
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    }
+  ],
+  "introChecks": [
+    {
+      "edition": "recompiled",
+      "tracks": [
+        {
+          "name": "menu",
+          "count": 1,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.09045448899269104,
+          "seconds": 0.653061224489796
+        },
+        {
+          "name": "menu-loop",
+          "count": 2,
+          "active": 1,
+          "duration": 71.70002267573696,
+          "loop": true,
+          "peak": 0.05071618780493736,
+          "seconds": 0.6443537414965874
+        },
+        {
+          "name": "classic",
+          "count": 3,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.009592194110155106,
+          "seconds": 3.030204081632661
+        },
+        {
+          "name": "classic",
+          "count": 3,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.10866457223892212,
+          "seconds": 3.9822222222222194
+        },
+        {
+          "name": "menu",
+          "count": 4,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.20326867699623108,
+          "seconds": 0.6791836734693817
+        },
+        {
+          "name": "action",
+          "count": 5,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.5197716951370239,
+          "seconds": 2.060770975056684
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.010863934643566608,
+          "seconds": 3.0476190476190474
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    },
+    {
+      "edition": "classic",
+      "tracks": [
+        {
+          "name": "menu",
+          "count": 1,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.09770378470420837,
+          "seconds": 0.615328798185941
+        },
+        {
+          "name": "menu-loop",
+          "count": 2,
+          "active": 1,
+          "duration": 71.70002267573696,
+          "loop": true,
+          "peak": 0.05902642756700516,
+          "seconds": 0.6037188208616726
+        },
+        {
+          "name": "classic",
+          "count": 3,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.025658149272203445,
+          "seconds": 3.0011791383220014
+        },
+        {
+          "name": "classic",
+          "count": 3,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.1364956647157669,
+          "seconds": 3.744217687074837
+        },
+        {
+          "name": "menu",
+          "count": 4,
+          "active": 1,
+          "duration": 87.06002267573696,
+          "loop": false,
+          "peak": 0.18090897798538208,
+          "seconds": 0.647256235827669
+        },
+        {
+          "name": "action",
+          "count": 5,
+          "active": 1,
+          "duration": 83.68,
+          "loop": true,
+          "peak": 0.5197716951370239,
+          "seconds": 2.025941043083904
+        },
+        {
+          "name": "classic",
+          "count": 2,
+          "active": 1,
+          "duration": 200.08,
+          "loop": true,
+          "peak": 0.01654673181474209,
+          "seconds": 3.0360090702947846
+        }
+      ],
+      "errors": [],
+      "scores": [
+        120,
+        240
+      ]
+    }
+  ],
+  "unitTests": 130,
+  "play": [
+    {
+      "browser": "webkit",
+      "edition": "recomp",
+      "scope": "smoke",
+      "input": "mouse",
+      "status": "passed",
+      "errors": [],
+      "warnings": [],
+      "sessions": [
+        {
+          "audio": {
+            "peak": 1.1338238716125488,
+            "connections": 88,
+            "music": true,
+            "seconds": 10.367709750566894
+          },
+          "scripts": [
+            "assets/index-BKT0farG.js"
+          ]
+        },
+        {
+          "audio": {
+            "peak": 0.6734753847122192,
+            "connections": 17,
+            "music": true,
+            "seconds": 0.14802721088435367
+          },
+          "scripts": [
+            "assets/index-BKT0farG.js"
+          ]
+        }
+      ],
+      "moves": [
+        {
+          "type": "word",
+          "word": "EEN",
+          "score": 120,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "NEE",
+          "score": 120,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "AAN",
+          "score": 240,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "ASE",
+          "score": 390,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "resume"
+        },
+        {
+          "type": "word",
+          "word": "EDE",
+          "score": 270,
+          "level": 1,
+          "mode": "classic"
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "edition": "classic",
+      "scope": "smoke",
+      "input": "mouse",
+      "status": "passed",
+      "errors": [],
+      "warnings": [],
+      "sessions": [
+        {
+          "audio": {
+            "peak": 1.1855539083480835,
+            "connections": 84,
+            "music": true,
+            "seconds": 9.525986394557822
+          },
+          "scripts": [
+            "classic/assets/index-B6HkzXN2.js"
+          ]
+        },
+        {
+          "audio": {
+            "peak": 0.6422920823097229,
+            "connections": 22,
+            "music": true,
+            "seconds": 0.043537414965986176
+          },
+          "scripts": [
+            "classic/assets/index-B6HkzXN2.js"
+          ]
+        }
+      ],
+      "moves": [
+        {
+          "type": "word",
+          "word": "NON",
+          "score": 120,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "OEI",
+          "score": 120,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "ASE",
+          "score": 270,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "REN",
+          "score": 420,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "resume"
+        },
+        {
+          "type": "word",
+          "word": "AAI",
+          "score": 240,
+          "level": 1,
+          "mode": "classic"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "edition": "recomp",
+      "scope": "smoke",
+      "input": "mouse",
+      "status": "passed",
+      "errors": [],
+      "warnings": [],
+      "sessions": [
+        {
+          "audio": {
+            "peak": 0.892173171043396,
+            "connections": 72,
+            "music": true,
+            "seconds": 3.403583
+          },
+          "scripts": [
+            "assets/index-BKT0farG.js"
+          ]
+        },
+        {
+          "audio": {
+            "peak": 0.9150574207305908,
+            "connections": 15,
+            "music": true,
+            "seconds": 0.886395
+          },
+          "scripts": [
+            "assets/index-BKT0farG.js"
+          ]
+        }
+      ],
+      "moves": [
+        {
+          "type": "word",
+          "word": "OEI",
+          "score": 120,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "NEE",
+          "score": 120,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "AAN",
+          "score": 240,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "NAT",
+          "score": 390,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "resume"
+        },
+        {
+          "type": "word",
+          "word": "REI",
+          "score": 270,
+          "level": 1,
+          "mode": "classic"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "edition": "classic",
+      "scope": "smoke",
+      "input": "mouse",
+      "status": "passed",
+      "errors": [],
+      "warnings": [],
+      "sessions": [
+        {
+          "audio": {
+            "peak": 0.940118134021759,
+            "connections": 71,
+            "music": true,
+            "seconds": 3.368541
+          },
+          "scripts": [
+            "classic/assets/index-B6HkzXN2.js"
+          ]
+        },
+        {
+          "audio": {
+            "peak": 0.8680453896522522,
+            "connections": 13,
+            "music": true,
+            "seconds": 0.60002
+          },
+          "scripts": [
+            "classic/assets/index-B6HkzXN2.js"
+          ]
+        }
+      ],
+      "moves": [
+        {
+          "type": "word",
+          "word": "NON",
+          "score": 120,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "ION",
+          "score": 120,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "END",
+          "score": 270,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "IET",
+          "score": 420,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "resume"
+        },
+        {
+          "type": "word",
+          "word": "TEN",
+          "score": 270,
+          "level": 1,
+          "mode": "classic"
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "edition": "recomp",
+      "scope": "full",
+      "input": "mouse",
+      "status": "passed",
+      "errors": [],
+      "warnings": [],
+      "sessions": [
+        {
+          "audio": {
+            "peak": 0.9737011194229126,
+            "connections": 275,
+            "music": true,
+            "seconds": 22.997333333333334
+          },
+          "scripts": [
+            "assets/index-BKT0farG.js"
+          ]
+        },
+        {
+          "audio": {
+            "peak": 0.8686894178390503,
+            "connections": 15,
+            "music": true,
+            "seconds": 0.6746666666666667
+          },
+          "scripts": [
+            "assets/index-BKT0farG.js"
+          ]
+        }
+      ],
+      "moves": [
+        {
+          "type": "word",
+          "word": "QUO",
+          "score": 480,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "SCHOTSER",
+          "score": 2080,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "EEN",
+          "score": 2200,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "PRESSEER",
+          "score": 4450,
+          "level": 2,
+          "mode": "classic"
+        },
+        {
+          "type": "level-up",
+          "score": 4450
+        },
+        {
+          "type": "word",
+          "word": "LOGGIA",
+          "score": 5850,
+          "level": 2,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "JAK",
+          "score": 7150,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "level-up",
+          "score": 7150
+        },
+        {
+          "type": "word",
+          "word": "WATERS",
+          "score": 8110,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "EEN",
+          "score": 8290,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "game-over",
+          "score": 8290
+        },
+        {
+          "type": "scores"
+        },
+        {
+          "type": "word",
+          "word": "OEI",
+          "score": 120,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "retry"
+        },
+        {
+          "type": "word",
+          "word": "ENE",
+          "score": 120,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "AAS",
+          "score": 270,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "AAK",
+          "score": 450,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "scores"
+        },
+        {
+          "type": "resume"
+        },
+        {
+          "type": "word",
+          "word": "OEI",
+          "score": 240,
+          "level": 1,
+          "mode": "classic"
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "edition": "classic",
+      "scope": "full",
+      "input": "touch",
+      "status": "passed",
+      "errors": [],
+      "warnings": [],
+      "sessions": [
+        {
+          "audio": {
+            "peak": 1.0792615413665771,
+            "connections": 290,
+            "music": true,
+            "seconds": 27.061333333333334
+          },
+          "scripts": [
+            "classic/assets/index-B6HkzXN2.js"
+          ]
+        },
+        {
+          "audio": {
+            "peak": 0.8331034183502197,
+            "connections": 16,
+            "music": true,
+            "seconds": 0.5866666666666669
+          },
+          "scripts": [
+            "classic/assets/index-B6HkzXN2.js"
+          ]
+        }
+      ],
+      "moves": [
+        {
+          "type": "word",
+          "word": "EEN",
+          "score": 120,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "NEVELKAP",
+          "score": 1560,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "BRIJ",
+          "score": 2770,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "KLEUTERDE",
+          "score": 4570,
+          "level": 2,
+          "mode": "classic"
+        },
+        {
+          "type": "level-up",
+          "score": 4570
+        },
+        {
+          "type": "word",
+          "word": "GEMAK",
+          "score": 6390,
+          "level": 2,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "INS",
+          "score": 7570,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "level-up",
+          "score": 7570
+        },
+        {
+          "type": "word",
+          "word": "AFT",
+          "score": 7870,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "EEN",
+          "score": 8050,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "word",
+          "word": "NEE",
+          "score": 8230,
+          "level": 3,
+          "mode": "classic"
+        },
+        {
+          "type": "game-over",
+          "score": 8230
+        },
+        {
+          "type": "scores"
+        },
+        {
+          "type": "word",
+          "word": "AAR",
+          "score": 150,
+          "level": 1,
+          "mode": "classic"
+        },
+        {
+          "type": "retry"
+        },
+        {
+          "type": "word",
+          "word": "OEI",
+          "score": 120,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "EDE",
+          "score": 270,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "word",
+          "word": "IET",
+          "score": 420,
+          "level": 1,
+          "mode": "action"
+        },
+        {
+          "type": "scores"
+        },
+        {
+          "type": "resume"
+        },
+        {
+          "type": "word",
+          "word": "ASE",
+          "score": 300,
+          "level": 1,
+          "mode": "classic"
+        }
+      ]
+    }
+  ],
+  "limits": {
+    "recomp": [
+      {
+        "test": "normal",
+        "errors": [],
+        "checked": 9,
+        "status": "passed",
+        "refusals": 0
+      },
+      {
+        "test": "limited",
+        "errors": [],
+        "checked": 9,
+        "status": "passed",
+        "refusals": 6
+      },
+      {
+        "test": "denied",
+        "errors": [],
+        "checked": 9,
+        "status": "passed",
+        "refusals": 7
+      }
+    ],
+    "classic": [
+      {
+        "test": "normal",
+        "errors": [],
+        "checked": 8,
+        "status": "passed",
+        "refusals": 0
+      },
+      {
+        "test": "limited",
+        "errors": [],
+        "checked": 8,
+        "status": "passed",
+        "refusals": 5
+      },
+      {
+        "test": "denied",
+        "errors": [],
+        "checked": 8,
+        "status": "passed",
+        "refusals": 7
+      }
+    ]
+  }
+}

@@ -1,6 +1,12 @@
-# Bookworm Dutch 2.1.1 · Classic JavaScript website
+# Bookworm Dutch 2.1.2 · Classic JavaScript website
 
 This report covers `/bookwormdutch/classic/`. The site runs the [preserved JavaScript engine](../classic-src/engine.js) with shared display, audio, download and save fixes. It has both Classic (turn-based) and Action modes. The [recompiled edition](functional-parity.md) has its own results. See [Classic provenance](hosting.md#classic-provenance) for the original source revision and build process.
+
+## 2.1.2 WebKit music fix
+
+On the Classic JavaScript edition, start Classic mode from the menu in WPE WebKit. The original board track should start at the beginning. In 2.1.1 the output went silent in two of five recorded starts. The playback position could jump ahead despite a successful start. The shared player now decodes music through Web Audio on WebKit. All five retests in this edition matched the opening of the correct track.
+
+The [WebKit tests](webkit-music.md) also checked volume, the return to menu music, Action mode and a restored Classic board. The focused run continued from 120 to 270 points after reload.
 
 ## 2.1.1 submit sound and upgrade
 

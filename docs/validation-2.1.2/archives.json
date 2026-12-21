@@ -1,0 +1,92 @@
+{
+  "version": "2.1.2",
+  "timestamp": "2026-12-21T13:33:57.501Z",
+  "unitTests": 130,
+  "identicalDesktopAsar": "1c19acb9da36bd997c77a163c3a851f6b442a051a6c4485faea2a900e4eef55f",
+  "bundledFilesChecked": 382,
+  "tools": {
+    "node": "v24.13.1",
+    "archiver": "8.0.0",
+    "electron": "44.9.2",
+    "electron-builder": "26.15.3",
+    "playwright": "1.58.2",
+    "vite": "8.3.4"
+  },
+  "artifacts": [
+    {
+      "name": "Bookworm-Dutch-2.1.2-linux-x64.tar.gz",
+      "bytes": 156217365,
+      "sha256": "35d762d0913834b9308246773c64a62abb85c435c6cec46ac137c9013f2aaa64",
+      "checks": {
+        "files": 72,
+        "executable": true
+      }
+    },
+    {
+      "name": "Bookworm-Dutch-2.1.2-linux-x86_64.AppImage",
+      "bytes": 154535689,
+      "sha256": "1813665b053e0631d970f6ea9f36f01bc8f79fc87d2b9796d2acf6c73272db4d",
+      "checks": {
+        "embeddedAsarMatches": true
+      }
+    },
+    {
+      "name": "Bookworm-Dutch-2.1.2-mac-arm64.zip",
+      "bytes": 165570491,
+      "sha256": "49ebc3f7d98b28fd48f418a8d34dfc0a14278b878f37bf0b1dbb4cca2d26619b",
+      "checks": {
+        "files": 280,
+        "links": 14,
+        "crc": true,
+        "machOFiles": 14,
+        "signatureChecks": {
+          "status": "passed",
+          "method": "Independent CodeDirectory code-page and special-slot hashes; ad-hoc CMS structure; JIT entitlements; nested CodeResources cdhash links",
+          "appleTrustValidation": false,
+          "codePages": 54523,
+          "specialSlots": 42,
+          "nestedCodeLinks": 10
+        }
+      }
+    },
+    {
+      "name": "Bookworm-Dutch-2.1.2-mac-x64.zip",
+      "bytes": 171218902,
+      "sha256": "45eee755d9669618158302a0edd1d670277c3c1990cf73783ad41dae0d0b3a83",
+      "checks": {
+        "files": 280,
+        "links": 14,
+        "crc": true,
+        "machOFiles": 14,
+        "signatureChecks": {
+          "status": "passed",
+          "method": "Independent CodeDirectory code-page and special-slot hashes; ad-hoc CMS structure; JIT entitlements; nested CodeResources cdhash links",
+          "appleTrustValidation": false,
+          "codePages": 55775,
+          "specialSlots": 42,
+          "nestedCodeLinks": 10
+        }
+      }
+    },
+    {
+      "name": "Bookworm-Dutch-2.1.2-web.zip",
+      "bytes": 75069398,
+      "sha256": "f100454c1782796a4d03915f148e996cca4926f35eac6a67315ffd0bb84eedea",
+      "checks": {
+        "files": 753,
+        "links": 0,
+        "crc": true
+      }
+    },
+    {
+      "name": "Bookworm-Dutch-2.1.2-win-x64.zip",
+      "bytes": 190467872,
+      "sha256": "2e55e3b7f66e7bd679f3ade0593cbb65d3b31631cc4856bebcd73909312618bc",
+      "checks": {
+        "files": 72,
+        "links": 0,
+        "crc": true
+      }
+    }
+  ]
+}

@@ -1,6 +1,12 @@
-# Recompiled Bookworm Dutch 2.1.1
+# Recompiled Bookworm Dutch 2.1.2
 
 This report covers the Dutch Zylom game running translated x86 gameplay in WebAssembly. The JavaScript [Classic website has its own results](functional-parity-classic.md). Classic **mode** below means the turn-based game. The verification target was one complete game, shorter Action and tutorial checks and the shared platform functions. Every rank, random outcome and animation frame were outside that scope.
+
+## 2.1.2 WebKit music fix
+
+On the recompiled game, start Classic mode from the menu in WPE WebKit. The original board track should start at the beginning. In 2.1.1 the output went silent in five of five recorded starts. The playback position could jump ahead despite a successful start. The shared player now decodes music through Web Audio on WebKit. All five retests in this edition matched the opening of the correct track.
+
+The [WebKit tests](webkit-music.md) also checked volume, the return to menu music, Action mode and a restored Classic board. The focused run continued from 120 to 270 points after reload.
 
 ## 2.1.1 submit sound and upgrade
 
@@ -8,7 +14,7 @@ Select three normal tiles that form a word, then press and release **Voer in**. 
 
 The recompiled edition passed the [staged](validation-2.1.1/staging.json) and [live](validation-2.1.1/live.json) upgrades. After restart and another word, live Classic / Action scores were 390 / 240 for the returning player and 390 / 270 for the old tab. Fresh play and Classic import passed too. See the [2.1.1 test report](validation-2.1.1/README.md) for refusal recovery, game routes, Android and save transfers.
 
-On this edition, WPE WebKit intermittently reported a jump in the position of Classic mode music with a period of silence. The [browser report](validation-2.1.1/browser.md) records the control and limits on interpreting that observation.
+In 2.1.1, WPE WebKit intermittently reported a jump in the position of Classic mode music with a period of silence. The [browser report](validation-2.1.1/browser.md) records the control and limits on interpreting that observation.
 
 ## 2.1.0 web ZIP retest
 

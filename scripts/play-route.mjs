@@ -44,21 +44,34 @@ let context, page, player;
 // advancing music playback. Do not fetch test samples or replace the audio path.
 function audioProbe() {
   const meter = window.routeAudio = {peak:0, connections:0, music:false, seconds:0};
-  const meters = new Map(), buffer = new Float32Array(2048);
+  // The longest effect is under 4 s. The shortest music track is 7.8 s.
+  // Observe each gain separately so music cannot satisfy the effects check.
+  const songs = new WeakSet(), meters = new Map(), buffer = new Float32Array(2048);
   const connect = AudioNode.prototype.connect;
   AudioNode.prototype.connect = function(...args) {
     const value = connect.apply(this,args);
-    if (args[0]===this.context.destination) {
-      if (!meters.has(this.context)) meters.set(this.context,this.context.createAnalyser());
-      connect.call(this,meters.get(this.context));
-      meter.connections++;
+    if (this instanceof AudioBufferSourceNode && this.buffer?.duration > 5) songs.add(args[0]);
+    if (args[0] === this.context.destination) {
+      const song = songs.has(this);
+      if (!meters.has(song)) meters.set(song, this.context.createAnalyser());
+      const analyser = meters.get(song);
+      connect.call(this, analyser);
+      if (song) analyser.startTime = this.context.currentTime;
+      else meter.connections++;
     }
     return value;
   };
   setInterval(() => {
-    for (const node of meters.values()) {
+    for (const [song, node] of meters) {
       node.getFloatTimeDomainData(buffer);
-      for (const v of buffer) meter.peak = Math.max(meter.peak,Math.abs(v));
+      if (song) {
+        if (buffer.some(v => v !== 0)) {
+          meter.music = true;
+          meter.seconds = Math.max(meter.seconds, node.context.currentTime - node.startTime);
+        }
+      } else {
+        for (const v of buffer) meter.peak = Math.max(meter.peak,Math.abs(v));
+      }
     }
   },50);
   const play = HTMLMediaElement.prototype.play;
