@@ -21,7 +21,7 @@ function player(t, {hold, firstFailure} = {}) {
     const file = url.split('/').at(-1);
     if (file === hold) await gate.promise;
     // Let the test identify which download reached play().
-    return {status:200, arrayBuffer:async () => new TextEncoder().encode(file).buffer};
+    return {status:200, headers:new Headers(), arrayBuffer:async () => new TextEncoder().encode(file).buffer};
   };
   t.after(() => gate.resolve());
 
