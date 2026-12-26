@@ -9,6 +9,8 @@ export function backoff(header, attempt, now = Date.now()) {
   return Math.min(30000, Number.isFinite(requested) && requested > 0 ? requested : 1000 * 2**attempt);
 }
 
+class CutShort extends Error {}
+
 export function networkQueue({request = fetch, wait = delay, status = () => {}} = {}) {
   let tail = Promise.resolve();
   return function schedule(url, expected, label = String(url)) {
@@ -27,7 +29,10 @@ export function networkQueue({request = fetch, wait = delay, status = () => {}} 
             retry = response.headers.get('Retry-After');
           } else {
             const bytes = await response.arrayBuffer();
-            if (!bytes.byteLength || (expected && bytes.byteLength !== expected[0])) throw new Error('onvolledig bestand');
+            // A body that ends early is asked for again, like a refusal.
+            const announced = response.headers.get('Content-Encoding') ? null : response.headers.get('Content-Length');
+            if (!bytes.byteLength || bytes.byteLength < (expected ? expected[0] : Number(announced))) throw new CutShort('onvolledig bestand');
+            if (expected && bytes.byteLength !== expected[0]) throw new Error('onjuiste lengte');
             if (expected && globalThis.crypto?.subtle) {
               const sum = await crypto.subtle.digest('SHA-256',bytes);
               const hex = Array.from(new Uint8Array(sum), b => b.toString(16).padStart(2,'0')).join('');
@@ -36,8 +41,8 @@ export function networkQueue({request = fetch, wait = delay, status = () => {}} 
             return bytes;
           }
         } catch (error) {
-          if (!(error instanceof TypeError || error.name === 'AbortError')) throw error;
-          reason = 'geen verbinding';
+          if (!(error instanceof CutShort || error instanceof TypeError || error.name === 'AbortError')) throw error;
+          reason = error instanceof CutShort ? error.message : 'geen verbinding';
         } finally { clearTimeout(timeout); }
         if (attempt === 6) throw new Error(reason);
         const ms = backoff(retry,attempt);

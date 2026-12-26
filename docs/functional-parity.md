@@ -86,3 +86,11 @@ node scripts/play-route.mjs --url "$URL" --channel chrome --smoke
 ```
 
 The random boards, words and totals vary. The script asserts game state and progression, not a particular score. The Fedora host used the Playwright WebKit WPE binary with locally supplied compatible Debian libraries. Set `BOOKWORM_WEBKIT` only when a wrapper for that runtime is necessary.
+
+## Downloads that end early (26 December 2026)
+
+- Symptom: A download that ended early (a 200 or 206 with too few bytes, or a broken connection) was not asked for again by itself. The port stopped with an error, asked the player or used the short data. Servers that limit requests cause this: Chromium joins a cached piece with a refused one and reports no error.
+- Correction: Too few bytes now count as a refusal: all downloads wait 1, 2, 4, 8, 16 and 30 seconds (or as long as Retry-After asks) and the file is asked for again, past the browser's cache. The player is asked only after the last attempt.
+- Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
+- In the game: `scripts/check-limits.mjs` passed. With the WebAssembly file cut in half the game still started, played a word and saved. `tests/download.test.js` has a case for it.
+- Not released yet.

@@ -28,10 +28,19 @@ test('a permanently busy host stops at seven attempts and releases the queue',as
   assert.equal((await send('b')).byteLength,4);
 });
 test('a short body, wrong bytes or an unsolicited range cannot become game data',async()=>{
-  const send=networkQueue({request:async url=>new Response('abc',{status:url==='partial'?206:200})});
+  const waits=[];
+  const send=networkQueue({request:async url=>new Response('abc',{status:url==='partial'?206:200}),wait:async ms=>waits.push(ms)});
   const hash=createHash('sha256').update('abc').digest('hex');
   await assert.rejects(send('partial',[3,hash]),/HTTP 206/);
   await assert.rejects(send('short',[7,hash]),/onvolledig/);
+  assert.deepEqual(waits,[1000,2000,4000,8000,16000,30000]);
   await assert.rejects(send('html',[3,'0'.repeat(64)]),/onjuiste/);
   assert.equal(new TextDecoder().decode(await send('right',[3,hash])),'abc');
+});
+test('a body that ends early is asked for again, past the cache, without the player',async()=>{
+  const bodies=['ab','a','abc'],calls=[];
+  const send=networkQueue({request:async(url,options)=>{calls.push(options.cache);return new Response(bodies.shift());},wait:async ms=>calls.push(ms)});
+  const hash=createHash('sha256').update('abc').digest('hex');
+  assert.equal(new TextDecoder().decode(await send('a',[3,hash])),'abc');
+  assert.deepEqual(calls,['default',1000,'reload',2000,'reload']);
 });
