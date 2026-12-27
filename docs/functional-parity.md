@@ -1,4 +1,4 @@
-# Recompiled Bookworm Dutch 2.1.2
+# Recompiled Bookworm Dutch 2.1.3
 
 This report covers the Dutch Zylom game running translated x86 gameplay in WebAssembly. The JavaScript [Classic website has its own results](functional-parity-classic.md). Classic **mode** below means the turn-based game. The verification target was one complete game, shorter Action and tutorial checks and the shared platform functions. Every rank, random outcome and animation frame were outside that scope.
 
@@ -94,4 +94,4 @@ The random boards, words and totals vary. The script asserts game state and prog
 - Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
 - In the game: `scripts/check-limits.mjs` passed. With the WebAssembly file cut in half the game still started, played a word and saved. `tests/download.test.js` has a case for it.
 - Second round, start-up files: The start-up files have sizes and hashes, so the game needed no change. The first round had broken ten music tests, because their stand-in answer had no headers. The stand-in is corrected and all 131 tests pass. Check: the first answer of every whole data file was cut half-way without a length, or refused with 429 or 503 (Chromium), or the connection was broken (Chromium and Firefox). The port asked for each again by itself and started. Cut answers were tested in Playwright Chromium, Firefox and WebKit. Tested on a new build. Local server. Desktop, Android and an update from the released version were not tested.
-- Not released yet.
+- Released in [2.1.3](validation-2.1.3/README.md).

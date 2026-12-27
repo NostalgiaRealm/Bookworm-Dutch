@@ -1,5 +1,7 @@
 # Verification records
 
+The [2.1.3 release checks](validation-2.1.3/README.md) cover downloads that end early and the packages of that version.
+
 The [2.1.2 release checks](validation-2.1.2/README.md) cover both websites, upgrades, packages and platform tests. The [2.1.2 publication report](validation-2.1.2/publication.md) records independent builds and all 14 public downloads. The [WebKit music report](webkit-music.md) covers the 2.1.2 playback fix, recordings and regression checks in both editions.
 
 The [2.1.1 release checks](validation-2.1.1/README.md) cover the restored button sound, both web editions, desktop packages and updates from 2.1.0. The [publication report](validation-2.1.1/publication.md) records all 14 public download checks and independent builds from both tagged repositories.

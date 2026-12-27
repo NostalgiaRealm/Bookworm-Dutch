@@ -1,4 +1,4 @@
-# Bookworm Dutch 2.1.2 · Classic JavaScript website
+# Bookworm Dutch 2.1.3 · Classic JavaScript website
 
 This report covers `/bookwormdutch/classic/`. The site runs the [preserved JavaScript engine](../classic-src/engine.js) with shared display, audio, download and save fixes. It has both Classic (turn-based) and Action modes. The [recompiled edition](functional-parity.md) has its own results. See [Classic provenance](hosting.md#classic-provenance) for the original source revision and build process.
 

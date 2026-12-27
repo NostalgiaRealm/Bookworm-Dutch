@@ -1,16 +1,18 @@
 # Bookworm Deluxe — Nederlands
 
-Version **2.1.2** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
+Version **2.1.3** runs the original Dutch x86 gameplay as statically recompiled WebAssembly on the web, Windows, Linux and macOS. A JavaScript host handles graphics, sound, input and persistence. The separate [Classic website](https://games.nostalgiarealm.com/bookwormdutch/classic/) uses the earlier JavaScript engine. Both games are in Dutch.
 
-**New in 2.1.2** — Music could go silent when switching from the menu to the board in WebKit. Both web editions now play music through Web Audio on WebKit. The [playback report](docs/webkit-music.md) compares recorded output before and after the fix.
+**New in 2.1.3** — When a download ended early or the connection broke, loading could stop or ask you to try again. The game now waits and asks again by itself.
 
-Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [release checks](docs/validation-2.1.2/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
+In 2.1.2, music could go silent when switching from the menu to the board in WebKit. Both web editions play music through Web Audio on WebKit. The [playback report](docs/webkit-music.md) compares recorded output before and after the fix.
+
+Testing covered Classic mode through level-up, a natural loss, high scores, retry and restart in both editions, plus shorter Action, tutorial and options checks. Tests used Chromium, Firefox, WebKit, an Android Chrome emulator, offline Linux builds, Wine and native Windows, Intel Mac and Apple silicon runners. See [recompiled results](docs/functional-parity.md), [Classic results](docs/functional-parity-classic.md), [2.1.2 release checks](docs/validation-2.1.2/README.md), [2.1.3 release checks](docs/validation-2.1.3/README.md) and [what is recompiled](docs/recompilation.md). No exhaustive replay of every rank or random sequence was attempted.
 
 The artwork, fonts, dictionary, music and sound effects come from the supplied Dutch installation. The project owner reports written permission to create this port.
 
 ## Play
 
-[Play Bookworm Dutch 2.1.2 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.1.2) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.1.2). All six [release packages](docs/validation-2.1.2/SHA256SUMS) include the recompiled game and original B tile icon. The web ZIP includes both editions. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
+[Play Bookworm Dutch 2.1.3 online](https://games.nostalgiarealm.com/bookwormdutch/) or download it from [GitHub](https://github.com/NostalgiaRealm/Bookworm-Dutch/releases/tag/v2.1.3) or [GitLab](https://gitlab.com/Nostalgia_Realm/Bookworm-Dutch/-/releases/v2.1.3). All six [release packages](docs/validation-2.1.3/SHA256SUMS) include the recompiled game and original B tile icon. The web ZIP includes both editions. Existing saves work in the new version. Future letter draws can differ from 1.0.1.
 
 - Linux: download the AppImage or extract the Linux archive, then launch it. `./play.sh` also finds local builds in `release/`.
 - Windows: extract the Windows ZIP and run `Bookworm Dutch.exe`. Keep the extracted files together.
@@ -37,7 +39,7 @@ Choose your player name on the menu, then **Bewaren / importeren** to export or 
 
 ## Development and builds
 
-In a 2.1.2 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
+In a 2.1.3 checkout with Node.js 22.12 or later and npm, run the following commands. The generated WebAssembly module is included for development and tests.
 
 ```sh
 npm ci
